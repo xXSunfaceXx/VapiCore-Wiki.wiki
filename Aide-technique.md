@@ -11,7 +11,7 @@ Choisis ton système pour installer l’application. Si VapiCore est déjà conf
 | **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-macOS)** | [DMG · Apple Silicon / Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-macOS#install) |
 | **[Résoudre un problème](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Depannage)** | Dossier de données introuvable · Enregistrement impossible · Clé de sécurité · Rapport de diagnostic |
 
-Les paquets publiés figurent sous **Releases → Assets**. Un dépôt GitHub privé renvoie une erreur 404 sans autorisation. Une liste vide sur GitLab signifie qu’aucun paquet n’y a encore été publié.
+Sous **Releases → Assets**, choisis le paquet correspondant à ton système.
 
 [GitHub Releases](https://github.com/xXSunfaceXx/VapiCore/releases) · [GitLab Releases](https://gitlab.com/xXSunfaceXx/VapiCore/-/releases)
 

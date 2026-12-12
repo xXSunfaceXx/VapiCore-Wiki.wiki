@@ -11,7 +11,7 @@ Wähle dein Betriebssystem für die Installation. Wenn VapiCore bereits eingeric
 | **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/macOS-installieren)** | [DMG · Apple Silicon / Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/macOS-installieren#install) |
 | **[Fehler eingrenzen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Fehlerdiagnose)** | Datenordner fehlt · Speichern schlägt fehl · Sicherheitsschlüssel · Diagnosebericht |
 
-Paketdateien findest du bei einer Veröffentlichung unter **Releases → Assets**. Ein privates GitHub-Repo zeigt ohne Zugriff 404. Sind auf GitLab keine Pakete aufgeführt, ist dort noch kein Download veröffentlicht.
+Wähle unter **Releases → Assets** das Paket für dein Betriebssystem.
 
 [GitHub Releases](https://github.com/xXSunfaceXx/VapiCore/releases) · [GitLab Releases](https://gitlab.com/xXSunfaceXx/VapiCore/-/releases)
 

@@ -11,7 +11,7 @@ Choose your operating system to install the app, or go straight to a symptom if 
 | **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-macOS)** | [DMG · Apple Silicon / Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-macOS#install) |
 | **[Troubleshoot a problem](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Troubleshooting)** | Missing data folder · Unable to save · Security key · Diagnostic report |
 
-Published packages appear under **Releases → Assets**. A private GitHub repository returns 404 without access. An empty GitLab release list means no download has been published there yet.
+Under **Releases → Assets**, choose the package for your operating system.
 
 [GitHub Releases](https://github.com/xXSunfaceXx/VapiCore/releases) · [GitLab Releases](https://gitlab.com/xXSunfaceXx/VapiCore/-/releases)
 

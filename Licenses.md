@@ -1,21 +1,22 @@
 # Lizenz & Bildnachweise · License & credits
 
-**VapiCore · GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later)**
+**VapiCore Wiki** · [GNU AGPL-3.0-or-later](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/LICENSE)
 
-Diese Projektlizenz gilt für die Wiki-Texte und die eigenen Vapimoji. / This project license covers the wiki text and original Vapimoji artwork. / Cette licence couvre les textes du wiki et les illustrations Vapimoji originales. / Esta licencia cubre los textos del wiki y las ilustraciones Vapimoji originales.
+**Vapimoji** © 2026 Sunface (xXSunfaceXx) · [AGPL-3.0-or-later](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/LICENSE)
 
-[Vollständiger Lizenztext · Full project license](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/LICENSE)
+**Spalten & Zeilenhöhe · Columns & row height** · [OpenMoji contributors](https://openmoji.org/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · SVG → PNG
 
-## Vapimoji
+<details>
+<summary>Weitere Emoji-Pakete der App · Other app emoji packs</summary>
 
-Copyright © 2026 xXSunfaceXx. The VapiCore logo, navigation and action icons, and the mint, vanilla and orange illustrations on the masthead are original project artwork. Their SVG sources accompany the PNG renderings.
+| App-Grafiken · App artwork | Lizenz · License |
+| --- | --- |
+| Twemoji · Twitter & contributors | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Noto Emoji · Google & contributors / Blobmoji · C1710 & contributors | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| Fluent Emoji · Microsoft | [MIT](https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE) |
 
-[GitHub](https://github.com/xXSunfaceXx/VapiCore) · [GitLab](https://gitlab.com/xXSunfaceXx/VapiCore) · [Masthead SVG](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/brand/vapicore-wiki.svg) · [VapiCore](https://vapicore.xyz/)
+App-Lizenznachweise · App notices · `THIRD_PARTY_NOTICES.md`
 
-## OpenMoji
+</details>
 
-The **column settings** and **row height** symbols are by the OpenMoji contributors. The original SVG artwork is unchanged. The PNG copies are rasterizations of those SVGs and carry the same Creative Commons Attribution-ShareAlike 4.0 International license.
-
-[OpenMoji](https://openmoji.org/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Column settings SVG](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/original/overview.svg) · [Row height SVG](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/original/sort.svg)
-
-Navigation badges use [Shields.io](https://shields.io/badges/static-badge).
+[GitHub](https://github.com/xXSunfaceXx/VapiCore) · [GitLab](https://gitlab.com/xXSunfaceXx/VapiCore) · [VapiCore](https://vapicore.xyz/) · Badges by [Shields.io](https://shields.io/badges/static-badge)
