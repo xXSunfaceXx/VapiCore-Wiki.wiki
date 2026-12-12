@@ -1,0 +1,40 @@
+# <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/user-database.png" width="28" height="28" alt=""> Base & dossier de données
+
+[Manuel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manuel) › Données & aide
+
+Une base contient vos ingrédients, recettes, stocks et réglages. Le dossier de données détermine le profil utilisé.
+
+<a name="location"></a>
+
+## Comprendre l’emplacement
+
+Dans une installation portable, le lieu de démarrage peut fixer le dossier. Quittez complètement VapiCore avant de retirer le support USB ou de déplacer les fichiers de la base.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Dossier de données, profil & copier**
+
+Les deux chemins indiquent le dossier de données et le profil utilisé. L’icône de copie place le chemin dans le presse-papiers. Elle ne déplace ni ne copie la base. Un message vert « ✓ Copié » apparaît brièvement près du pointeur.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/database-folder.png" width="20" height="20" alt=""> **Choisir le dossier de données**
+
+Choisissez un autre dossier valide ou un dossier vide pour un nouveau profil. Lisez la question en bas et confirmez Changer et redémarrer. Les données actuelles ne sont ni déplacées ni fusionnées.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/user-database.png" width="20" height="20" alt=""> **Choisir une base**
+
+Choisissez une base dans un profil VapiCore existant. Après confirmation, l’application redémarre et demande le mot de passe si nécessaire. Pour reprendre un fichier isolé, utilisez la configuration d’un nouveau dossier.
+
+<a name="name"></a>
+
+## Renommer la base
+
+**Nom du fichier & renommer**
+
+Modifiez le nom puis cliquez sur Renommer. Vérifiez et confirmez le nouveau nom en bas. Cela ne crée pas une seconde base et conserve vos contenus dans la même base.
+
+## Chapitres associés
+
+- [Configurer & déverrouiller](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Configurer-deverrouiller)
+- [Mot de passe & protection supplémentaire](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Mot-de-passe-protection-supplementaire)
+- [Sauvegardes & restauration](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Sauvegardes-restauration)
+- [Réinitialiser certaines données](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Reinitialiser-certaines-donnees)
+
+[Deutsch](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Datenbank-Datenordner) · [English](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Database-data-folder) · [Français](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Base-dossier-de-donnees) · [Español](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/ES-Base-carpeta-de-datos)
