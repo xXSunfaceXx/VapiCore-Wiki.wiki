@@ -32,6 +32,6 @@ For OpenPGP on Linux, `gpg --card-status` in a terminal shows whether GnuPG can 
 
 1. Note the operating system, package type, screen, exact message and last action before the error. Say what you expected to happen.
 2. If the app opens, go to **Settings → Debug** and generate a report. Review it, then copy or save it. If startup fails, the error text is enough to start with. [Diagnostic report](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Debug-diagnostics#report)
-3. Open an issue in the project. Remove personal paths from any terminal output. Keep your database, key files, PINs and recovery codes private. [GitLab issues](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
+3. Remove personal paths from any terminal output. Keep your database, key files, PINs and recovery codes private. Choose either tracker to report the issue. [GitHub Issues](https://github.com/xXSunfaceXx/VapiCore/issues) · [GitLab Issues](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
 
 [Technical help](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Technical-Help)

@@ -32,6 +32,6 @@ Pour OpenPGP sous Linux, `gpg --card-status` dans le terminal indique si GnuPG a
 
 1. Note le système, le type de paquet, l’écran concerné, le message exact et la dernière action effectuée. Indique le résultat attendu.
 2. Si l’application s’ouvre, va dans **Paramètres → Debug**, génère un rapport, relis-le, puis copie-le ou enregistre-le. Pour une erreur au démarrage, le texte du message suffit dans un premier temps. [Rapport de diagnostic](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Debug-diagnostic#report)
-3. Ouvre un ticket dans le projet. Retire les chemins personnels des sorties du terminal. Garde pour toi ta base, tes fichiers de clés, tes codes PIN et tes codes de récupération. [Tickets GitLab](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
+3. Retire les chemins personnels des sorties du terminal. Garde pour toi ta base, tes fichiers de clés, tes codes PIN et tes codes de récupération. Choisis l’une des deux plateformes pour ouvrir ton ticket. [Tickets GitHub](https://github.com/xXSunfaceXx/VapiCore/issues) · [Tickets GitLab](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
 
 [Aide technique](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Aide-technique)

@@ -32,6 +32,6 @@ Bei OpenPGP unter Linux zeigt `gpg --card-status` im Terminal, ob GnuPG die Kart
 
 1. Notiere Betriebssystem, Paketart, den betroffenen Bildschirm, den genauen Meldungstext sowie den letzten Schritt vor dem Fehler. Schreibe kurz dazu, was du erwartet hast.
 2. Wenn VapiCore aufgeht, öffne **Einstellungen → Debug → Bericht erstellen**. Lies den Bericht durch und wähle **Report kopieren** oder **Report speichern**. Bei einem Startfehler reicht zunächst der Meldungstext. [Diagnosebericht](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Debug-Diagnose#report)
-3. Erstelle eine Fehlermeldung im Projekt. Entferne persönliche Pfade aus Terminalausgaben. Behalte Datenbank, Schlüsseldateien, PIN und Wiederherstellungscodes bei dir. [GitLab-Issues](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
+3. Entferne persönliche Pfade aus Terminalausgaben. Behalte Datenbank, Schlüsseldateien, PIN und Wiederherstellungscodes bei dir. Wähle für deine Fehlermeldung eines der beiden Portale. [GitHub Issues](https://github.com/xXSunfaceXx/VapiCore/issues) · [GitLab Issues](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
 
 [Technische Hilfe](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Technische-Hilfe)

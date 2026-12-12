@@ -32,6 +32,6 @@ Para OpenPGP en Linux, el comando `gpg --card-status` indica si GnuPG puede acce
 
 1. Anota el sistema operativo, el tipo de paquete, la pantalla, el mensaje exacto y el último paso antes del fallo. Describe qué esperabas que ocurriera.
 2. Si VapiCore se abre, entra en **Ajustes → Debug**, genera un informe, revísalo y cópialo o guárdalo. Si falla el arranque, basta con el texto del aviso para empezar. [Informe de diagnóstico](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/ES-Debug-diagnostico#report)
-3. Abre una incidencia en el proyecto. Elimina las rutas personales de la salida de la terminal. Conserva en privado tu base, tus archivos de clave, PIN y códigos de recuperación. [Incidencias en GitLab](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
+3. Elimina las rutas personales de la salida de la terminal. Conserva en privado tu base, tus archivos de clave, PIN y códigos de recuperación. Elige una de las dos plataformas para comunicar la incidencia. [Incidencias en GitHub](https://github.com/xXSunfaceXx/VapiCore/issues) · [Incidencias en GitLab](https://gitlab.com/xXSunfaceXx/VapiCore/-/issues)
 
 [Ayuda técnica](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Ayuda-tecnica)
