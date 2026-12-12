@@ -1,1 +1,1 @@
-VapiCore 0.2.0-beta · [Lizenzen · Licenses · Licences · Licencias](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Licenses)
+[VapiCore Wiki](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Home) · [Lizenz & Bildnachweise · License & credits](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Licenses)

@@ -1,24 +1,24 @@
 # Handbuch
 
-VapiCore 0.2.0-beta
+Hier findest du die Bedienung der App vom ersten Datenordner bis zur Auswertung deiner Rezepte.
 
 [Deutsch](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Handbuch) · [English](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/User-Manual) · [Français](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manuel) · [Español](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manual-de-usuario)
 
-[Technische Hilfe](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Technische-Hilfe)
+[Installation und Fehlerhilfe](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Technische-Hilfe)
 
-## Erste Schritte
+## <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/user-database.png" width="26" height="26" alt=""> Erste Schritte
 
 - [Grundlagen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Grundlagen)
 - [Einrichten & entsperren](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Einrichten-entsperren)
 - [Oberfläche & Tabellen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Oberflache-Tabellen)
 
-## Zutaten & Mischen
+## <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/navigation/Rechner.png" width="26" height="26" alt=""> Zutaten & Mischen
 
 - [Zutaten verwalten](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Zutaten-verwalten)
 - [Rechner](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Rechner)
 - [Basenrechner](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Basenrechner)
 
-## Rezepte & Bestand
+## <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/navigation/Rezepte.png" width="26" height="26" alt=""> Rezepte & Bestand
 
 - [Rezepte](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Rezepte)
 - [Premixe](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Premixe)
@@ -27,12 +27,12 @@ VapiCore 0.2.0-beta
 - [Lagermanager](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Lagermanager)
 - [Kaufliste & Einkäufe](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Kaufliste-Einkaufe)
 
-## Auswerten
+## <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/navigation/Statistik.png" width="26" height="26" alt=""> Auswerten
 
 - [Statistik](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Statistik)
 - [Aromakarte](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Aromakarte)
 
-## Anpassen
+## <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/appearance-theme.png" width="26" height="26" alt=""> Anpassen
 
 - [Erscheinungsbild & Bedienung](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Erscheinungsbild-Bedienung)
 - [Sprache & Übersetzungen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Sprache-Ubersetzungen)
@@ -44,7 +44,7 @@ VapiCore 0.2.0-beta
 - [Netzwerk, ATF & App-Updates](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Netzwerk-ATF-App-Updates)
 - [Debug & Diagnose](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Debug-Diagnose)
 
-## Daten & Hilfe
+## <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/backup.png" width="26" height="26" alt=""> Daten & Hilfe
 
 - [Import, Export & Vorlagen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Import-Export-Vorlagen)
 - [ATF-Katalog & Aromastatistik](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-ATF-Katalog-Aromastatistik)

@@ -1,9 +1,21 @@
-# Licenses
+# Lizenz & Bildnachweise · License & credits
 
-VapiCore manual and Vapimoji artwork · AGPL-3.0-or-later.
+**VapiCore · GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later)**
 
-[License text](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/LICENSE) · [Vapimoji copyright and contact](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/licenses/Vapimoji-AGPL-3.0-or-later.txt)
+Diese Projektlizenz gilt für die Wiki-Texte und die eigenen Vapimoji. / This project license covers the wiki text and original Vapimoji artwork. / Cette licence couvre les textes du wiki et les illustrations Vapimoji originales. / Esta licencia cubre los textos del wiki y las ilustraciones Vapimoji originales.
 
-The table controls for column settings and row height use OpenMoji artwork by the OpenMoji contributors (CC BY-SA 4.0). Their original SVG files accompany the PNG renditions used here.
+[Vollständiger Lizenztext · Full project license](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/LICENSE)
 
-[OpenMoji](https://openmoji.org/) · [OpenMoji license](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/licenses/OpenMoji-CC-BY-SA-4.0.txt) · [Column settings](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/original/overview.svg) · [Row height](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/original/sort.svg)
+## Vapimoji
+
+Copyright © 2026 xXSunfaceXx. The VapiCore logo, navigation and action icons, and the mint, vanilla and orange illustrations on the masthead are original project artwork. Their SVG sources accompany the PNG renderings.
+
+[GitHub](https://github.com/xXSunfaceXx/VapiCore) · [GitLab](https://gitlab.com/xXSunfaceXx/VapiCore) · [Masthead SVG](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/brand/vapicore-wiki.svg) · [VapiCore](https://vapicore.xyz/)
+
+## OpenMoji
+
+The **column settings** and **row height** symbols are by the OpenMoji contributors. The original SVG artwork is unchanged. The PNG copies are rasterizations of those SVGs and carry the same Creative Commons Attribution-ShareAlike 4.0 International license.
+
+[OpenMoji](https://openmoji.org/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Column settings SVG](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/original/overview.svg) · [Row height SVG](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/original/sort.svg)
+
+Navigation badges use [Shields.io](https://shields.io/badges/static-badge).
