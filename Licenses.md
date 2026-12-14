@@ -19,4 +19,4 @@ App-Lizenznachweise · App notices · `THIRD_PARTY_NOTICES.md`
 
 </details>
 
-[GitHub](https://github.com/xXSunfaceXx/VapiCore) · [GitLab](https://gitlab.com/xXSunfaceXx/VapiCore) · [VapiCore](https://vapicore.xyz/) · Badges by [Shields.io](https://shields.io/badges/static-badge)
+[GitHub](https://github.com/xXSunfaceXx/VapiCore) · [GitLab](https://gitlab.com/xXSunfaceXx/VapiCore) · Badges by [Shields.io](https://shields.io/badges/static-badge)
