@@ -24,7 +24,7 @@ Check free disk space, write protection and the connection to the drive. Quit an
 
 Check the selected method. **FIDO2** and **OpenPGP** are separate functions. Plug the key in directly and use the device check under OpenPGP, or query the FIDO2 key under FIDO2.
 
-For OpenPGP on Linux, `gpg --card-status` in a terminal shows whether GnuPG can reach the card. If the command is missing, install GnuPG through your distribution's software manager. If the card is detected but its public certificate is missing, choose the public key file in VapiCore, compare the fingerprint and confirm the import. Quit and reopen the Flatpak if the GnuPG agent was started after VapiCore. [Hardware keys and key files](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Password-additional-protection#factor)
+For OpenPGP on Linux, `gpg --card-status` in a terminal shows whether GnuPG can reach the card. If the command is missing, install GnuPG through your distribution's software manager. If the public certificate travels with the database, insert the card and choose **Check key** when unlocking. If the certificate is missing on this computer, VapiCore shows the fingerprint. Confirm the import into your local GnuPG keyring. If the database has no copy, choose **Choose public key file** and open the public file for your card. Quit and reopen the Flatpak if the GnuPG agent was started after VapiCore. [Hardware keys and key files](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Password-additional-protection#factor)
 
 <a name="report"></a>
 

@@ -8,7 +8,7 @@ A database contains your ingredients, recipes, stock and settings. The data fold
 
 ## Understand the storage location
 
-In a portable installation, the launch location may determine the data location. Quit VapiCore completely before removing a USB drive or manually moving database files.
+The portable version remembers your folder choice on the USB drive. If an external folder is unavailable on another computer, choose a folder at startup. Quit VapiCore before removing the drive.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Data folder, database profile & copy**
 

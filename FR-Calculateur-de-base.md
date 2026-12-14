@@ -23,7 +23,7 @@ Le volume total souhaité de la base finale. Lorsque la saisie libre est désact
 
 **Concentration (mg/ml)**
 
-La concentration en nicotine souhaitée du résultat. Une cible positive nécessite une source nicotinée adaptée. Une source trop faible ne permet pas d’atteindre toutes les cibles.
+Pour une cible sans nicotine, choisissez uniquement du PG, de la VG ou une base VPG sans nicotine. Si vous choisissez une source nicotinée, indiquez un taux cible supérieur à 0 mg/ml. En mode quantités libres, le taux dépend des volumes utilisés.
 
 **PG % & VG %**
 

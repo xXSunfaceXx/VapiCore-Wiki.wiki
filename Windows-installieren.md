@@ -6,6 +6,8 @@
 
 Für einen festen PC empfiehlt sich der EXE-Installer. Für einen USB-Stick oder einen Test in einem eigenen Ordner gibt es das portable ZIP. Unter **Einstellungen → System → Info → Systemtyp** siehst du die Architektur deines PCs. Für einen 64-Bit-PC mit Intel- oder AMD-Prozessor passt **x64**. Wähle das dazu veröffentlichte Paket.
 
+[Aus dem Quellcode bauen](#source)
+
 <a name="installer"></a>
 
 ## EXE mit Eintrag im Startmenü
@@ -29,5 +31,22 @@ Für einen festen PC empfiehlt sich der EXE-Installer. Für einen USB-Stick oder
 ## Download oder Herausgeber prüfen
 
 Windows kann bei einem unbekannten Herausgeber einen SmartScreen-Hinweis zeigen. Vergleiche die Herkunft des Downloads und, wenn veröffentlicht, die SHA-256-Prüfsumme der **heruntergeladenen** EXE oder ZIP mit der Angabe bei genau diesem Paket. In PowerShell im Downloadordner funktioniert z. B. `Get-FileHash -LiteralPath '.\VapiCore.zip' -Algorithm SHA256`. Ersetze den Beispielnamen durch deinen Dateinamen. Weicht die Prüfsumme ab, verwerfe diesen Download. Auf einem verwalteten PC hilft die zuständige IT bei einer Richtliniensperre. [Microsoft zu Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
+
+<a name="source"></a>
+
+## VapiCore selbst aus dem Quellcode bauen
+
+Lade den Quellcode der gewünschten Version aus dem [VapiCore-Projekt auf GitHub](https://github.com/xXSunfaceXx/VapiCore) herunter und entpacke ihn. Öffne PowerShell im Ordner mit `BUILDING.md`. Dort findest du auch die genaue Liste der benötigten Werkzeuge.
+
+Der erste Befehl prüft die Voraussetzungen, ohne etwas zu installieren. Der zweite bietet an, fehlende Systempakete nach deiner Bestätigung zu installieren, und erstellt das Paket. Sind alle Systemwerkzeuge vorhanden, kannst du `-Install` weglassen.
+
+```powershell
+.\build-windows.cmd portable -Check
+.\build-windows.cmd portable -Install
+```
+
+Für den EXE-Installer ersetze `portable` in beiden Befehlen durch `nsis`.
+
+Zum Herunterladen der Abhängigkeiten brauchst du eine Internetverbindung. Das fertige Paket liegt in `out/`. Eigene Builds erhalten keine offiziellen App-Updates. Für eine neue Version wiederholst du die Schritte mit dem neuen Quellcode.
 
 [Technische Hilfe](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Technische-Hilfe)

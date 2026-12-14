@@ -48,11 +48,15 @@ Activez Créer un fichier clé pour en générer un, ou choisissez-en un avec V�
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/fido.png" width="20" height="20" alt=""> **Interroger la clé FIDO2**
 
-Branchez une clé FIDO2 compatible et lancez la vérification. Saisissez le code PIN utilisateur de la clé dans la fenêtre séparée. Lors de la configuration, la clé peut clignoter deux fois. Le premier contact l’enregistre et le second confirme ce nouvel accès. Lors des déverrouillages suivants, VapiCore demande une seule confirmation à la clé enregistrée.
+Branchez une clé FIDO2 compatible et lancez la vérification. Saisissez le code PIN utilisateur de la clé dans la fenêtre séparée. Dans la fenêtre de saisie du code PIN de VapiCore, faites un clic droit dans le champ pour afficher « Coller ». Lors de la configuration, la clé peut clignoter deux fois. Le premier contact l’enregistre et le second confirme ce nouvel accès. Lors des déverrouillages suivants, VapiCore demande une seule confirmation à la clé enregistrée. Dans la fenêtre Sécurité Windows, choisissez la clé de sécurité externe. Windows enregistre un identifiant sur la clé lors de la configuration. Si vous annulez, cet identifiant peut rester sur la clé. La protection de la base de données change après votre confirmation dans VapiCore.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/openpgp.png" width="20" height="20" alt=""> **OpenPGP & vérifier les appareils**
 
-Insérez la carte et lancez la vérification des appareils. Si VapiCore détecte la carte mais que sa clé publique manque, cliquez sur « Choisir le fichier de clé publique ». Vous trouverez ce fichier (souvent .asc) dans la sauvegarde de la carte. Avec PureBoot, vous pouvez exporter la clé publique actuelle depuis le menu de démarrage. VapiCore compare le fichier à la clé de chiffrement de la carte. Cliquez sur « Importer » pour enregistrer la clé publique correspondante dans le trousseau GnuPG de cet ordinateur. La confirmation du fichier utilise le thème de VapiCore. Poursuivez avec la carte sélectionnée. Si un code PIN est nécessaire, suivez les indications de GnuPG ou de votre lecteur de carte. Sur un nouvel ordinateur, vous pouvez aussi choisir le fichier lors du déverrouillage.
+GnuPG a besoin du certificat public de la carte sur chaque ordinateur. Saisissez le code PIN dans la fenêtre de GnuPG ou sur le lecteur de carte. Insérez la carte et lancez la vérification des appareils. Si le certificat manque, choisissez « Choisir le fichier de clé publique » et ouvrez le fichier public de votre sauvegarde de carte (souvent .asc). PureBoot permet aussi de l’exporter depuis le menu de démarrage. VapiCore vérifie qu’il correspond à la carte. Confirmez avec « Importer » pour l’ajouter au trousseau GnuPG de cet ordinateur. Sur un nouvel ordinateur, choisissez « Vérifier la clé » si le certificat accompagne la base. Sous Windows, installez GnuPG, par exemple avec Gpg4win. Vérifiez la carte avec gpg --card-status. Si elle manque, débranchez les autres clés et fermez les applications qui utilisent le lecteur.
+
+**Conserver la clé publique avec la base de données**
+
+Cette option est cochée lors de la configuration de la carte. VapiCore enregistre le certificat public dans le fichier .access.json à côté de la base. Emportez les deux fichiers ensemble ou créez une sauvegarde ZIP de la base. Le certificat peut contenir un nom et une adresse e-mail. Sur le nouvel ordinateur, insérez la carte, choisissez « Vérifier la clé » et confirmez l’importation si nécessaire. Déverrouillez ensuite la base avec la carte et le mot de passe habituel. Si le certificat manque, vous pouvez choisir son fichier public lors du déverrouillage. Dans la protection supplémentaire, vous pouvez aussi modifier cette option pour une carte déjà configurée. Les sauvegardes existantes conservent leur contenu.
 
 **Confirmer la protection**
 
@@ -60,7 +64,7 @@ Vérifiez la clé et confirmez que vous avez lu le rappel sur sa conservation. V
 
 **Retirer les clés supplémentaires**
 
-Saisissez le mot de passe actuel de la base et confirmez pour retirer toutes les clés supplémentaires enregistrées. La base reste protégée par mot de passe. Votre fichier clé est conservé.
+Dans Protection supplémentaire, choisissez le retrait des clés. Si vous avez plusieurs clés, cochez uniquement celles à retirer. Saisissez le mot de passe de la base et confirmez. VapiCore vérifie les clés que vous gardez. Sélectionnez le fichier clé existant ou validez la demande de chaque appareil. La clé retirée n’est pas nécessaire. Votre mot de passe, les réglages TOTP et le fichier clé sur le disque restent inchangés.
 
 <a name="lock"></a>
 

@@ -10,7 +10,7 @@ The ingredient list is your personal stash. Maintain the product data used to ca
 
 1. Use the plus button to open a new ingredient. Alternatively, use Import to load a supported file. Catalog flavors can also be added to your ingredients through the shopping list.
 2. Enter the name and manufacturer and choose the correct type. Check the composition and add details such as price, stock and a note.
-3. Save the ingredient. Details shows its information without editing. Use Edit in the context menu to change it later.
+3. Save the ingredient. Details shows its information without editing. Use Edit in the context menu to change it later. After adding an ingredient, the form clears for the next one.
 
 <a name="identity"></a>
 

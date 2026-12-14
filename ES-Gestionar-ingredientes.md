@@ -10,7 +10,7 @@ La lista de ingredientes es tu reserva personal. Aquí mantienes los datos de lo
 
 1. El botón más abre un ingrediente nuevo. También puedes usar Importar para cargar un archivo compatible. Los aromas del catálogo pueden añadirse a tus ingredientes desde la lista de compras.
 2. Introduce nombre y fabricante y elige el tipo correcto. Comprueba la composición y añade los datos que necesites, como precio, existencias y notas.
-3. Guarda el ingrediente. Detalles muestra sus datos sin editarlos. Utiliza Editar en el menú contextual para cambiarlos después.
+3. Guarda el ingrediente. Detalles muestra sus datos sin editarlos. Utiliza Editar en el menú contextual para cambiarlos después. Al añadir el ingrediente, el formulario se vacía para que puedas introducir el siguiente.
 
 <a name="identity"></a>
 

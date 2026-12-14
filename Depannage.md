@@ -24,7 +24,7 @@ Vérifie l’espace libre, la protection en écriture et la connexion du support
 
 Vérifie la méthode sélectionnée. **FIDO2** et **OpenPGP** ont chacun leur propre commande. Branche la clé directement et lance la recherche des périphériques dans OpenPGP, ou l’interrogation de la clé dans FIDO2.
 
-Pour OpenPGP sous Linux, `gpg --card-status` dans le terminal indique si GnuPG accède à la carte. Si la commande est introuvable, installe GnuPG via la logithèque de ta distribution. Si la carte est reconnue mais que son certificat public manque, sélectionne son fichier de clé publique dans VapiCore, compare l’empreinte affichée et confirme l’importation. Quitte puis relance le Flatpak si l’agent GnuPG a démarré après l’application. [Clé matérielle et fichier de clé](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Mot-de-passe-protection-supplementaire#factor)
+Pour OpenPGP sous Linux, `gpg --card-status` dans le terminal indique si GnuPG accède à la carte. Si la commande est introuvable, installe GnuPG via la logithèque de ta distribution. Si le certificat public accompagne la base, insère la carte et sélectionne **Vérifier la clé** au déverrouillage. Si le certificat manque sur cet ordinateur, VapiCore affiche son empreinte. Confirme son importation dans ton trousseau GnuPG local. Si la base ne contient pas de copie, sélectionne le fichier de clé publique de ta carte dans VapiCore. Quitte puis relance le Flatpak si l’agent GnuPG a démarré après l’application. [Clé matérielle et fichier de clé](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Mot-de-passe-protection-supplementaire#factor)
 
 <a name="report"></a>
 

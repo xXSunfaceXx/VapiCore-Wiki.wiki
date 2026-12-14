@@ -12,6 +12,7 @@ Du brauchst einen Linux-Desktop, ein Paket für deinen Rechner und einen Ordner,
 | die App als einzelne Datei starten | [AppImage](#appimage) |
 | das Programm in einem festen Ordner entpacken | [TAR.GZ](#tar) |
 | Programm und Daten gemeinsam mitnehmen | [Portables ZIP](#portable) |
+| VapiCore selbst erstellen | [Aus dem Quellcode bauen](#source) |
 
 <a name="flatpak"></a>
 
@@ -58,5 +59,22 @@ Entpacke das gesamte **.tar.gz** in einen beschreibbaren Ordner. Öffne den entp
 ## Portables ZIP auf einem USB-Stick
 
 Entpacke das ganze ZIP auf ein beschreibbares Laufwerk. Bei x64 liegt der Starter unter `VapiCore/Linux-x64/VapiCore.AppImage`. Bei der Einrichtung entsteht daneben im äußeren VapiCore-Ordner **VapiCore_Data**. So nimmst du Programm, Datenbank und Einstellungen gemeinsam mit. Beende die App vollständig, bevor du den Stick auswirfst. Verhindert der Datenträger das Ausführen, starte die passende App von der internen Platte und wähle den Datenordner auf dem Stick. [Datenordner auswählen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Datenbank-Datenordner#location)
+
+<a name="source"></a>
+
+## VapiCore selbst aus dem Quellcode bauen
+
+Lade den Quellcode der gewünschten Version aus dem [VapiCore-Projekt auf GitHub](https://github.com/xXSunfaceXx/VapiCore) herunter und entpacke ihn. Öffne ein Terminal im Ordner mit `BUILDING.md`. Dort findest du auch die genaue Liste der benötigten Werkzeuge.
+
+Der erste Befehl prüft die Voraussetzungen, ohne etwas zu installieren. Der zweite bietet an, fehlende Systempakete nach deiner Bestätigung zu installieren, und erstellt das Paket. Sind alle Systemwerkzeuge vorhanden, kannst du `--install` weglassen.
+
+```sh
+bash build-linux.sh appimage --check
+bash build-linux.sh appimage --install
+```
+
+Für ein anderes Format ersetze `appimage` in beiden Befehlen durch `flatpak`, `tar` für TAR.GZ oder `portable` für das portable ZIP.
+
+Zum Herunterladen der Abhängigkeiten brauchst du eine Internetverbindung. Das fertige Paket liegt in `out/`. Eigene Builds erhalten keine offiziellen App-Updates. Für eine neue Version wiederholst du die Schritte mit dem neuen Quellcode.
 
 [Technische Hilfe](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Technische-Hilfe)

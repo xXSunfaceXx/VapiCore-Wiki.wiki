@@ -31,7 +31,13 @@ To open the backup, extract the entire ZIP into an empty folder. In the setup as
 
 ### My OpenPGP card is detected. How do I add its public key?
 
-Insert the card and choose “Check devices”. If VapiCore finds the card but its public key is missing, choose “Choose public key file”. Look for this file (often .asc) in your card backup. With PureBoot you can export the current public key from the boot menu. VapiCore checks the file against the encryption key on your card. Choose “Import” to save the matching public key in this computer’s GnuPG keyring. The file confirmation uses your VapiCore theme. Continue with the selected card. If a PIN is needed, follow the prompt from GnuPG or your card reader. On a new computer you can also choose the file when unlocking the database.
+GnuPG needs the card’s public certificate on each computer. Enter the PIN in the GnuPG window or on the card reader. Insert the card and choose “Check devices”. If the certificate is missing, choose “Choose public key file” and open the public file from your card backup (often .asc). PureBoot can also export it from the boot menu. VapiCore checks that it matches the card. Choose “Import” to add it to this computer’s GnuPG keyring. On a new computer, choose “Check key” if the certificate is included with the database. On Windows you need GnuPG, available with Gpg4win. Check the card with gpg --card-status. If it is missing, unplug other security keys and close other smartcard programs.
+
+[Hardware key & key file](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Password-additional-protection#factor)
+
+### How do I remove just one of my additional keys?
+
+Under Additional protection, choose the option to remove keys. If you have several keys, select only those you want to remove. Enter your database password and confirm. VapiCore verifies the keys you keep. Select the existing key file or respond to the prompt for each device. You do not need the key you are removing. Your password, TOTP settings and the key file on disk stay unchanged.
 
 [Hardware key & key file](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Password-additional-protection#factor)
 

@@ -12,6 +12,7 @@ You need a Linux desktop, a package that matches the computer and a folder you c
 | launch a single application file | [AppImage](#appimage) |
 | keep the extracted program in a fixed folder | [TAR.GZ](#tar) |
 | carry the app and data on a USB drive | [Portable ZIP](#portable) |
+| build VapiCore myself | [Build from source](#source) |
 
 <a name="flatpak"></a>
 
@@ -58,5 +59,22 @@ Extract the entire **.tar.gz** archive into a writable folder. Open the extracte
 ## Use the portable ZIP on a USB drive
 
 Extract the full ZIP onto a writable drive. On x64, launch `VapiCore/Linux-x64/VapiCore.AppImage`. Setup creates **VapiCore_Data** inside the outer VapiCore folder, alongside the program directory. Take the whole folder when moving the app and data. Quit VapiCore fully before ejecting the drive. If the drive disallows running programs, launch a local copy of the app and choose the data folder on the drive. [Choose a data folder](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Database-data-folder#location)
+
+<a name="source"></a>
+
+## Build VapiCore from source
+
+Download the source code for the version you want from the [VapiCore project on GitHub](https://github.com/xXSunfaceXx/VapiCore) and extract it. Open a terminal in the folder containing `BUILDING.md`. That file lists the required tools.
+
+The first command checks the prerequisites without installing anything. The second offers to install missing system packages after confirmation, then builds the package. If the system tools are already installed, you can omit `--install`.
+
+```sh
+bash build-linux.sh appimage --check
+bash build-linux.sh appimage --install
+```
+
+For another format, replace `appimage` in both commands with `flatpak`, `tar` for TAR.GZ or `portable` for a portable ZIP.
+
+The build needs an internet connection to fetch dependencies. Look for your package in `out/`. Local builds do not receive official app updates. To update, repeat these steps with the new source code.
 
 [Technical help](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Technical-Help)

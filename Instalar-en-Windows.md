@@ -6,6 +6,8 @@
 
 Elige el instalador EXE para un PC fijo o el ZIP portátil para una memoria USB o una carpeta de prueba independiente. En **Configuración → Sistema → Acerca de → Tipo de sistema** puedes comprobar la arquitectura. Para un PC Intel o AMD de 64 bits, elige el paquete **x64**.
 
+[Compilar desde el código fuente](#source)
+
 <a name="installer"></a>
 
 ## Instalar el EXE y abrir VapiCore desde Inicio
@@ -29,5 +31,22 @@ Elige el instalador EXE para un PC fijo o el ZIP portátil para una memoria USB 
 ## Comprobar la descarga o un aviso de editor desconocido
 
 SmartScreen puede mostrar un aviso si desconoce al editor. Comprueba el origen de la descarga y, si está disponible, compara la suma SHA-256 del instalador o del ZIP descargado con la publicada para ese archivo exacto. En PowerShell, desde la carpeta de la descarga, puedes usar `Get-FileHash -LiteralPath '.\VapiCore.zip' -Algorithm SHA256`. Sustituye el nombre de ejemplo por el de tu archivo. Descarta la descarga si las sumas difieren. Si un equipo administrado bloquea el programa, consulta a su responsable. [Guía de Microsoft sobre Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
+
+<a name="source"></a>
+
+## Compilar VapiCore desde el código fuente
+
+Descarga el código fuente de la versión que quieras del [proyecto VapiCore en GitHub](https://github.com/xXSunfaceXx/VapiCore) y descomprímelo. Abre PowerShell en la carpeta que contiene `BUILDING.md`. Ese archivo enumera las herramientas necesarias.
+
+El primer comando comprueba los requisitos sin instalar nada. El segundo te ofrece instalar los paquetes del sistema que falten, pide tu confirmación y genera el paquete. Si ya tienes las herramientas del sistema, puedes omitir `-Install`.
+
+```powershell
+.\build-windows.cmd portable -Check
+.\build-windows.cmd portable -Install
+```
+
+Para crear el instalador EXE, sustituye `portable` por `nsis` en ambos comandos.
+
+La compilación requiere conexión a Internet para descargar las dependencias. Encontrarás el paquete en `out/`. Las compilaciones locales no reciben actualizaciones oficiales de la aplicación. Para actualizar, repite estos pasos con el nuevo código fuente.
 
 [Ayuda técnica](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Ayuda-tecnica)

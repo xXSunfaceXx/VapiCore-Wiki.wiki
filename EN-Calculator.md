@@ -137,11 +137,11 @@ The save icon stores the current recipe. If a production option is active, the c
 
 **Make liquid & Make premix**
 
-With stock automation enabled, this switch adds an actual preparation. Required quantities are consumed from the selected ingredients. Depending on mode, it creates a finished liquid or premix stock. Without this switch, only the recipe is saved.
+In premix mode, turn on “Make premix” before saving. The ingredients used are deducted and the concentrate is added to stock. In recipe mode you can also save the formula without making a batch.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/steep-days.png" width="20" height="20" alt=""> **Start steep timer**
 
-Without stock automation, this records a liquid with its steep time without deducting ingredient stock. It is intended for liquids and is disabled in premix mode.
+With stock automation off, you can record a liquid and its steep time in the calculator without deducting ingredients. The price shown is then a preview only. When you remix from the recipe list, VapiCore saves the known costs of the selected ingredients even without a stock deduction. This switch is disabled in premix mode.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/ingredient-inventory.png" width="20" height="20" alt=""> **Mix from stock**
 

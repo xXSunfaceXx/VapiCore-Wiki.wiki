@@ -31,7 +31,13 @@ Para abrir la copia, extrae todo el ZIP en una carpeta vacía. En el asistente d
 
 ### La aplicación detecta mi tarjeta OpenPGP. ¿Cómo añado su clave pública?
 
-Inserta la tarjeta e inicia la comprobación de dispositivos. Si VapiCore detecta la tarjeta pero falta su clave pública, pulsa «Elegir archivo de clave pública». Busca el archivo (normalmente .asc) en la copia de seguridad de tu tarjeta. Con PureBoot puedes exportar la clave pública actual desde el menú de arranque. VapiCore compara el archivo con la clave de cifrado de la tarjeta. Pulsa «Importar» para guardar la clave pública correspondiente en el llavero GnuPG de este equipo. La confirmación del archivo usa el tema de VapiCore. Continúa con la tarjeta seleccionada. Si se necesita un PIN, sigue las indicaciones de GnuPG o de tu lector de tarjetas. En un equipo nuevo también puedes elegir el archivo al desbloquear la base de datos.
+GnuPG necesita el certificado público de la tarjeta en cada equipo. Introduce el PIN en la ventana de GnuPG o en el lector de tarjetas. Inserta la tarjeta y comprueba los dispositivos. Si falta el certificado, pulsa «Elegir archivo de clave pública» y abre el archivo público de la copia de seguridad de tu tarjeta (suele terminar en .asc). PureBoot también permite exportarlo desde el menú de arranque. VapiCore comprueba que coincide con la tarjeta. Pulsa «Importar» para añadirlo al llavero de GnuPG de este equipo. En un equipo nuevo, pulsa «Comprobar clave» si el certificado acompaña a la base de datos. En Windows necesitas GnuPG, incluido en Gpg4win. Comprueba la tarjeta con gpg --card-status. Si no aparece, desconecta otras llaves y cierra las aplicaciones que utilicen el lector.
+
+[Llave física & archivo de clave](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/ES-Contrasena-proteccion-adicional#factor)
+
+### ¿Cómo quito solo una de mis llaves adicionales?
+
+En Protección adicional, elige la opción para quitar llaves. Si tienes varias, marca solo las que quieras quitar. Introduce la contraseña de la base de datos y confirma. VapiCore comprueba las llaves que conservas. Selecciona el archivo de clave existente o confirma la solicitud de cada dispositivo. No necesitas la llave que quitas. La contraseña, la configuración de TOTP y el archivo de clave del disco se mantienen sin cambios.
 
 [Llave física & archivo de clave](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/ES-Contrasena-proteccion-adicional#factor)
 

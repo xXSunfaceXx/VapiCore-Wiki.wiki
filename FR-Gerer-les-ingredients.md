@@ -10,7 +10,7 @@ La liste des ingrédients est votre réserve personnelle. Elle contient les donn
 
 1. Le bouton plus ouvre un nouvel ingrédient. Vous pouvez aussi utiliser Importer pour charger un fichier pris en charge. Les arômes du catalogue peuvent rejoindre vos ingrédients depuis la liste d’achats.
 2. Saisissez le nom et le fabricant, puis choisissez le bon type. Vérifiez la composition et complétez le prix, le stock ou les commentaires souhaités.
-3. Enregistrez l’ingrédient. Détails affiche ses informations sans les modifier. Utilisez Modifier dans le menu contextuel pour les changer ensuite.
+3. Enregistrez l’ingrédient. Détails affiche ses informations sans les modifier. Utilisez Modifier dans le menu contextuel pour les changer ensuite. Après l’ajout, le formulaire se vide pour la saisie de l’ingrédient suivant.
 
 <a name="identity"></a>
 

@@ -12,6 +12,7 @@ Il te faut un bureau Linux, un paquet adapté à ton ordinateur et un dossier da
 | lancer un seul fichier | [AppImage](#appimage) |
 | garder le programme dans un dossier fixe | [TAR.GZ](#tar) |
 | emporter le programme et mes données | [ZIP portable](#portable) |
+| créer mon propre paquet | [Compiler à partir du code source](#source) |
 
 <a name="flatpak"></a>
 
@@ -58,5 +59,22 @@ Extrais tout le contenu du **.tar.gz** dans un dossier accessible en écriture. 
 ## Utiliser le ZIP portable sur une clé USB
 
 Extrais l’archive entière sur un support accessible en écriture. Pour x64, lance `VapiCore/Linux-x64/VapiCore.AppImage`. La configuration crée **VapiCore_Data** dans le dossier VapiCore principal, à côté du dossier du programme. Emporte le dossier principal entier et quitte complètement l’application avant d’éjecter la clé. Si le support interdit l’exécution, lance VapiCore depuis le disque interne et sélectionne le dossier de données de la clé. [Choisir le dossier de données](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Base-dossier-de-donnees#location)
+
+<a name="source"></a>
+
+## Compiler VapiCore à partir du code source
+
+Télécharge le code source de la version souhaitée depuis le [projet VapiCore sur GitHub](https://github.com/xXSunfaceXx/VapiCore) et décompresse-le. Ouvre un terminal dans le dossier contenant `BUILDING.md`. Ce fichier indique les outils nécessaires.
+
+La première commande vérifie les prérequis sans rien installer. La deuxième propose d’installer les paquets système manquants après confirmation, puis crée le paquet. Si les outils système sont déjà installés, tu peux omettre `--install`.
+
+```sh
+bash build-linux.sh appimage --check
+bash build-linux.sh appimage --install
+```
+
+Pour un autre format, remplace `appimage` dans les deux commandes par `flatpak`, `tar` pour une archive TAR.GZ ou `portable` pour un ZIP portable.
+
+La compilation nécessite une connexion Internet pour télécharger les dépendances. Tu trouveras le paquet dans `out/`. Les versions compilées localement ne reçoivent pas les mises à jour officielles de l’application. Pour changer de version, répète ces étapes avec le nouveau code source.
 
 [Aide technique](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Aide-technique)

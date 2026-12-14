@@ -54,9 +54,17 @@ Automatic checks GitHub first. If GitHub is temporarily unavailable, VapiCore tr
 
 A matching update produces a footer notice. Open it and follow the offered action. Downloading alone does not install anything. If Restart and install is offered, save pending work first and wait for completion.
 
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Flatpak with the update service**
+
+Click the bell in the footer and choose “Download in browser”. VapiCore only verifies the update information. Once the download finishes, save your work and quit VapiCore. Open the downloaded .flatpak file and confirm the update in the system installer.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Linux archive (.tar.gz)**
+
+Click the bell in the footer and choose “Save archive as…”. VapiCore downloads and verifies the archive. Choose a folder and confirm the file name in the save dialog. Save your work and quit VapiCore. Extract the .tar.gz file to a new folder and launch VapiCore there. If you use a menu entry, recreate it from the new copy. Keep your database folder.
+
 **Cancel**
 
-While the app checks for an update, downloads it or verifies it, Cancel stops that operation. The action appears on the settings page and in the footer progress message. Replacing the app files after installation starts is a separate step.
+While VapiCore checks for updates, downloads an update or verifies it, click “Cancel” in the settings or footer to stop it. Cancel a Flatpak download in your browser. “Cancel” cannot stop an installation already in progress.
 
 ## Related chapters
 

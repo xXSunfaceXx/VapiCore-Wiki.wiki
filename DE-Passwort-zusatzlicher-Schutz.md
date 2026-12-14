@@ -16,7 +16,7 @@ Aktivieren verlangt ein neues Passwort und dessen Wiederholung. Ändern verlangt
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/database-decrypt.png" width="20" height="20" alt=""> **Verschlüsselung entfernen**
 
-Um die Datenbank unverschlüsselt zu speichern, deaktiviere zuerst TOTP, falls es aktiv ist. Eingerichtete Zusatzschlüssel entfernst du gemeinsam. Gib anschließend dein Passwort ein und bestätige das Entfernen des Passwortschutzes.
+Um die Datenbank unverschlüsselt zu speichern, deaktiviere zuerst TOTP, falls es aktiv ist. Entferne dann alle Zusatzschlüssel, einzeln oder gemeinsam. Gib anschließend dein Passwort ein und bestätige das Entfernen des Passwortschutzes.
 
 <a name="totp"></a>
 
@@ -48,11 +48,15 @@ Aktiviere Neue Schlüsseldatei erstellen, um eine Datei anzulegen, oder wähle e
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/fido.png" width="20" height="20" alt=""> **FIDO2-Schlüssel abfragen**
 
-Schließe einen unterstützten FIDO2-Schlüssel an und starte die Abfrage. Gib im separaten Dialog die Benutzer-PIN des Schlüssels ein. Bei der Einrichtung kann der Schlüssel zweimal blinken. Die erste Berührung registriert ihn, die zweite bestätigt den neuen Zugang. Beim späteren Entsperren fragt VapiCore den registrierten Schlüssel einmal ab.
+Schließe einen unterstützten FIDO2-Schlüssel an und starte die Abfrage. Gib im separaten Dialog die Benutzer-PIN des Schlüssels ein. Im PIN-Fenster von VapiCore kannst du mit einem Rechtsklick ins Feld „Einfügen“ aufrufen. Bei der Einrichtung kann der Schlüssel zweimal blinken. Die erste Berührung registriert ihn, die zweite bestätigt den neuen Zugang. Beim späteren Entsperren fragt VapiCore den registrierten Schlüssel einmal ab. Im Windows-Sicherheitsdialog wähle den externen Sicherheitsschlüssel. Windows legt bei der Einrichtung einen Zugang auf dem Schlüssel an. Brichst du danach ab, kann der Eintrag auf dem Schlüssel bestehen bleiben. Erst deine Bestätigung in VapiCore ändert den Datenbankschutz.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/openpgp.png" width="20" height="20" alt=""> **OpenPGP & Geräte prüfen**
 
-Stecke die Karte ein und klicke auf „Geräte prüfen“. Erkennt VapiCore die Karte, aber ihr öffentlicher Schlüssel fehlt, klicke auf „Öffentliche Schlüsseldatei auswählen“. Die Datei (oft .asc) bekommst du aus der Sicherung deiner Karte. Bei PureBoot kannst du den aktuellen öffentlichen Schlüssel im Bootmenü exportieren. VapiCore vergleicht die Datei mit dem Entschlüsselungsschlüssel auf der Karte. Bestätige „Importieren“, um den passenden öffentlichen Schlüssel im GnuPG-Schlüsselbund dieses Computers zu speichern. Fahre mit der ausgewählten Karte fort. Die Bestätigung der Datei siehst du im VapiCore-Farbschema. Verlangt die Karte eine PIN, folge der Aufforderung von GnuPG oder deinem Kartenleser. Auf einem neuen Computer findest du dieselbe Dateiauswahl beim Entsperren.
+GnuPG braucht auf jedem Computer das öffentliche Zertifikat deiner Karte. Die PIN gibst du im Fenster von GnuPG oder am Kartenleser ein. Stecke die Karte ein und klicke auf „Geräte prüfen“. Fehlt das Zertifikat, wähle „Öffentliche Schlüsseldatei auswählen“ und öffne die öffentliche Datei aus deiner Kartensicherung (oft .asc). Bei PureBoot kannst du sie auch im Bootmenü exportieren. VapiCore prüft, ob sie zur Karte passt. Mit „Importieren“ bestätigst du die Aufnahme in den GnuPG-Schlüsselbund dieses Computers. Auf einem neuen Computer reicht „Schlüssel prüfen“, wenn das Zertifikat der Datenbank beiliegt. Unter Windows brauchst du GnuPG, zum Beispiel aus Gpg4win. Mit gpg --card-status kannst du die Karte prüfen. Wird sie nicht erkannt, ziehe weitere Sicherheitsschlüssel ab und schließe andere Kartenprogramme.
+
+**Öffentlichen Schlüssel mit der Datenbank mitnehmen**
+
+Die Mitnahme ist beim Einrichten voreingestellt. VapiCore speichert das öffentliche Zertifikat in der Begleitdatei mit der Endung .access.json. Nimm sie zusammen mit der Datenbank mit oder erstelle eine Datenbank-ZIP. Das Zertifikat kann Name und E-Mail-Adresse enthalten. Am neuen Computer steckst du die Karte ein, klickst auf „Schlüssel prüfen“ und bestätigst bei Bedarf den Import. Danach folgt die übliche Entsperrung mit Karte und Datenbankpasswort. Ohne mitgenommenes Zertifikat kannst du beim Entsperren die öffentliche Datei selbst auswählen. Unter „Zusätzlicher Schutz“ kannst du die Mitnahme auch für eine bereits eingerichtete Karte ein- oder ausschalten. Bereits erstellte Sicherungen behalten ihren Inhalt.
 
 **Schutz bestätigen**
 
@@ -60,7 +64,7 @@ Prüfe den Schlüssel und bestätige den Hinweis zur Aufbewahrung. VapiCore übe
 
 **Zusätzliche Schlüssel entfernen**
 
-Mit dem aktuellen Datenbankpasswort und deiner Bestätigung entfernst du alle eingerichteten Zusatzschlüssel. Die Datenbank bleibt passwortgeschützt. Deine Schlüsseldatei bleibt erhalten.
+Wähle unter „Zusätzlicher Schutz“ die Option zum Entfernen von Schlüsseln. Sind mehrere eingerichtet, markiere nur die, die du entfernen möchtest. Gib dein Datenbankpasswort ein und bestätige. VapiCore prüft die Schlüssel, die aktiv bleiben. Wähle dafür die bisherige Schlüsseldatei aus oder bestätige die Abfrage am jeweiligen Gerät. Den entfernten Schlüssel brauchst du dazu nicht. Passwort und TOTP bleiben unverändert. Die Schlüsseldatei auf deinem Datenträger bleibt erhalten.
 
 <a name="lock"></a>
 

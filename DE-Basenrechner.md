@@ -23,7 +23,7 @@ Das gewünschte Gesamtvolumen der fertigen Base. Bei ausgeschalteter freier Eing
 
 **Stärke (mg/ml)**
 
-Die gewünschte Nikotinstärke der Ausgabe. Für einen positiven Zielwert brauchst du eine passende Nikotinquelle. Eine Quelle mit zu geringer Stärke kann nicht jeden Zielwert erreichen.
+Für eine nikotinfreie Zielmischung wähle nur PG, VG oder VPG ohne Nikotin. Bei ausgewählter Nikotinquelle gib eine Zielstärke über 0 mg/ml ein. Im Modus mit freien Mengen ergibt sich die Stärke aus den eingesetzten Mengen.
 
 **PG % & VG %**
 

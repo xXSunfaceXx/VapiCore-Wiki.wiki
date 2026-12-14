@@ -10,11 +10,11 @@ Backups preserve an earlier database state. Restoring replaces the current state
 
 To open the backup, extract the entire ZIP into an empty folder. In the setup assistant, click “Import an existing database” and select the extracted database. Custom category icons and imported language files are included. The setup assistant can import database files up to 1 GiB.
 
-The app keeps the seven newest managed backups. Creating more backups may replace older ones. Copy important versions to a separate safe location as well.
+The app keeps the seven newest managed backups. Creating more backups may replace older ones. Copy important versions to a separate safe location as well. After an interrupted change of protection, VapiCore checks your backups the next time you open the database. If you removed encryption and still see a warning, choose “Decrypt backups with the previous password” under Database password. Enter your previous password.
 
 **Create ZIP**
 
-Choose a file name and a location, such as a USB drive. The ZIP contains the current database. An encrypted database stays encrypted.
+Choose a file name and a location, such as a USB drive. The ZIP includes the current database and instructions in README.txt. After extraction, keep the database and its .access.json file together in the same folder if that file is present. An encrypted database stays encrypted.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/backup.png" width="20" height="20" alt=""> **Automatic backups**
 

@@ -137,11 +137,11 @@ El icono de guardar registra la receta actual. Si una opción de preparación es
 
 **Preparar líquido & Preparar premezcla**
 
-Con la gestión automática de existencias, este interruptor añade una preparación real. Se consumen las cantidades necesarias de los ingredientes seleccionados. Según el modo, se crea un líquido terminado o existencias de premezcla. Sin el interruptor solo se guarda la receta.
+En el modo premezcla, activa « Preparar premezcla » antes de guardar. Se descuentan los ingredientes utilizados y se añade el concentrado a las existencias. En el modo receta también puedes guardar la fórmula sin preparar un lote.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/steep-days.png" width="20" height="20" alt=""> **Iniciar maceración**
 
-Sin gestión automática de existencias, registra un líquido con su maceración sin descontar ingredientes. Está pensado para líquidos y se desactiva en modo premezcla.
+Con la gestión automática de existencias desactivada, puedes registrar un líquido y su tiempo de maceración en la calculadora sin descontar ingredientes. El precio mostrado es entonces solo una estimación. Si vuelves a preparar el líquido desde la lista de recetas, VapiCore guarda los costes conocidos de los ingredientes elegidos incluso sin descontarlos de las existencias. Este interruptor se desactiva en modo premezcla.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/ingredient-inventory.png" width="20" height="20" alt=""> **Mezclar con existencias**
 

@@ -31,7 +31,13 @@ Zum Öffnen entpackst du das gesamte ZIP in einen leeren Ordner. Klicke im Einri
 
 ### Meine OpenPGP-Karte wird erkannt. Wie füge ich ihren öffentlichen Schlüssel hinzu?
 
-Stecke die Karte ein und klicke auf „Geräte prüfen“. Erkennt VapiCore die Karte, aber ihr öffentlicher Schlüssel fehlt, klicke auf „Öffentliche Schlüsseldatei auswählen“. Die Datei (oft .asc) bekommst du aus der Sicherung deiner Karte. Bei PureBoot kannst du den aktuellen öffentlichen Schlüssel im Bootmenü exportieren. VapiCore vergleicht die Datei mit dem Entschlüsselungsschlüssel auf der Karte. Bestätige „Importieren“, um den passenden öffentlichen Schlüssel im GnuPG-Schlüsselbund dieses Computers zu speichern. Fahre mit der ausgewählten Karte fort. Die Bestätigung der Datei siehst du im VapiCore-Farbschema. Verlangt die Karte eine PIN, folge der Aufforderung von GnuPG oder deinem Kartenleser. Auf einem neuen Computer findest du dieselbe Dateiauswahl beim Entsperren.
+GnuPG braucht auf jedem Computer das öffentliche Zertifikat deiner Karte. Die PIN gibst du im Fenster von GnuPG oder am Kartenleser ein. Stecke die Karte ein und klicke auf „Geräte prüfen“. Fehlt das Zertifikat, wähle „Öffentliche Schlüsseldatei auswählen“ und öffne die öffentliche Datei aus deiner Kartensicherung (oft .asc). Bei PureBoot kannst du sie auch im Bootmenü exportieren. VapiCore prüft, ob sie zur Karte passt. Mit „Importieren“ bestätigst du die Aufnahme in den GnuPG-Schlüsselbund dieses Computers. Auf einem neuen Computer reicht „Schlüssel prüfen“, wenn das Zertifikat der Datenbank beiliegt. Unter Windows brauchst du GnuPG, zum Beispiel aus Gpg4win. Mit gpg --card-status kannst du die Karte prüfen. Wird sie nicht erkannt, ziehe weitere Sicherheitsschlüssel ab und schließe andere Kartenprogramme.
+
+[Hardwarekey & Schlüsseldatei](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Passwort-zusatzlicher-Schutz#factor)
+
+### Wie entferne ich nur einen meiner zusätzlichen Schlüssel?
+
+Wähle unter „Zusätzlicher Schutz“ die Option zum Entfernen von Schlüsseln. Sind mehrere eingerichtet, markiere nur die, die du entfernen möchtest. Gib dein Datenbankpasswort ein und bestätige. VapiCore prüft die Schlüssel, die aktiv bleiben. Wähle dafür die bisherige Schlüsseldatei aus oder bestätige die Abfrage am jeweiligen Gerät. Den entfernten Schlüssel brauchst du dazu nicht. Passwort und TOTP bleiben unverändert. Die Schlüsseldatei auf deinem Datenträger bleibt erhalten.
 
 [Hardwarekey & Schlüsseldatei](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Passwort-zusatzlicher-Schutz#factor)
 

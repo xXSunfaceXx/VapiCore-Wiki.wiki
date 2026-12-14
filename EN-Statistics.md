@@ -16,10 +16,6 @@ The filter button beside the title opens the drawer. Choose all time, this month
 
 For a custom range, both dates bound the report and include the selected days. From cannot be after To. Days and months follow your computer’s local time.
 
-**Compare previous period**
-
-Shows comparison values from the immediately preceding period of equal length. Missing earlier records make the comparison incomplete. Leave the switch off if no comparison is needed.
-
 **Charts, tables & expandable sections**
 
 Switch between chart and table views. Open or close each section by its title. Only Consumption over time starts open. Mouse and arrow keys reveal individual chart values.

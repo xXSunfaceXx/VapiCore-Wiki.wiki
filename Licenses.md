@@ -13,7 +13,7 @@
 | --- | --- |
 | Twemoji · Twitter & contributors | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Noto Emoji · Google & contributors / Blobmoji · C1710 & contributors | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
-| Fluent Emoji · Microsoft | [MIT](https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE) |
+| [Fluent Emoji](https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE) · Microsoft · Glocke / Bell | [MIT](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/licenses/Fluent-Emoji-MIT.txt) |
 
 App-Lizenznachweise · App notices · `THIRD_PARTY_NOTICES.md`
 

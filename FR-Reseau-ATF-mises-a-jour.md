@@ -54,9 +54,17 @@ Le mode automatique consulte d’abord GitHub. Si GitHub est temporairement indi
 
 Une mise à jour adaptée produit un avis en bas. Ouvrez-le et suivez l’action proposée. Télécharger ne suffit pas à installer. Si Redémarrer et installer est proposé, enregistrez d’abord votre travail et attendez la fin.
 
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Flatpak avec service de mise à jour**
+
+Cliquez sur la cloche en bas de la fenêtre et choisissez « Télécharger dans le navigateur ». VapiCore vérifie uniquement les informations de mise à jour. Une fois le téléchargement terminé, enregistrez votre travail et quittez VapiCore. Ouvrez le fichier .flatpak téléchargé et confirmez la mise à jour dans le programme d’installation du système.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Archive Linux (.tar.gz)**
+
+Cliquez sur la cloche en bas de la fenêtre et choisissez « Enregistrer l’archive sous… ». VapiCore télécharge et vérifie l’archive. Choisissez un dossier et confirmez le nom du fichier. Enregistrez votre travail et quittez VapiCore. Extrayez le fichier .tar.gz dans un nouveau dossier et lancez VapiCore depuis ce dossier. Si vous utilisez une entrée de menu, recréez-la depuis la nouvelle copie. Conservez votre dossier de base de données.
+
 **Annuler**
 
-Pendant la recherche, le téléchargement ou la vérification d’une mise à jour, Annuler arrête cette opération. Cette action apparaît dans les paramètres et dans le message de progression en bas. Le remplacement des fichiers de l’application après le lancement de l’installation est une étape distincte.
+Pendant que VapiCore recherche, télécharge ou vérifie une mise à jour, cliquez sur « Annuler » dans les paramètres ou en bas de la fenêtre pour arrêter l’opération. Annulez le téléchargement du fichier Flatpak dans le navigateur. Le bouton « Annuler » ne peut pas interrompre une installation en cours.
 
 ## Chapitres associés
 

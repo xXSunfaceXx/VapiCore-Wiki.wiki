@@ -23,7 +23,7 @@ El volumen total deseado de la base final. Con la entrada libre desactivada, det
 
 **Concentración (mg/ml)**
 
-La concentración de nicotina deseada del resultado. Un objetivo positivo requiere una fuente adecuada de nicotina. Una fuente demasiado débil no permite alcanzar cualquier objetivo.
+Para una mezcla objetivo sin nicotina, selecciona solo PG, VG o VPG sin nicotina. Si seleccionas una fuente de nicotina, introduce una concentración objetivo superior a 0 mg/ml. En el modo de cantidades libres se calcula a partir de los volúmenes utilizados.
 
 **PG % & VG %**
 

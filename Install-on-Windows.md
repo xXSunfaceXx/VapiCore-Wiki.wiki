@@ -6,6 +6,8 @@
 
 Choose the EXE installer for a fixed PC, or the portable ZIP for a USB drive or a separate test folder. Under **Settings → System → About → System type**, check your computer's architecture. A 64-bit Intel or AMD PC uses the **x64** package.
 
+[Build from source](#source)
+
 <a name="installer"></a>
 
 ## Install the EXE and start from the Start menu
@@ -29,5 +31,22 @@ Choose the EXE installer for a fixed PC, or the portable ZIP for a USB drive or 
 ## Check a download or a publisher warning
 
 Windows may show a SmartScreen warning for an unfamiliar publisher. Check the download source and, when provided, compare the SHA-256 hash of the downloaded installer or ZIP with the one published for that exact file. For example, in PowerShell in the download folder run `Get-FileHash -LiteralPath '.\VapiCore.zip' -Algorithm SHA256`. Replace the example filename with yours. Discard the download if the hashes differ. On a managed PC, ask your administrator about policy blocks. [Microsoft's Get-FileHash guide](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
+
+<a name="source"></a>
+
+## Build VapiCore from source
+
+Download the source code for the version you want from the [VapiCore project on GitHub](https://github.com/xXSunfaceXx/VapiCore) and extract it. Open PowerShell in the folder containing `BUILDING.md`. That file lists the required tools.
+
+The first command checks the prerequisites without installing anything. The second offers to install missing system packages after confirmation, then builds the package. If the system tools are already installed, you can omit `-Install`.
+
+```powershell
+.\build-windows.cmd portable -Check
+.\build-windows.cmd portable -Install
+```
+
+For the EXE installer, replace `portable` with `nsis` in both commands.
+
+The build needs an internet connection to fetch dependencies. Look for your package in `out/`. Local builds do not receive official app updates. To update, repeat these steps with the new source code.
 
 [Technical help](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Technical-Help)

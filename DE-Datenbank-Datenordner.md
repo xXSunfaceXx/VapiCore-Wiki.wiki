@@ -8,7 +8,7 @@ Eine Datenbank enthält deine Zutaten, Rezepte, Bestände und Einstellungen. Der
 
 ## Speicherort verstehen
 
-Bei einer portablen Installation kann der Speicherort durch den Startort festgelegt sein. Beende VapiCore vollständig, bevor du den USB-Datenträger entfernst oder Datenbankdateien manuell verschiebst.
+Die portable Version merkt sich den gewählten Ordner auf dem USB-Datenträger. Ist ein externer Ordner am nächsten Rechner unerreichbar, wähle beim Start einen anderen. Beende VapiCore, bevor du den Stick entfernst.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Datenordner, Datenbankprofil & Kopieren**
 

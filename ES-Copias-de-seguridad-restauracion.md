@@ -10,11 +10,11 @@ Las copias conservan un estado anterior de la base. Restaurar sustituye el estad
 
 Para abrir la copia, extrae todo el ZIP en una carpeta vacía. En el asistente de configuración, pulsa «Importar una base de datos existente» y selecciona la base extraída. Se incluyen tus iconos de categoría y los archivos de idioma importados. El asistente de configuración admite archivos de base de datos de hasta 1 GiB.
 
-La aplicación conserva las siete copias gestionadas más recientes. Las nuevas pueden sustituir a las antiguas. Copia también los estados importantes en otro lugar seguro.
+La aplicación conserva las siete copias gestionadas más recientes. Las nuevas pueden sustituir a las antiguas. Copia también los estados importantes en otro lugar seguro. Si se interrumpe un cambio de protección, VapiCore comprueba las copias de seguridad al volver a abrir la base de datos. Si has desactivado el cifrado y sigue apareciendo un aviso, elige «Descifrar las copias con la contraseña anterior» en el apartado de la contraseña de la base de datos. Introduce la contraseña anterior.
 
 **Crear ZIP**
 
-Elige un nombre de archivo y dónde guardarlo, por ejemplo, en una memoria USB. El ZIP contiene la base de datos en su estado actual. Si la base está cifrada, seguirá cifrada.
+Elige un nombre de archivo y dónde guardarlo, por ejemplo, en una memoria USB. El ZIP incluye la base de datos actual y las instrucciones en README.txt. Al extraerlo, deja la base de datos y su archivo .access.json en la misma carpeta si el ZIP lo incluye. Si la base está cifrada, seguirá cifrada.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/backup.png" width="20" height="20" alt=""> **Copias automáticas**
 

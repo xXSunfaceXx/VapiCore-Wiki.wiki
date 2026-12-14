@@ -36,11 +36,11 @@ Les valeurs ATF connues peuvent apparaître immédiatement dans le tableau. Vos 
 
 <a name="curve"></a>
 
-## Lire les statistiques ATF
+## Lire les courbes personnelles et ATF
 
-<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Statistiques ATF**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Statistiques de l’ingrédient**
 
-Ouvrez l’action dans le menu contextuel d’un ingrédient. Le panneau montre nom, fabricant et statistiques disponibles. Vérifiez la variante exacte, surtout pour les noms proches d’un fabricant.
+Ouvrez les statistiques dans le menu contextuel de l’ingrédient. Activez votre courbe pour voir les dosages dans vos recettes enregistrées. Chaque recette compte une fois. Pour une base, la courbe utilise sa part calculée dans le mélange final. Les points regroupent les dosages par pas de 0,1 point de pourcentage. Si l’arôme est associé à ATF, vous pouvez passer de votre courbe à celle d’ATF.
 
 **Recettes, dosage moyen & recommandé**
 
@@ -58,7 +58,7 @@ Les courbes distinguent les groupes fournis par ATF. Privé désigne des statist
 
 La date indique quand les statistiques ont été enregistrées. Vous pouvez les consulter même si l’accès à Internet est désactivé. Si vous cliquez alors sur « Actualiser les statistiques », un avertissement apparaît en bas de la fenêtre. Avec l’accès à Internet activé, VapiCore récupère les dernières valeurs sur ATF.
 
-**Aucun point ou aucune correspondance**
+**Points de courbe ou correspondance ATF manquants**
 
 Vérifiez d’abord fabricant, nom et adresse ATF. Actualisez avec Internet autorisé et vérifiez la plage. Une moyenne disponible ne garantit pas que des points de courbe soient enregistrés.
 

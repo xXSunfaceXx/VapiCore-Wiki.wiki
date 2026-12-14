@@ -10,11 +10,11 @@ Les sauvegardes conservent un état antérieur de la base. La restauration rempl
 
 Pour ouvrir la sauvegarde, extrayez tout le ZIP dans un dossier vide. Dans l’assistant de configuration, cliquez sur « Importer une base de données existante » et choisissez la base extraite. Vos icônes de catégorie et vos fichiers de langue importés sont inclus. L’assistant de configuration peut importer une base de données jusqu’à 1 Gio.
 
-L’application conserve les sept sauvegardes gérées les plus récentes. De nouvelles sauvegardes peuvent remplacer les anciennes. Copiez aussi les états importants dans un autre lieu sûr.
+L’application conserve les sept sauvegardes gérées les plus récentes. De nouvelles sauvegardes peuvent remplacer les anciennes. Copiez aussi les états importants dans un autre lieu sûr. Si le changement de protection a été interrompu, VapiCore vérifie vos sauvegardes à la prochaine ouverture. Si vous avez désactivé le chiffrement et qu’un avertissement persiste, choisissez « Déchiffrer les sauvegardes avec l’ancien mot de passe » dans la section du mot de passe de la base. Saisissez votre ancien mot de passe.
 
 **Créer un ZIP**
 
-Choisissez un nom de fichier et un emplacement, par exemple sur une clé USB. Le ZIP contient la base dans son état actuel. Une base chiffrée reste chiffrée.
+Choisissez un nom de fichier et un emplacement, par exemple sur une clé USB. Le ZIP contient la base dans son état actuel et les instructions dans README.txt. Après extraction, gardez la base et son éventuel fichier .access.json dans le même dossier. Une base chiffrée reste chiffrée.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/backup.png" width="20" height="20" alt=""> **Sauvegardes automatiques**
 

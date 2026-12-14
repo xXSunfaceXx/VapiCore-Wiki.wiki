@@ -24,7 +24,7 @@ Comprueba el espacio disponible, la protección contra escritura y la conexión 
 
 Comprueba el método elegido. **FIDO2** y **OpenPGP** tienen controles independientes. Conecta la llave directamente y busca los dispositivos en OpenPGP, o consulta la llave en la opción FIDO2 si ese es su tipo.
 
-Para OpenPGP en Linux, el comando `gpg --card-status` indica si GnuPG puede acceder a la tarjeta. Si no existe el comando, instala GnuPG desde el gestor de software de tu distribución. Si la aplicación reconoce la tarjeta pero falta el certificado público, selecciona el archivo de clave pública en VapiCore, compara la huella y confirma la importación. Cierra y vuelve a abrir el Flatpak si el agente de GnuPG se inició después de la aplicación. [Llave física y archivo de clave](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/ES-Contrasena-proteccion-adicional#factor)
+Para OpenPGP en Linux, el comando `gpg --card-status` indica si GnuPG puede acceder a la tarjeta. Si no existe el comando, instala GnuPG desde el gestor de software de tu distribución. Si el certificado público acompaña a la base de datos, inserta la tarjeta y pulsa **Comprobar clave** al desbloquearla. Si a este equipo le falta el certificado, VapiCore muestra la huella. Confirma la importación al llavero local de GnuPG. Si la base de datos no contiene una copia, selecciona el archivo de clave pública de la tarjeta en VapiCore. Cierra y vuelve a abrir el Flatpak si el agente de GnuPG se inició después de la aplicación. [Llave física y archivo de clave](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/ES-Contrasena-proteccion-adicional#factor)
 
 <a name="report"></a>
 

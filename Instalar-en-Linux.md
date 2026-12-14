@@ -12,6 +12,7 @@ Necesitas un escritorio Linux, un paquete para la arquitectura de tu equipo y un
 | iniciar la aplicación desde un solo archivo | [AppImage](#appimage) |
 | descomprimir el programa en una carpeta fija | [TAR.GZ](#tar) |
 | llevar el programa y mis datos en una memoria USB | [ZIP portátil](#portable) |
+| crear mi propio paquete | [Compilar desde el código fuente](#source) |
 
 <a name="flatpak"></a>
 
@@ -58,5 +59,22 @@ Extrae todo el archivo **.tar.gz** en una carpeta con permiso de escritura. Abre
 ## Usar el ZIP portátil en una memoria USB
 
 Extrae el ZIP completo en una unidad con permiso de escritura. En x64, inicia `VapiCore/Linux-x64/VapiCore.AppImage`. Durante la configuración se crea **VapiCore_Data** dentro de la carpeta VapiCore principal, junto a la carpeta del programa. Llévate la carpeta principal completa y cierra la aplicación antes de expulsar la memoria. Si la unidad impide ejecutar programas, inicia VapiCore desde el disco interno y elige la carpeta de datos de la memoria. [Elegir la carpeta de datos](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/ES-Base-carpeta-de-datos#location)
+
+<a name="source"></a>
+
+## Compilar VapiCore desde el código fuente
+
+Descarga el código fuente de la versión que quieras del [proyecto VapiCore en GitHub](https://github.com/xXSunfaceXx/VapiCore) y descomprímelo. Abre un terminal en la carpeta que contiene `BUILDING.md`. Ese archivo enumera las herramientas necesarias.
+
+El primer comando comprueba los requisitos sin instalar nada. El segundo te ofrece instalar los paquetes del sistema que falten, pide tu confirmación y genera el paquete. Si ya tienes las herramientas del sistema, puedes omitir `--install`.
+
+```sh
+bash build-linux.sh appimage --check
+bash build-linux.sh appimage --install
+```
+
+Para otro formato, sustituye `appimage` en ambos comandos por `flatpak`, `tar` para TAR.GZ o `portable` para un ZIP portátil.
+
+La compilación requiere conexión a Internet para descargar las dependencias. Encontrarás el paquete en `out/`. Las compilaciones locales no reciben actualizaciones oficiales de la aplicación. Para actualizar, repite estos pasos con el nuevo código fuente.
 
 [Ayuda técnica](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Ayuda-tecnica)

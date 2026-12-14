@@ -16,10 +16,6 @@ Le bouton près du titre ouvre les filtres. Choisissez toute la période, ce moi
 
 Pour une période personnalisée, les deux dates sont incluses. Le début ne peut suivre la fin. Jours et mois suivent l’heure locale de l’ordinateur.
 
-**Comparer à la période précédente**
-
-Affiche les valeurs de la période immédiatement précédente, de même durée. Si les anciens enregistrements manquent, la comparaison est incomplète. Laissez l’option désactivée si elle ne vous est pas utile.
-
 **Graphiques, tableaux & sections dépliables**
 
 Passez des graphiques aux tableaux. Chaque titre ouvre ou ferme sa section. Seule la consommation dans le temps est ouverte au départ. Souris et flèches affichent les valeurs des graphiques.

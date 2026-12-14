@@ -137,11 +137,11 @@ La disquette enregistre la recette actuelle. Si une option de préparation est a
 
 **Préparer un liquide & Préparer un prémix**
 
-Avec la gestion automatique du stock, cet interrupteur ajoute une préparation réelle. Les quantités nécessaires sont consommées dans les ingrédients choisis. Selon le mode, un liquide fini ou du stock de prémix est créé. Sans cet interrupteur, seule la recette est enregistrée.
+En mode prémix, activez « Préparer un prémix » avant d’enregistrer. Les ingrédients utilisés sont déduits et le concentré est ajouté au stock. En mode recette, vous pouvez aussi enregistrer la formule sans préparer de lot.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/steep-days.png" width="20" height="20" alt=""> **Démarrer la maturation**
 
-Sans gestion automatique du stock, cette option enregistre un liquide et sa maturation sans déduire de stock d’ingrédients. Elle concerne les liquides et reste désactivée en mode prémix.
+Si la gestion automatique du stock est désactivée, le calculateur permet d’enregistrer un liquide et sa durée de maturation sans déduire les ingrédients du stock. Le prix affiché sert alors uniquement d’estimation. Si vous refaites le liquide depuis la liste des recettes, VapiCore enregistre les coûts connus des ingrédients choisis, même sans les déduire du stock. Cette option est désactivée en mode prémix.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/ingredient-inventory.png" width="20" height="20" alt=""> **Mélanger depuis le stock**
 

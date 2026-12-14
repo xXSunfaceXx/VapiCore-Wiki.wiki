@@ -8,7 +8,7 @@ Une base contient vos ingrédients, recettes, stocks et réglages. Le dossier de
 
 ## Comprendre l’emplacement
 
-Dans une installation portable, le lieu de démarrage peut fixer le dossier. Quittez complètement VapiCore avant de retirer le support USB ou de déplacer les fichiers de la base.
+La version portable enregistre le choix du dossier sur la clé USB. Si un dossier externe est inaccessible sur un autre ordinateur, choisissez un dossier au démarrage. Quittez VapiCore avant de retirer la clé.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Dossier de données, profil & copier**
 

@@ -137,11 +137,11 @@ Die Diskette speichert die aktuelle Rezeptur. Wenn eine Herstellungsoption aktiv
 
 **Liquid herstellen & Premix herstellen**
 
-Bei aktiver Bestandsautomatik wählst du damit zusätzlich eine tatsächliche Herstellung. Die nötigen Mengen werden aus den ausgewählten Zutaten verbraucht. Je nach Modus entsteht ein fertiges Liquid oder Premixbestand. Ohne diesen Schalter bleibt es bei der Rezeptur.
+Aktiviere im Premixmodus „Premix herstellen“, bevor du speicherst. Die verwendeten Zutaten werden abgezogen und der Konzentratbestand wird gebucht. Im Rezeptmodus kannst du die Formel auch ohne Herstellung speichern.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/steep-days.png" width="20" height="20" alt=""> **Reifezeit starten**
 
-Ohne Bestandsautomatik kannst du damit ein Liquid mit Reifezeit erfassen, ohne Zutatenbestand abzuziehen. Dieser Schalter ist für Liquids vorgesehen und im Premixmodus gesperrt.
+Bei ausgeschalteter Bestandsautomatik kannst du im Rechner ein Liquid mit Reifezeit erfassen, ohne Zutaten abzubuchen. Der angezeigte Preis dient dann nur als Vorschau. Wenn du das Liquid aus der Rezeptliste neu mischst, speichert VapiCore die bekannten Kosten der gewählten Zutaten auch ohne Bestandsabzug. Im Premixmodus ist dieser Schalter gesperrt.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/ingredient-inventory.png" width="20" height="20" alt=""> **Mix von Bestand**
 

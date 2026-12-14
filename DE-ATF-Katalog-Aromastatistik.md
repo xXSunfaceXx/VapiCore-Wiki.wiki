@@ -36,11 +36,11 @@ Bekannte gespeicherte ATF-Werte können in der Zutatentabelle sofort angezeigt w
 
 <a name="curve"></a>
 
-## ATF-Statistik lesen
+## Eigene Kurve und ATF-Statistik lesen
 
-<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **ATF Statistik**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Zutatenstatistik**
 
-Öffne die Aktion im Kontextmenü einer Zutat. Der Drawer zeigt Aromaname, Hersteller und vorhandene Statistik. Achte auf die genaue Variante, besonders bei ähnlichen Namen desselben Herstellers.
+Öffne die Zutatenstatistik im Kontextmenü einer Zutat. Aktiviere „Eigene Kurve“, um die Dosierungen in deinen gespeicherten Rezepten zu sehen. Jedes Rezept zählt einmal. Für Basiszutaten zählt der berechnete Anteil am fertigen Mix. Die Punkte fassen Dosierungen in Schritten von 0,1 Prozentpunkten zusammen. Bei einer ATF-Zuordnung kannst du zwischen eigener Kurve und ATF-Kurve wechseln.
 
 **Rezepte mit Aroma, Durchschnitt & empfohlene Nutzung**
 
@@ -58,7 +58,7 @@ Vergrößert oder verkleinert den sichtbaren Prozentbereich der Kurve. Wenn im a
 
 Das Datum zeigt, wann die Statistik gespeichert wurde. Du kannst sie auch ohne Internetfreigabe ansehen. Klickst du auf „Statistik auffrischen“, weist dich die Fußleiste auf eine fehlende Freigabe hin. Mit Freigabe lädt VapiCore die aktuellen Werte von ATF.
 
-**Keine Kurvenpunkte oder keine Zuordnung**
+**Fehlende ATF-Kurvenpunkte oder Zuordnung**
 
 Prüfe zuerst Hersteller, Aromaname und ATF-URL. Lade die Statistik bei erlaubtem Internet erneut und prüfe den Prozentbereich. Ein vorhandener Mittelwert allein garantiert noch keine gespeicherten Kurvenpunkte.
 

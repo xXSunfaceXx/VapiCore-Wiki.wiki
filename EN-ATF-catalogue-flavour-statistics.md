@@ -36,11 +36,11 @@ Known saved ATF values can appear immediately in the ingredient table. Your own 
 
 <a name="curve"></a>
 
-## Read ATF statistics
+## Read personal and ATF curves
 
-<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **ATF statistics**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Ingredient statistics**
 
-Open this action in an ingredient’s context menu. The drawer shows flavour name, manufacturer and available statistics. Check the exact variant, especially for similar names from one manufacturer.
+Open ingredient statistics from the ingredient’s context menu. Enable the personal curve to see its percentages in your saved recipes. Each recipe counts once. For base ingredients the curve uses their calculated share of the finished mix. Points group dosages in steps of 0.1 percentage points. For a matched ATF flavour you can switch between the personal and ATF curves.
 
 **Recipes using flavour, average & recommended usage**
 
@@ -58,7 +58,7 @@ Expands or narrows the displayed percentage range. If the current range contains
 
 The date shows when the statistics were saved. You can view them even when internet access is disabled. If you select “Refresh statistics” while access is disabled, a warning appears in the footer. With internet access enabled, VapiCore fetches the latest values from ATF.
 
-**No curve points or no match**
+**Missing ATF curve points or match**
 
 First check manufacturer, flavour name and ATF URL. Refresh with internet enabled and inspect the percentage range. An available average alone does not guarantee saved curve points.
 

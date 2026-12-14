@@ -10,11 +10,11 @@ Sicherungen bewahren einen früheren Stand deiner Datenbank. Eine Wiederherstell
 
 Zum Öffnen entpackst du das gesamte ZIP in einen leeren Ordner. Klicke im Einrichtungsmanager auf „Vorhandene Datenbank übernehmen“ und wähle die entpackte Datenbank. Eigene Kategoriesymbole und importierte Sprachdateien sind enthalten. Der Einrichtungsmanager kann Datenbankdateien bis 1 GiB übernehmen.
 
-Die App behält die sieben neuesten verwalteten Sicherungen. Beim Erstellen weiterer Sicherungen können ältere ersetzt werden. Kopiere wichtige Stände zusätzlich an einen eigenen sicheren Ort.
+Die App behält die sieben neuesten verwalteten Sicherungen. Beim Erstellen weiterer Sicherungen können ältere ersetzt werden. Kopiere wichtige Stände zusätzlich an einen eigenen sicheren Ort. Nach einem unterbrochenen Schutzwechsel prüft VapiCore deine Sicherungen beim nächsten Öffnen. Hast du die Verschlüsselung entfernt und siehst noch eine Warnung, wähle unter Datenbankpasswort „Backups mit dem bisherigen Passwort entschlüsseln“. Gib dafür dein bisheriges Passwort ein.
 
 **ZIP erstellen**
 
-Wähle einen Dateinamen und einen Speicherort, zum Beispiel auf einem USB-Stick. Die ZIP-Datei enthält den aktuellen Stand. Eine verschlüsselte Datenbank bleibt verschlüsselt.
+Wähle einen Dateinamen und einen Speicherort, zum Beispiel auf einem USB-Stick. Die ZIP-Datei enthält den aktuellen Stand und eine Anleitung in README.txt. Lass die Datenbank nach dem Entpacken mit der zugehörigen .access.json im selben Ordner, falls diese Datei vorhanden ist. Eine verschlüsselte Datenbank bleibt verschlüsselt.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/backup.png" width="20" height="20" alt=""> **Automatische Backups**
 

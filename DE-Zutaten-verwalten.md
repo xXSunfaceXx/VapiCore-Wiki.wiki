@@ -10,7 +10,7 @@ Die Zutatenliste ist dein persönlicher Stash. Hier pflegst du die Produktdaten,
 
 1. Mit dem Plus öffnest du eine neue Zutat. Über Importieren kannst du stattdessen eine unterstützte Datei übernehmen. Katalogaromen lassen sich auch über die Kaufliste in deine Zutaten aufnehmen.
 2. Trage Name und Hersteller ein und wähle den richtigen Typ. Prüfe die Zusammensetzung und ergänze gewünschte Angaben wie Preis, Bestand und Notiz.
-3. Speichere die Zutat. Details zeigen ihre Angaben ohne Bearbeitung. Mit Bearbeiten im Kontextmenü kannst du sie später ändern.
+3. Speichere die Zutat. Details zeigen ihre Angaben ohne Bearbeitung. Mit Bearbeiten im Kontextmenü kannst du sie später ändern. Nach dem Anlegen erscheint ein leeres Formular für die nächste Zutat.
 
 <a name="identity"></a>
 

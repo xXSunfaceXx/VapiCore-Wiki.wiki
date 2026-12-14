@@ -48,11 +48,15 @@ Activa Crear archivo de clave para generar uno o elige uno existente con Comprob
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/fido.png" width="20" height="20" alt=""> **Consultar la llave FIDO2**
 
-Conecta una llave FIDO2 compatible e inicia la comprobación. Introduce el PIN de usuario de la llave en la ventana aparte. Durante la configuración, la llave puede parpadear dos veces. El primer toque la registra y el segundo confirma el nuevo acceso. Al desbloquear la base de datos más adelante, VapiCore solicita una sola confirmación a la llave registrada.
+Conecta una llave FIDO2 compatible e inicia la comprobación. Introduce el PIN de usuario de la llave en la ventana aparte. En la ventana del PIN de VapiCore, haz clic derecho en el campo para ver «Pegar». Durante la configuración, la llave puede parpadear dos veces. El primer toque la registra y el segundo confirma el nuevo acceso. Al desbloquear la base de datos más adelante, VapiCore solicita una sola confirmación a la llave registrada. En el diálogo Seguridad de Windows, elige la llave de seguridad externa. Windows guarda una credencial en la llave durante la configuración. Si cancelas, la credencial puede permanecer en la llave. La protección de la base de datos solo cambia cuando confirmas en VapiCore.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/openpgp.png" width="20" height="20" alt=""> **OpenPGP & comprobar dispositivos**
 
-Inserta la tarjeta e inicia la comprobación de dispositivos. Si VapiCore detecta la tarjeta pero falta su clave pública, pulsa «Elegir archivo de clave pública». Busca el archivo (normalmente .asc) en la copia de seguridad de tu tarjeta. Con PureBoot puedes exportar la clave pública actual desde el menú de arranque. VapiCore compara el archivo con la clave de cifrado de la tarjeta. Pulsa «Importar» para guardar la clave pública correspondiente en el llavero GnuPG de este equipo. La confirmación del archivo usa el tema de VapiCore. Continúa con la tarjeta seleccionada. Si se necesita un PIN, sigue las indicaciones de GnuPG o de tu lector de tarjetas. En un equipo nuevo también puedes elegir el archivo al desbloquear la base de datos.
+GnuPG necesita el certificado público de la tarjeta en cada equipo. Introduce el PIN en la ventana de GnuPG o en el lector de tarjetas. Inserta la tarjeta y comprueba los dispositivos. Si falta el certificado, pulsa «Elegir archivo de clave pública» y abre el archivo público de la copia de seguridad de tu tarjeta (suele terminar en .asc). PureBoot también permite exportarlo desde el menú de arranque. VapiCore comprueba que coincide con la tarjeta. Pulsa «Importar» para añadirlo al llavero de GnuPG de este equipo. En un equipo nuevo, pulsa «Comprobar clave» si el certificado acompaña a la base de datos. En Windows necesitas GnuPG, incluido en Gpg4win. Comprueba la tarjeta con gpg --card-status. Si no aparece, desconecta otras llaves y cierra las aplicaciones que utilicen el lector.
+
+**Guardar la clave pública con la base de datos**
+
+Esta opción está activada al configurar la tarjeta. VapiCore guarda el certificado público en el archivo .access.json junto a la base de datos. Lleva ambos archivos o crea una copia ZIP de la base de datos. El certificado puede contener un nombre y una dirección de correo electrónico. En el nuevo equipo, inserta la tarjeta, pulsa «Comprobar clave» y confirma la importación si se solicita. Después, desbloquea la base con la tarjeta y la contraseña de siempre. Si el certificado no acompaña a la base, puedes elegir su archivo público al desbloquearla. En la protección adicional puedes cambiar esta opción para una tarjeta ya configurada. Las copias anteriores conservan su contenido original.
 
 **Confirmar la protección**
 
@@ -60,7 +64,7 @@ Comprueba la llave y confirma el aviso sobre su conservación. VapiCore aplica e
 
 **Quitar las llaves adicionales**
 
-Introduce la contraseña actual de la base y confirma para quitar todas las llaves adicionales registradas. La base sigue protegida por contraseña. Se conserva tu archivo de clave.
+En Protección adicional, elige la opción para quitar llaves. Si tienes varias, marca solo las que quieras quitar. Introduce la contraseña de la base de datos y confirma. VapiCore comprueba las llaves que conservas. Selecciona el archivo de clave existente o confirma la solicitud de cada dispositivo. No necesitas la llave que quitas. La contraseña, la configuración de TOTP y el archivo de clave del disco se mantienen sin cambios.
 
 <a name="lock"></a>
 

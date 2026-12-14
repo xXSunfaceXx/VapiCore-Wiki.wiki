@@ -16,10 +16,6 @@ Die Filtertaste neben dem Titel öffnet den Drawer. Dort wählst du Gesamtzeitra
 
 Bei eigenem Zeitraum begrenzen beide Daten die Auswertung einschließlich der gewählten Tage. Von darf nicht nach Bis liegen. Tage und Monate richten sich nach der lokalen Zeit deines Computers.
 
-**Vorzeitraum vergleichen**
-
-Zeigt passende Vergleichswerte aus dem unmittelbar vorhergehenden Zeitraum gleicher Länge. Fehlen frühere Aufzeichnungen, ist der Vergleich entsprechend unvollständig. Ohne Interesse am Vergleich lässt du den Schalter aus.
-
 **Diagramme, Tabellen & aufklappbare Bereiche**
 
 Wechsle zwischen grafischer und tabellarischer Ansicht. Jeder Bereich lässt sich über seinen Titel öffnen oder schließen. Nur Verbrauch über Zeit ist anfangs geöffnet. An Diagrammen zeigen Maus und Pfeiltasten einzelne Werte.

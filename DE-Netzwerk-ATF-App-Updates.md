@@ -54,9 +54,17 @@ Wähle Aus, täglich, wöchentlich oder monatlich für die regelmäßige Prüfun
 
 Bei einem passenden Update erscheint ein Hinweis in der Fußleiste. Öffne ihn und folge der angebotenen Aktion. Ein Download allein installiert noch nichts. Wenn Neustarten und installieren angeboten wird, speichere vorher offene Arbeit und warte den Abschluss ab.
 
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Flatpak mit Aktualisierungsdienst**
+
+Klicke in der Fußleiste auf die Glocke und wähle „Im Browser herunterladen“. VapiCore prüft dabei nur die Updateinformationen. Speichere nach dem Download deine Arbeit und beende VapiCore. Öffne die heruntergeladene .flatpak-Datei und bestätige das Update im Installationsprogramm.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Linux-Archiv (.tar.gz)**
+
+Klicke in der Fußleiste auf die Glocke und wähle „Archiv speichern unter …“. Nach dem Download prüft VapiCore das Archiv. Wähle im Fenster „Speichern unter“ einen Ordner und bestätige den Dateinamen. Speichere deine Arbeit und beende VapiCore. Entpacke die .tar.gz-Datei in einen neuen Ordner und starte dort VapiCore. Falls du einen Menüeintrag verwendest, schreibe ihn aus der neuen Kopie neu. Bewahre deinen Datenbankordner auf.
+
 **Abbrechen**
 
-Während die App nach einem Update sucht, es herunterlädt oder prüft, kannst du den Vorgang mit Abbrechen beenden. Die Aktion steht auf der Einstellungsseite und in der Fortschrittsmeldung der Fußleiste. Ein bereits gestarteter Austausch der Appdateien ist ein eigener Schritt.
+Während VapiCore ein Update sucht, herunterlädt oder prüft, kannst du in den Einstellungen oder in der Fußleiste auf „Abbrechen“ klicken. Einen Flatpak-Download brichst du direkt im Browser ab. Mit „Abbrechen“ kannst du eine laufende Installation nicht stoppen.
 
 ## Passende Kapitel
 

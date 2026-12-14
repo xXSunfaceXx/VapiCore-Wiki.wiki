@@ -6,6 +6,8 @@
 
 Choisis le programme d’installation EXE pour un PC fixe, ou le ZIP portable pour une clé USB ou un dossier de test séparé. **Paramètres → Système → Informations système → Type du système** indique l’architecture. Pour un PC Intel ou AMD 64 bits, choisis le paquet **x64**.
 
+[Compiler à partir du code source](#source)
+
 <a name="installer"></a>
 
 ## Installer l’EXE et lancer VapiCore depuis le menu Démarrer
@@ -29,5 +31,22 @@ Choisis le programme d’installation EXE pour un PC fixe, ou le ZIP portable po
 ## Vérifier un téléchargement ou un avertissement sur l’éditeur
 
 SmartScreen peut afficher un avertissement pour un éditeur inconnu. Vérifie la provenance du fichier et, si elle est publiée, compare sa somme SHA-256 avec celle indiquée pour ce même paquet. Dans PowerShell ouvert dans le dossier du téléchargement, utilise par exemple `Get-FileHash -LiteralPath '.\VapiCore.zip' -Algorithm SHA256` en remplaçant le nom du fichier. Si les valeurs diffèrent, écarte ce téléchargement. Sur un PC administré, contacte le service informatique en cas de blocage. [Guide Microsoft de Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
+
+<a name="source"></a>
+
+## Compiler VapiCore à partir du code source
+
+Télécharge le code source de la version souhaitée depuis le [projet VapiCore sur GitHub](https://github.com/xXSunfaceXx/VapiCore) et décompresse-le. Ouvre PowerShell dans le dossier contenant `BUILDING.md`. Ce fichier indique les outils nécessaires.
+
+La première commande vérifie les prérequis sans rien installer. La deuxième propose d’installer les paquets système manquants après confirmation, puis crée le paquet. Si les outils système sont déjà installés, tu peux omettre `-Install`.
+
+```powershell
+.\build-windows.cmd portable -Check
+.\build-windows.cmd portable -Install
+```
+
+Pour créer le programme d’installation EXE, remplace `portable` par `nsis` dans les deux commandes.
+
+La compilation nécessite une connexion Internet pour télécharger les dépendances. Tu trouveras le paquet dans `out/`. Les versions compilées localement ne reçoivent pas les mises à jour officielles de l’application. Pour changer de version, répète ces étapes avec le nouveau code source.
 
 [Aide technique](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Aide-technique)

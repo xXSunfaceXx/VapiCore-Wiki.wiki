@@ -16,10 +16,6 @@ El botón junto al título abre los filtros. Elige todo el periodo, este mes, lo
 
 En un periodo personalizado se incluyen ambos días elegidos. Desde no puede ser posterior a Hasta. Los días y meses siguen la hora local del equipo.
 
-**Comparar periodo anterior**
-
-Muestra valores del periodo inmediatamente anterior de igual duración. Si faltan registros antiguos, la comparación estará incompleta. Déjalo apagado si no lo necesitas.
-
 **Gráficos, tablas & secciones desplegables**
 
 Alterna gráficos y tablas. Cada título abre o cierra su sección. Solo Consumo en el tiempo comienza abierto. El ratón y las flechas permiten consultar valores del gráfico.

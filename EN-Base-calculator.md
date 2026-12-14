@@ -23,7 +23,7 @@ The desired total volume of the finished base. With free input off, it determine
 
 **Strength (mg/ml)**
 
-The desired nicotine strength of the output. A positive target requires a suitable nicotine source. A source with insufficient strength cannot reach every target.
+For a nicotine-free target, select only nicotine-free PG, VG or VPG. When a nicotine source is selected, enter a target strength above 0 mg/ml. In manual volume mode the strength is calculated from the amounts used.
 
 **PG % & VG %**
 

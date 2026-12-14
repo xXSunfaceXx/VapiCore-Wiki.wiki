@@ -48,11 +48,15 @@ Enable Create new key file to create one, or choose an existing file with Check 
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/fido.png" width="20" height="20" alt=""> **Check FIDO2 key**
 
-Connect a supported FIDO2 key and start the check. Enter the key’s user PIN in the separate dialog. During setup the key may flash twice. The first touch registers it and the second confirms the new access method. On later unlocks VapiCore requests one confirmation from the registered key.
+Connect a supported FIDO2 key and start the check. Enter the key’s user PIN in the separate dialog. In VapiCore’s PIN window, right-click the field to show “Paste”. During setup the key may flash twice. The first touch registers it and the second confirms the new access method. On later unlocks VapiCore requests one confirmation from the registered key. In the Windows Security dialog, choose the external security key. Windows stores a credential on the key during setup. If you cancel, this credential may remain on the key. VapiCore changes database protection only when you confirm.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/openpgp.png" width="20" height="20" alt=""> **OpenPGP & check devices**
 
-Insert the card and choose “Check devices”. If VapiCore finds the card but its public key is missing, choose “Choose public key file”. Look for this file (often .asc) in your card backup. With PureBoot you can export the current public key from the boot menu. VapiCore checks the file against the encryption key on your card. Choose “Import” to save the matching public key in this computer’s GnuPG keyring. The file confirmation uses your VapiCore theme. Continue with the selected card. If a PIN is needed, follow the prompt from GnuPG or your card reader. On a new computer you can also choose the file when unlocking the database.
+GnuPG needs the card’s public certificate on each computer. Enter the PIN in the GnuPG window or on the card reader. Insert the card and choose “Check devices”. If the certificate is missing, choose “Choose public key file” and open the public file from your card backup (often .asc). PureBoot can also export it from the boot menu. VapiCore checks that it matches the card. Choose “Import” to add it to this computer’s GnuPG keyring. On a new computer, choose “Check key” if the certificate is included with the database. On Windows you need GnuPG, available with Gpg4win. Check the card with gpg --card-status. If it is missing, unplug other security keys and close other smartcard programs.
+
+**Keep the public key with the database**
+
+This option is on when you set up a card. VapiCore stores the public certificate in the .access.json file beside the database. Take both files together or create a database backup ZIP. The certificate may contain a name and email address. On the new computer, insert the card, choose “Check key” and confirm the import if prompted. Then unlock with your card and database password as usual. If the certificate was not included, you can choose its public file when unlocking. Under additional protection you can turn this option on or off for an existing card. Existing backups keep their original contents.
 
 **Confirm protection**
 
@@ -60,7 +64,7 @@ Verify the key and acknowledge the reminder about keeping it safe. VapiCore appl
 
 **Remove additional keys**
 
-Enter the current database password and confirm to remove all registered additional keys. The database stays password-protected. Your key file is kept.
+Under Additional protection, choose the option to remove keys. If you have several keys, select only those you want to remove. Enter your database password and confirm. VapiCore verifies the keys you keep. Select the existing key file or respond to the prompt for each device. You do not need the key you are removing. Your password, TOTP settings and the key file on disk stay unchanged.
 
 <a name="lock"></a>
 

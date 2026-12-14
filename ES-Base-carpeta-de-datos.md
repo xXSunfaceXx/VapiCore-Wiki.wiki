@@ -8,7 +8,7 @@ Una base contiene tus ingredientes, recetas, existencias y ajustes. La carpeta d
 
 ## Entender la ubicación
 
-En una instalación portátil, la ubicación de inicio puede determinar la de los datos. Cierra VapiCore por completo antes de retirar la unidad USB o mover archivos de la base.
+La versión portátil guarda la elección de carpeta en la unidad USB. Si en otro equipo no puedes acceder a una carpeta externa, elige una carpeta al iniciar. Cierra VapiCore antes de retirar la unidad.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Carpeta de datos, perfil & copiar**
 

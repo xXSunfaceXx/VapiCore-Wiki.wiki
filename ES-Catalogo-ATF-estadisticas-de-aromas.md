@@ -36,11 +36,11 @@ Los valores ATF guardados pueden aparecer inmediatamente en la tabla. Tus dosis 
 
 <a name="curve"></a>
 
-## Leer estadísticas ATF
+## Consultar las curvas propias y de ATF
 
-<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Estadísticas ATF**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Estadísticas del ingrediente**
 
-Abre la acción en el menú contextual del ingrediente. El panel muestra nombre, fabricante y estadísticas disponibles. Comprueba la variante exacta, especialmente con nombres parecidos del mismo fabricante.
+Abre las estadísticas desde el menú contextual del ingrediente. Activa tu curva para ver las proporciones que usas en tus recetas guardadas. Cada receta cuenta una vez. Para las bases se utiliza su proporción calculada en la mezcla final. Los puntos agrupan las dosis en intervalos de 0,1 puntos porcentuales. Si el aroma está vinculado a ATF, puedes alternar entre tu curva y la de ATF.
 
 **Recetas con aroma, dosis media & recomendada**
 
@@ -58,7 +58,7 @@ Amplía o reduce el intervalo de porcentajes visible. Si no hay puntos en el int
 
 La fecha indica cuándo se guardaron las estadísticas. Puedes consultarlas aunque el acceso a Internet esté desactivado. Si pulsas «Actualizar estadísticas» en ese caso, verás un aviso al pie de la ventana. Con el acceso activado, VapiCore obtiene los datos más recientes de ATF.
 
-**Sin puntos o sin coincidencia**
+**Faltan puntos de la curva ATF o la coincidencia**
 
 Comprueba fabricante, nombre y URL ATF. Actualiza con Internet permitido y revisa el intervalo. Tener una media no garantiza que existan puntos de curva guardados.
 

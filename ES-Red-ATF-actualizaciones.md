@@ -54,9 +54,17 @@ El modo automático consulta primero GitHub. Si GitHub no está disponible tempo
 
 Una actualización adecuada genera un aviso inferior. Ábrelo y sigue la acción ofrecida. Descargar no instala nada por sí solo. Si se ofrece Reiniciar e instalar, guarda primero el trabajo pendiente y espera a que termine.
 
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Flatpak con servicio de actualizaciones**
+
+Haz clic en la campana de la barra inferior y elige «Descargar en el navegador». VapiCore solo verifica la información de la actualización. Cuando termine la descarga, guarda tu trabajo y cierra VapiCore. Abre el archivo .flatpak descargado y confirma la actualización en el instalador del sistema.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Archivo de Linux (.tar.gz)**
+
+Haz clic en la campana de la barra inferior y elige «Guardar archivo como…». VapiCore descarga y verifica el archivo. Elige una carpeta y confirma el nombre del archivo. Guarda tu trabajo y cierra VapiCore. Extrae el archivo .tar.gz en una carpeta nueva y abre VapiCore desde allí. Si usas una entrada en el menú, vuelve a crearla desde la nueva copia. Conserva la carpeta de la base de datos.
+
 **Cancelar**
 
-Mientras la aplicación busca, descarga o verifica una actualización, Cancelar detiene esa operación. La acción aparece en los ajustes y en el mensaje de progreso de la barra inferior. Sustituir los archivos de la aplicación tras iniciar la instalación es un paso distinto.
+Mientras VapiCore busca, descarga o verifica una actualización, puedes pulsar «Cancelar» en los ajustes o en la barra inferior para detener la operación. Cancela la descarga de Flatpak en el navegador. El botón «Cancelar» no detiene una instalación en curso.
 
 ## Capítulos relacionados
 
