@@ -16,6 +16,10 @@ Lege mit Plus einen Behälter an. Gib einen verständlichen Namen und ein eindeu
 
 Neue Behälter erhalten automatisch eine freie Farbe. Du kannst sie im Farbfeld ändern. In der Lagerliste findest du den Behälter am Namen und seiner Farbe. Nach dem Auswählen siehst du im Feld das Kürzel und die Farbe. Die Spalte Belegt zählt die zugeordneten Einträge.
 
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Schriftfarbe**
+
+Klicke in der Zeile des Behälters auf das Farbfeld unter „Schriftfarbe“. Am Kürzel siehst du sofort, wie die Schrift auf der Behälterfarbe wirkt. VapiCore speichert die Auswahl automatisch. Sie gilt auch für die Position und die Anzeige weiterer Gebinde wie „+2“. Mit dem Pfeil neben dem Farbfeld wählt VapiCore wieder automatisch Schwarz oder Weiß passend zum Hintergrund.
+
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/search.png" width="20" height="20" alt=""> **Suche & Sortierung**
 
 Suche nach einem Behälter. Ohne bewusst gewählte Sortierung bleibt die Reihenfolge bestehen. Klicke einen Spaltentitel, wenn du nach Name oder Kürzel sortieren möchtest.

@@ -16,6 +16,10 @@ Use Plus to add a container. Enter a meaningful name and unique short code. The 
 
 New containers are automatically assigned an available colour. You can change it in the colour field. Find the container by name and colour in the storage list. After you select it, the field shows its short code and colour. The usage column counts assigned entries.
 
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Text color**
+
+In the container’s row, click the colour swatch under “Text color”. The code shows how the text looks against the container colour as you choose. VapiCore saves your choice automatically and uses it for the position and extra bottle counts such as “+2” as well. Click the arrow next to the swatch to let VapiCore choose black or white to match the background again.
+
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/search.png" width="20" height="20" alt=""> **Search & sorting**
 
 Search for a container. The order remains unchanged unless you choose a sort. Click a column heading to sort by name or code.

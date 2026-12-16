@@ -16,6 +16,10 @@ Con Más creas un contenedor. Indica un nombre claro y una abreviatura única. A
 
 Cada contenedor nuevo recibe automáticamente un color disponible. Puedes cambiarlo en el campo de color. En la lista de ubicaciones puedes encontrar el contenedor por su nombre y color. Al seleccionarlo, el campo muestra su código corto y su color. La columna de ocupación indica cuántas entradas tiene asignadas.
 
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Color del texto**
+
+En la fila del contenedor, haz clic en la muestra de «Color del texto». La abreviatura te permite ver al instante cómo queda el texto sobre el fondo del contenedor. VapiCore guarda tu elección automáticamente y también la aplica a la posición y al número de envases adicionales, como «+2». Pulsa la flecha junto a la muestra para que VapiCore vuelva a elegir entre blanco y negro según el fondo.
+
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/search.png" width="20" height="20" alt=""> **Búsqueda & ordenación**
 
 Busca un contenedor. El orden permanece mientras no elijas otro. Pulsa una cabecera para ordenar por nombre o abreviatura.

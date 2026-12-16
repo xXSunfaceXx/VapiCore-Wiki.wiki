@@ -16,6 +16,10 @@ Plus crée une boîte. Donnez-lui un nom clair et une abréviation unique. L’a
 
 Chaque nouveau contenant reçoit automatiquement une couleur disponible. Vous pouvez la modifier dans le champ de couleur. Repérez le contenant par son nom et sa couleur dans la liste des emplacements. Une fois le contenant sélectionné, le champ affiche son code court et sa couleur. La colonne d’occupation indique le nombre d’entrées associées.
 
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Couleur du texte**
+
+Sur la ligne du contenant, cliquez sur la pastille sous « Couleur du texte ». Le code s’affiche aussitôt dans la couleur choisie sur le fond du contenant. VapiCore enregistre ce choix automatiquement et l’applique aussi à la position et au nombre de flacons supplémentaires, par exemple « +2 ». Cliquez sur la flèche à côté de la pastille pour rétablir le choix automatique du noir ou du blanc selon le fond.
+
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/search.png" width="20" height="20" alt=""> **Recherche & tri**
 
 Recherchez une boîte. L’ordre reste inchangé tant qu’aucun tri n’est choisi. Cliquez sur un titre pour trier par nom ou abréviation.
