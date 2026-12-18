@@ -1,6 +1,10 @@
-[![VapiCore · DIY Mixing Suite](https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/brand/vapicore-wiki.png)](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Home)
+<p align="center">
+  <a name="vapicore-wiki" href="https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/brand/vapicore-wiki.svg" alt="VapiCore Wiki" width="720"></a>
+</p>
 
-# VapiCore Wiki
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/brand/vapicore-wordmark.svg" alt="VapiCore Wiki" width="40%">
+</h1>
 
 [![Wiki · DE EN FR ES](https://img.shields.io/badge/Wiki-DE%20EN%20FR%20ES-137568?style=flat)](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Home#languages) [![GitHub · VapiCore](https://img.shields.io/badge/GitHub-VapiCore-3e6299?style=flat)](https://github.com/xXSunfaceXx/VapiCore) [![GitLab · VapiCore](https://img.shields.io/badge/GitLab-VapiCore-a84d2d?style=flat)](https://gitlab.com/xXSunfaceXx/VapiCore) [![Feedback · Issues](https://img.shields.io/badge/Feedback-Issues-724992?style=flat)](#issues) [![License · AGPL v3+](https://img.shields.io/badge/License-AGPL%20v3%2B-876319?style=flat)](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Licenses)
 
