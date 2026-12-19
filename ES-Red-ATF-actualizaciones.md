@@ -46,9 +46,9 @@ El método depende de la edición instalada. Sin servicio de actualización, est
 
 Elige Desactivado, diario, semanal o mensual. Buscar ahora inicia una comprobación puntual. Se necesita permiso de Internet y un servicio de actualización disponible para esta edición.
 
-**Fuente de actualizaciones**
+**Origen de las actualizaciones**
 
-El modo automático consulta primero GitHub. Si GitHub no está disponible temporalmente, VapiCore intenta usar la copia configurada en GitLab. Selecciona un proveedor para buscar solo en esa fuente.
+El modo automático consulta primero GitHub. Si GitHub no está disponible temporalmente, VapiCore intenta usar la copia configurada en GitLab. Selecciona un proveedor para buscar solo en esa fuente. Si un proveedor indica que hay demasiadas solicitudes, también pueden contar las de otros dispositivos que comparten tu dirección IP pública. Elige la otra fuente o vuelve a intentarlo más tarde. Si la barra inferior muestra un tiempo de espera, se aplica al proveedor afectado.
 
 **Aviso, descarga & instalación**
 

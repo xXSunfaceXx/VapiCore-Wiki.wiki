@@ -48,7 +48,7 @@ Choisissez Désactivé, quotidien, hebdomadaire ou mensuel. Rechercher maintenan
 
 **Source des mises à jour**
 
-Le mode automatique consulte d’abord GitHub. Si GitHub est temporairement indisponible, VapiCore essaie le miroir GitLab configuré. Sélectionnez un fournisseur pour limiter la recherche à cette source.
+Le mode automatique consulte d’abord GitHub. Si GitHub est temporairement indisponible, VapiCore essaie le miroir GitLab configuré. Sélectionnez un fournisseur pour limiter la recherche à cette source. Si un fournisseur signale trop de requêtes, celles des autres appareils qui partagent votre adresse IP publique peuvent aussi compter. Choisissez l’autre source ou réessayez plus tard. Si un délai s’affiche en bas de la fenêtre, il s’applique au fournisseur concerné.
 
 **Avis, téléchargement & installation**
 

@@ -26,6 +26,12 @@ Check the selected method. **FIDO2** and **OpenPGP** are separate functions. Plu
 
 For OpenPGP on Linux, `gpg --card-status` in a terminal shows whether GnuPG can reach the card. If the command is missing, install GnuPG through your distribution's software manager. If the public certificate travels with the database, insert the card and choose **Check key** when unlocking. If the certificate is missing on this computer, VapiCore shows the fingerprint. Confirm the import into your local GnuPG keyring. If the database has no copy, choose **Choose public key file** and open the public file for your card. Quit and reopen the Flatpak if the GnuPG agent was started after VapiCore. [Hardware keys and key files](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Password-additional-protection#factor)
 
+<a name="update-limit"></a>
+
+## Only one update source works
+
+Does GitHub work while GitLab returns **HTTP 429**? GitLab has temporarily limited requests. This can affect all devices that share your public IP address. Select **GitHub** under [Update source](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/EN-Network-ATF-app-updates#updates) or wait until the time shown. A generic server error can also have other causes.
+
 <a name="report"></a>
 
 ## Send a useful issue report

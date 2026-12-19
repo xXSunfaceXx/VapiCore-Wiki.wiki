@@ -48,7 +48,7 @@ Choose Off, daily, weekly or monthly for scheduled checks. Check for updates now
 
 **Update source**
 
-Automatic checks GitHub first. If GitHub is temporarily unavailable, VapiCore tries the configured GitLab mirror. Select a provider to check only that source.
+Automatic checks GitHub first. If GitHub is temporarily unavailable, VapiCore tries the configured GitLab mirror. Select a provider to check only that source. If a provider reports too many requests, it may also be counting requests from other devices that share your public IP address. Choose the other source or try again later. Any wait time shown in the footer applies to the affected provider.
 
 **Update notice, download & install**
 

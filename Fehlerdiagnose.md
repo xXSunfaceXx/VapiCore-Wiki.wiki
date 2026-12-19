@@ -26,6 +26,12 @@ Prüfe zuerst, welches Verfahren du ausgewählt hast. **FIDO2** und **OpenPGP** 
 
 Bei OpenPGP unter Linux zeigt `gpg --card-status` im Terminal, ob GnuPG die Karte erreicht. Meldet die Shell, dass `gpg` fehlt, installiere GnuPG mit der Softwareverwaltung deiner Distribution. Liefert die Datenbank den öffentlichen Schlüssel mit, stecke die Karte ein und klicke beim Entsperren auf **Schlüssel prüfen**. Fehlt das Zertifikat auf diesem Computer, zeigt VapiCore den Fingerabdruck an. Bestätige den Import in deinen lokalen GnuPG-Schlüsselbund. Ohne mitgenommenes Zertifikat wähle **Öffentliche Schlüsseldatei auswählen** und öffne die öffentliche Datei deiner Karte. Beende und öffne das Flatpak vollständig, falls der GnuPG-Agent erst nach der App gestartet ist. [Hardwarekey und Schlüsseldatei](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Passwort-zusatzlicher-Schutz#factor)
 
+<a name="update-limit"></a>
+
+## Nur eine Updatequelle funktioniert
+
+Du kannst über GitHub nach Updates suchen, aber GitLab meldet **HTTP 429**? GitLab begrenzt vorübergehend die Zahl der Anfragen. Das kann alle Geräte mit derselben öffentlichen IP-Adresse betreffen. Wähle unter [Updatequelle](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/DE-Netzwerk-ATF-App-Updates#updates) **GitHub** oder warte bis zum angezeigten Zeitpunkt. Wenn du nur einen allgemeinen Serverfehler siehst, kann dieser auch andere Ursachen haben.
+
 <a name="report"></a>
 
 ## Eine Fehlermeldung weitergeben

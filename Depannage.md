@@ -26,6 +26,12 @@ Vérifie la méthode sélectionnée. **FIDO2** et **OpenPGP** ont chacun leur pr
 
 Pour OpenPGP sous Linux, `gpg --card-status` dans le terminal indique si GnuPG accède à la carte. Si la commande est introuvable, installe GnuPG via la logithèque de ta distribution. Si le certificat public accompagne la base, insère la carte et sélectionne **Vérifier la clé** au déverrouillage. Si le certificat manque sur cet ordinateur, VapiCore affiche son empreinte. Confirme son importation dans ton trousseau GnuPG local. Si la base ne contient pas de copie, sélectionne le fichier de clé publique de ta carte dans VapiCore. Quitte puis relance le Flatpak si l’agent GnuPG a démarré après l’application. [Clé matérielle et fichier de clé](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Mot-de-passe-protection-supplementaire#factor)
 
+<a name="update-limit"></a>
+
+## Une seule source de mises à jour fonctionne
+
+GitHub fonctionne, mais GitLab renvoie **HTTP 429** ? GitLab limite temporairement les requêtes. Tous les appareils qui partagent votre adresse IP publique peuvent être concernés. Sélectionnez **GitHub** dans [Source des mises à jour](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/FR-Reseau-ATF-mises-a-jour#updates) ou attendez l’heure indiquée. Un message d’erreur général du serveur peut aussi avoir d’autres causes.
+
 <a name="report"></a>
 
 ## Signaler une erreur

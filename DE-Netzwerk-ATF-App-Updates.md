@@ -48,7 +48,7 @@ Wähle Aus, täglich, wöchentlich oder monatlich für die regelmäßige Prüfun
 
 **Updatequelle**
 
-„Automatisch“ prüft zuerst GitHub. Ist GitHub vorübergehend nicht erreichbar, versucht VapiCore den eingerichteten GitLab-Spiegel. Wählst du einen Anbieter direkt, sucht die App nur dort.
+„Automatisch“ prüft zuerst GitHub. Ist GitHub vorübergehend nicht erreichbar, versucht VapiCore den eingerichteten GitLab-Spiegel. Wählst du einen Anbieter direkt, sucht die App nur dort. Meldet ein Anbieter zu viele Anfragen, kann das auch an anderen Geräten mit derselben öffentlichen IP-Adresse liegen. Wähle die andere Quelle oder prüfe später erneut. Zeigt die Fußleiste eine Wartezeit an, gilt sie für den betroffenen Anbieter.
 
 **Updatehinweis, Herunterladen & Installieren**
 
