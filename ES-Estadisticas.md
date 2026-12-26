@@ -34,7 +34,7 @@ Muestra líquido, concentrado y número de preparaciones del periodo. Una prepar
 
 **Consumo en el tiempo & selección de líneas**
 
-Muestra retiradas de aromas, nicotina, PG, VG, VPG y premezcla. Activa líneas en los filtros. Los aromas usados para concentrado y la premezcla consumida después son pasos distintos, no un volumen total vapeado.
+Muestra retiradas de aromas, nicotina, PG, VG, VPG y premezcla. Activa líneas en los filtros. Los aromas usados para concentrado y la premezcla consumida después son pasos distintos, no un volumen total vapeado. Elige los colores de barras y líneas en Ajustes → Colores → Estadísticas.
 
 **Consumo & selección de premezclas**
 

@@ -2,7 +2,7 @@
 
 [Manual](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/User-Manual) › Data & help
 
-A database contains your ingredients, recipes, stock and settings. The data folder determines the profile you work with.
+Your database contains ingredients, recipes, stock and settings. The data folder determines which profile you use. You can select a different folder or database with forms still open. Cancelling keeps your entries. Confirming the switch discards unsaved changes in all windows.
 
 <a name="location"></a>
 

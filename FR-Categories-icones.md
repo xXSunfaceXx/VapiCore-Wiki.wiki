@@ -10,7 +10,7 @@ Les catégories classent arômes et recettes selon vos termes. Gérez leurs noms
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/add.png" width="20" height="20" alt=""> **Recherche, Plus & Nom**
 
-Recherchez une catégorie ou ajoutez-en une avec Plus. Modifiez son nom dans la ligne. Entrée ou quitter le champ enregistre. Échap abandonne le changement de nom en cours.
+Recherchez une catégorie ou ajoutez-en une avec Plus. Modifiez son nom dans la ligne. Appuyez sur Entrée ou cliquez dans un autre champ pour enregistrer le nom, ou sur Échap pour annuler la modification. Le nom reste en brouillon si vous choisissez une icône ou ajoutez une autre catégorie.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Supprimer & réinitialiser les catégories**
 

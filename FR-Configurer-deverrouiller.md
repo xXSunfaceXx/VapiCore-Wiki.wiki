@@ -16,11 +16,11 @@ Lors de la première configuration, la palette Bleu nuit est sélectionnée. Cho
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/database-folder.png" width="20" height="20" alt=""> **Choisir le dossier de données**
 
-Choisissez un dossier vide pour une nouvelle base ou le dossier de données d’une base existante. Confirmez le changement proposé dans la barre du bas.
+Choisissez un dossier vide pour une nouvelle base ou le dossier de données d’une base existante. Même après avoir saisi un mot de passe, vous pouvez changer de dossier ou importer un fichier de base de données. Si vous avez commencé à configurer le TOTP, désactivez d’abord cette option. Confirmez le changement de dossier dans la barre du bas.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/user-database.png" width="20" height="20" alt=""> **Reprendre une base existante**
 
-Sélectionnez une base existante pour en créer une copie dans le nouveau dossier. Une base protégée nécessite ses identifiants d’accès.
+Sélectionnez une base existante pour en créer une copie dans le nouveau dossier. Si elle est protégée, utilisez ses propres identifiants. Le mot de passe saisi pour une nouvelle base ne s’applique pas à la copie.
 
 <a name="create"></a>
 

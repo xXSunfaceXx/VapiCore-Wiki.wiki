@@ -22,7 +22,7 @@ Elige un modo de visualización. Exacto muestra las cantidades precisas habitual
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/default-base-ratio.png" width="20" height="20" alt=""> **Valores de recetas**
 
-Cantidad define el volumen objetivo en ml y nicotina la concentración en mg/ml. PG y VG fijan la proporción objetivo y suman 100 %. Los días de maceración se proponen para recetas nuevas.
+Cantidad define el volumen objetivo en ml y nicotina la concentración en mg/ml. PG y VG fijan la proporción objetivo y suman 100 %. La calculadora aplica los días de maceración predeterminados al crear o restablecer una receta. Las recetas guardadas y los borradores que ya has editado conservan su tiempo de maceración.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/default-nicotine-ratio.png" width="20" height="20" alt=""> **Valores de base de nicotina**
 

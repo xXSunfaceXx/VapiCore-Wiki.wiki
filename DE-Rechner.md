@@ -67,7 +67,7 @@ Der Typ folgt der gewählten Zutat. Feste Basenzeilen erwarten den passenden Typ
 
 **% bei einer hinzugefügten Zutat**
 
-Trage den Anteil dieser Zutat am Zielmix ein. 2 % bei 100 ml entsprechen 2 ml. Eine geleerte Prozentangabe wird zu 0. Das Ändern eines Rezeptanteils verändert keine eigenen Single-, Empfehlungs- oder Max-Werte der Zutat.
+Trage den Anteil dieser Zutat am Zielmix ein. 2 % bei 100 ml entsprechen 2 ml. Eine geleerte Prozentangabe wird zu 0. Das Ändern eines Rezeptanteils verändert keine eigenen Single-, Empfehlungs- oder Max-Werte der Zutat. Der Rechner markiert fehlende Zutaten und lässt sie in der Vorschau aus. Die Summen für Menge, Gewicht und Anteile beziehen sich auf die übrigen Zutaten. Fehlt die Nikotinbasis, zeigt die Summe die ohne sie erreichte Nikotinstärke. Prüfe die Werte nach deiner Auswahl erneut.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/add.png" width="20" height="20" alt=""> **Plus & X**
 
@@ -123,7 +123,7 @@ Im Premixmodus berechnet die App das Konzentrat für die angegebene spätere Liq
 
 **Nikotin erlauben**
 
-Dieser zusätzliche Schalter erlaubt Nikotinbasis im Premix. Ohne ihn besteht der Premix aus den Aromazutaten. Die Zusammensetzung einer hergestellten Charge wird gespeichert und beim späteren Mischen aus Premixbestand berücksichtigt.
+Ohne Nikotin besteht der Premix nur aus Aromen. Das Nikotinfeld im Zielmix ist dann ausgegraut. Schalte „Nikotin erlauben“ ein, um die Zielstärke einzugeben und eine Nikotinbasis auszuwählen. Beim späteren Mischen aus Premixbestand berücksichtigt der Rechner die Zusammensetzung der hergestellten Charge.
 
 <a name="production"></a>
 

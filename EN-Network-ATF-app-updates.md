@@ -16,9 +16,9 @@ The switch and internet icon on the right of the footer control the same permiss
 
 ## Update the ATF catalogue
 
-The catalogue count and dates show your local data state. Catalogue and statistics may have been updated at different times. The bundled data is available before you update it yourself.
+The catalogue count and dates show your local data state. Catalogue and statistics may have been updated at different times. The bundled data is available before you update it yourself. The statistics date changes only when VapiCore imports at least one set of statistics and finishes updating all the requested statistics.
 
-If an individual flavour has no statistics or needs refreshing, open ATF statistics from its ingredient context menu and use Refresh statistics. This requires a matching ATF reference and internet permission. Not every ATF entry has usable statistics.
+To reload ATF data for a flavour, open Ingredient statistics from its context menu. Click “Refresh statistics” on the “ATF curves” tab. This requires an ATF link and internet permission. Not every ATF entry has usable statistics.
 
 **Flavours & manufacturers**
 
@@ -52,7 +52,7 @@ Automatic checks GitHub first. If GitHub is temporarily unavailable, VapiCore tr
 
 **Update notice, download & install**
 
-A matching update produces a footer notice. Open it and follow the offered action. Downloading alone does not install anything. If Restart and install is offered, save pending work first and wait for completion.
+Open the update notice in the footer. Downloading an update keeps your entries intact. If Restart and install is available, save anything you want to keep before selecting it. Restarting discards unsaved changes in all windows.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Flatpak with the update service**
 

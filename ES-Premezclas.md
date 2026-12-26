@@ -38,7 +38,7 @@ Elige los ingredientes para esta preparación. Con «Solo con nicotina», la bas
 
 **Vista previa, existencias restantes & coste**
 
-Revisa cantidades y composición. El coste de las bases se añade al de la premezcla. Un ≥ antes del importe indica precios ausentes. Solo se muestra el mínimo conocido, no el coste completo de preparación.
+Revisa cantidades y composición. El coste de las bases se añade al de la premezcla. Un ≥ antes del importe indica precios ausentes. Solo se muestra el mínimo conocido, no el coste completo de preparación. Si la base de nicotina no es adecuada, las cantidades vuelven a aparecer cuando eliges una base compatible o ajustas el objetivo a un valor posible. Si solo te faltan existencias, sigues viendo cuánto necesitas.
 
 **Nuevo envase de líquido**
 

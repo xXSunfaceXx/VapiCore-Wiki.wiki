@@ -2,7 +2,7 @@
 
 [Handbuch](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Handbuch) › Daten & Hilfe
 
-Eine Datenbank enthält deine Zutaten, Rezepte, Bestände und Einstellungen. Der Datenordner bestimmt, mit welchem Profil du arbeitest.
+Deine Datenbank enthält Zutaten, Rezepte, Bestände und Einstellungen. Der Datenordner bestimmt, welches Profil du verwendest. Du kannst einen anderen Ordner oder eine andere Datenbank auswählen, auch wenn Formulare noch offen sind. Brichst du die Auswahl ab, bleiben deine Eingaben erhalten. Bestätigst du den Wechsel, gehen ungespeicherte Eingaben in allen Fenstern verloren.
 
 <a name="location"></a>
 

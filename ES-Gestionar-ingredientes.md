@@ -2,7 +2,7 @@
 
 [Manual](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manual-de-usuario) › Ingredientes & mezclas
 
-La lista de ingredientes es tu reserva personal. Aquí mantienes los datos de los productos que se usan para calcular volúmenes, pesos, costes y consumo de existencias.
+La lista de ingredientes es tu reserva personal. Aquí mantienes los datos de los productos que se usan para calcular volúmenes, pesos, costes y consumo de existencias. Por defecto, solo se ocultan las columnas PG/VG, densidad y URL de ATF. En el menú de columnas puedes elegir qué columnas ver y en qué orden. Se conservan tus ajustes anteriores.
 
 <a name="add"></a>
 
@@ -68,7 +68,7 @@ La densidad indica cuánto pesa un mililitro del ingrediente. Al añadirlo, Vapi
 
 ## Datos propios & estadísticas ATF
 
-La curva resume el uso de un aroma en las recetas ATF. No es una valoración personal ni determina tu receta. Sin estadísticas disponibles no se puede dibujar una curva.
+Las curvas muestran con qué frecuencia se usa un ingrediente en cada porcentaje. En «Mis curvas» los datos proceden de tus recetas guardadas y en «Curvas ATF», de las recetas de ATF. Tus valores personales de dosificación son independientes de estos datos.
 
 **Single %**
 
@@ -82,9 +82,9 @@ Guarda aquí tu recomendación y tu máximo personales. Los cambios de recetas y
 
 El primer campo indica un tiempo de maceración. El segundo añade un límite superior para un intervalo. Este dato no inicia ningún temporizador y es independiente de la maceración de un líquido preparado.
 
-<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Valores ATF & estadísticas ATF**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Valores ATF & estadísticas del ingrediente**
 
-Las columnas ATF muestran estadísticas disponibles del catálogo separadas de tus porcentajes propios. Una coincidencia única puede aportar ya estos valores. Estadísticas ATF abre la distribución de porcentajes utilizados. Usa Actualizar estadísticas para obtener datos actuales.
+Una coincidencia única en el catálogo puede aportar ya los valores de las columnas ATF. Haz clic derecho en el ingrediente y elige «Estadísticas del ingrediente». En «Mis curvas» puedes ver tus dosis incluso sin conexión. Si el ingrediente está vinculado a ATF, puedes actualizar las estadísticas en «Curvas ATF».
 
 <a name="stock"></a>
 

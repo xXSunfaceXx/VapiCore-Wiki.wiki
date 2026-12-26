@@ -2,7 +2,7 @@
 
 [Manuel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manuel) › Données & aide
 
-Une base contient vos ingrédients, recettes, stocks et réglages. Le dossier de données détermine le profil utilisé.
+Votre base contient vos ingrédients, recettes, stocks et réglages. Le dossier de données détermine le profil utilisé. Vous pouvez choisir un autre dossier ou une autre base même si des formulaires sont ouverts. Si vous annulez, vos saisies sont conservées. Si vous confirmez le changement, les saisies non enregistrées de toutes les fenêtres seront perdues.
 
 <a name="location"></a>
 

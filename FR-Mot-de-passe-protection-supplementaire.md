@@ -2,7 +2,7 @@
 
 [Manuel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manuel) › Données & aide
 
-Le mot de passe chiffre la base. TOTP protège l’accès dans l’application. Un fichier clé ou une clé matérielle compatible peut compléter le mot de passe de la base.
+Le mot de passe chiffre la base. TOTP protège l’accès dans l’application. Un fichier clé ou une clé matérielle compatible peut compléter le mot de passe de la base. Vous pouvez modifier la protection et créer des sauvegardes sans fermer les brouillons des deux calculateurs. Seules les données enregistrées figurent dans les sauvegardes.
 
 <a name="password"></a>
 
@@ -72,7 +72,7 @@ Dans Protection supplémentaire, choisissez le retrait des clés. Si vous avez p
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/footer-lock.png" width="20" height="20" alt=""> **Bouton de verrouillage & menu de notification**
 
-Verrouiller dans Base de données, le cadenas en bas et le menu de notification utilisent le même verrouillage. Enregistrez ou abandonnez les saisies signalées. Le déverrouillage exige les protections configurées.
+Verrouillez VapiCore depuis les paramètres de la base, le cadenas en bas ou le menu de notification. Le verrouillage efface sans confirmation les saisies non enregistrées dans toutes les fenêtres. Enregistrez d’abord ce que vous souhaitez conserver. Pour déverrouiller, utilisez votre mot de passe et les clés ou codes supplémentaires configurés.
 
 ## Chapitres associés
 

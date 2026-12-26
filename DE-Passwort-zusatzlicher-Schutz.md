@@ -2,7 +2,7 @@
 
 [Handbuch](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Handbuch) › Daten & Hilfe
 
-Passwortschutz verschlüsselt die Datenbank. TOTP schützt den Zugang in der App. Eine Schlüsseldatei oder ein unterstützter Hardwarekey kann das Datenbankpasswort zusätzlich ergänzen.
+Passwortschutz verschlüsselt die Datenbank. TOTP schützt den Zugang in der App. Eine Schlüsseldatei oder ein unterstützter Hardwarekey kann das Datenbankpasswort zusätzlich ergänzen. Du kannst den Schutz ändern und Sicherungen erstellen, während in den Rechnern Entwürfe offen sind. Die Entwürfe bleiben erhalten. Nur gespeicherte Daten gelangen in die Sicherung.
 
 <a name="password"></a>
 
@@ -72,7 +72,7 @@ Wähle unter „Zusätzlicher Schutz“ die Option zum Entfernen von Schlüsseln
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/footer-lock.png" width="20" height="20" alt=""> **Sperrbutton & Tray-Menü**
 
-App sperren unter Datenbank, das Schloss rechts in der Fußleiste und die Tray-Aktion öffnen denselben Sperrvorgang. Speichere oder verwerfe angezeigte offene Eingaben. Entsperren führt wieder über Passwort, Zusatzschlüssel und gegebenenfalls TOTP.
+Du kannst VapiCore unter Datenbank, über das Schloss in der Fußleiste oder im Tray-Menü sperren. Die Sperre verwirft ungespeicherte Eingaben in allen Fenstern ohne Rückfrage. Speichere vorher, was du behalten möchtest. Zum Entsperren brauchst du das Passwort und die zusätzlich eingerichteten Schlüssel oder Codes.
 
 ## Passende Kapitel
 

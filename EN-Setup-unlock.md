@@ -16,11 +16,11 @@ First-time setup starts with the Midnight palette. Choose your language and pale
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/database-folder.png" width="20" height="20" alt=""> **Choose data folder**
 
-Choose an empty folder for a new database or the data folder of an existing one. Confirm any proposed switch in the footer.
+Choose an empty folder for a new database or the data folder of an existing one. You can still change folders or import a database file after entering a password. If you’ve started setting up TOTP, turn it off first. Confirm the folder change in the footer.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/user-database.png" width="20" height="20" alt=""> **Use an existing database**
 
-Select an existing database file to copy it into the new data folder. Protected files require their associated credentials.
+Select an existing database file to copy it into the new data folder. Use that file’s credentials if it is protected. The password you entered for a new database won’t be applied to the copy.
 
 <a name="create"></a>
 

@@ -58,7 +58,7 @@ Marca filas para valorar, categorizar o eliminar juntas. El clic derecho no camb
 
 **Volumen e ingredientes**
 
-Introduce el volumen final en ml. Si lo necesitas, elige otro PG, VG, VPG o una base de nicotina diferente. La tabla muestra cuánto necesitas de cada ingrediente, el volumen total y el coste. También puedes usarla con la gestión automática de existencias y la gestión de envases desactivadas. Abre la lista para ver la concentración registrada de cada base de nicotina en mg/ml.
+Introduce el volumen final en ml. Si lo necesitas, elige otro PG, VG, VPG o una base de nicotina diferente. La tabla muestra cuánto necesitas de cada ingrediente, el volumen total y el coste. También puedes usarla con la gestión automática de existencias y la gestión de envases desactivadas. Abre la lista para ver la concentración registrada de cada base de nicotina en mg/ml. Si la base de nicotina no permite obtener la mezcla deseada, elige otra. Si en una receta antigua falta la densidad de un ingrediente eliminado, verás un guion en lugar de su peso y del peso total. Puedes seguir midiendo en ml.
 
 **Preparar líquido & Mezclar desde existencias**
 

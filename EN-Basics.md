@@ -43,7 +43,7 @@ A storage container is a storage location, such as a box. A package holds a spec
 
 Use Settings to configure stock, packages, statistics and the flavor map for your workflow. Disabled features hide their controls. Every language uses the same features.
 
-The calculator and base calculator retain inputs when you switch pages within the same session. A new app session starts a new draft using your defaults. Explicitly save recipes and ingredients that you want to use later.
+Both calculators keep your drafts in memory when you switch pages or change settings. This also applies to detached windows. Save any recipes or new ingredients you want to keep. Locking or restarting the app, switching profiles or restoring a backup discards unsaved changes in all windows. The calculator opens with your defaults.
 
 You can use saved ingredients and recipes without the internet. New ATF requests and external websites require internet permission. The ATF catalog and your own ingredient list are separate lists.
 

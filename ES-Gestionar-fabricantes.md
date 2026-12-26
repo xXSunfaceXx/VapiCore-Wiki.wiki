@@ -21,7 +21,7 @@ Activa o desactiva un fabricante o todos a la vez. Esto controla su disponibilid
 ## Añadir fabricantes propios
 
 1. Pulsa Más. Introduce al menos una abreviatura única y, si es posible, el nombre completo. El nuevo fabricante está activado inicialmente.
-2. Confirma con Intro o sal de la nueva fila. La X de la fila sin terminar descarta la nueva entrada.
+2. Pulsa Intro o haz clic en el campo de búsqueda para guardar el fabricante. Si activas, desactivas o eliminas otros fabricantes, tu entrada se conserva como borrador. Pulsa la X de la nueva fila para descartar el borrador.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-remove.png" width="20" height="20" alt=""> **Eliminar un fabricante propio**
 

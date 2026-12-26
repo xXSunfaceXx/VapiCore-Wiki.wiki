@@ -10,7 +10,7 @@ Categories organise flavours and recipes using your own terms. Manage their name
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/add.png" width="20" height="20" alt=""> **Search, Plus & Name**
 
-Find a category or add one with Plus. Edit its name directly in the row. Enter or leaving the field saves it. Escape discards the pending name change.
+Find a category or add one with Plus. Edit its name directly in the row. Press Enter or click another input field to save the name, or press Escape to discard the change. The name stays as a draft while you choose an icon or add another category.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Delete category & reset categories**
 

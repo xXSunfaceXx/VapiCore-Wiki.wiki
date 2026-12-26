@@ -36,11 +36,11 @@ Known saved ATF values can appear immediately in the ingredient table. Your own 
 
 <a name="curve"></a>
 
-## Read personal and ATF curves
+## ATF curves & My curves
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Ingredient statistics**
 
-Open ingredient statistics from the ingredient’s context menu. Enable the personal curve to see its percentages in your saved recipes. Each recipe counts once. For base ingredients the curve uses their calculated share of the finished mix. Points group dosages in steps of 0.1 percentage points. For a matched ATF flavour you can switch between the personal and ATF curves.
+Open Ingredient statistics from an ingredient’s context menu. If the ingredient is linked to ATF, the “ATF curves” tab opens first. Switch to “My curves” to see the percentages in your saved recipes. This tab works offline and is the only one available without an ATF link. Each recipe counts once. For base ingredients the chart uses their calculated share of the finished mix. Points group dosages in steps of 0.1 percentage points.
 
 **Recipes using flavour, average & recommended usage**
 

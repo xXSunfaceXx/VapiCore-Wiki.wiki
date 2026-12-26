@@ -38,7 +38,7 @@ Choose the ingredients for this batch. With “Only from nicotine”, the select
 
 **Preview, remaining stock & cost**
 
-Review quantities and composition. Selected base ingredients add their cost to the premix cost. A ≥ before the amount means prices are missing. Only the known minimum cost is shown, not the complete production cost.
+Review quantities and composition. Selected base ingredients add their cost to the premix cost. A ≥ before the amount means prices are missing. Only the known minimum cost is shown, not the complete production cost. If the nicotine base cannot produce your target mix, the quantities reappear once you select a suitable base or adjust the target. If you are simply low on stock, you can still see how much you need.
 
 **New liquid bottle**
 

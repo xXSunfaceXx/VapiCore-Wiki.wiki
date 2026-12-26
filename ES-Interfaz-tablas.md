@@ -80,6 +80,10 @@ Un número de estrellas seleccionado muestra entradas con esa valoración o supe
 
 Comprueba la unidad de cada campo, como ml, g/ml o mg/ml. Escribe un número o usa la rueda mientras el campo numérico tenga el foco. Un campo obligatorio vacío no es automáticamente un valor válido.
 
+**Ayudas en los campos vacíos**
+
+Un 0 en gris o un ejemplo como A1 para la posición de almacenamiento indica qué puedes escribir. La ayuda desaparece al escribir y no se guarda. Para guardar un cero, introdúcelo en el campo.
+
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Copiar & pegar**
 
 Los campos de texto permiten copiar y pegar con los atajos habituales y el menú contextual. Al pasar el ratón sobre un botón con icono se muestra su función. Una operación en curso puede desactivar temporalmente un control.
@@ -94,7 +98,7 @@ Aquí aparecen información, errores, progreso y solicitudes de confirmación. L
 
 **Internet & bloqueo**
 
-A la derecha de la barra inferior puedes cambiar el permiso de Internet o bloquear la aplicación cuando esa función esté disponible. El indicador de Internet refleja el permiso de VapiCore, no una comprobación de la conexión de red.
+A la derecha de la barra inferior puedes permitir o bloquear el acceso a Internet. El icono indica si VapiCore tiene permiso para conectarse, independientemente de tu conexión. Si la base de datos está cifrada, el candado bloquea la aplicación de inmediato y descarta los cambios sin guardar de todas las ventanas.
 
 ## Capítulos relacionados
 

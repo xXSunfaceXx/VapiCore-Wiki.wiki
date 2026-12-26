@@ -36,11 +36,11 @@ Les valeurs ATF connues peuvent apparaître immédiatement dans le tableau. Vos 
 
 <a name="curve"></a>
 
-## Lire les courbes personnelles et ATF
+## Courbes ATF & Mes courbes
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Statistiques de l’ingrédient**
 
-Ouvrez les statistiques dans le menu contextuel de l’ingrédient. Activez votre courbe pour voir les dosages dans vos recettes enregistrées. Chaque recette compte une fois. Pour une base, la courbe utilise sa part calculée dans le mélange final. Les points regroupent les dosages par pas de 0,1 point de pourcentage. Si l’arôme est associé à ATF, vous pouvez passer de votre courbe à celle d’ATF.
+Ouvrez « Statistiques de l’ingrédient » dans le menu contextuel. Si l’ingrédient est associé à ATF, « Courbes ATF » s’ouvre en premier. L’onglet « Mes courbes » affiche les dosages de vos recettes enregistrées, même hors ligne. Sans association à ATF, seul cet onglet apparaît. Chaque recette compte une fois. Pour une base, la courbe utilise sa part calculée dans le mélange final. Les points regroupent les dosages par pas de 0,1 point de pourcentage.
 
 **Recettes, dosage moyen & recommandé**
 

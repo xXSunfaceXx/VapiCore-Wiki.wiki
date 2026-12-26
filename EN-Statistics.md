@@ -34,7 +34,7 @@ Shows liquid produced, concentrate produced and batches in the period. Productio
 
 **Consumption over time & line selection**
 
-Shows recorded withdrawals by flavour, nicotine, PG, VG, VPG and premix. Toggle lines in the filter drawer. Flavours used for concentrate and later premix withdrawals are separate steps, not a total of liquid consumed.
+Shows recorded withdrawals by flavour, nicotine, PG, VG, VPG and premix. Toggle lines in the filter drawer. Flavours used for concentrate and later premix withdrawals are separate steps, not a total of liquid consumed. Choose bar and line colours in Settings → Colors → Statistics.
 
 **Premix consumption & selection**
 

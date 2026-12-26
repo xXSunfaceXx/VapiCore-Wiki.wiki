@@ -58,7 +58,7 @@ Select rows for shared ratings, categories or deletion. Right-click does not cha
 
 **Batch volume and ingredients**
 
-Enter the finished volume in ml. If needed, choose a different PG, VG, VPG or nicotine base. The table shows how much of each ingredient to use, the total volume and the cost. You can use it even with stock automation and bottle management turned off. Open the list to see the recorded strength of each nicotine base in mg/ml.
+Enter the finished volume in ml. If needed, choose a different PG, VG, VPG or nicotine base. The table shows how much of each ingredient to use, the total volume and the cost. You can use it even with stock automation and bottle management turned off. Open the list to see the recorded strength of each nicotine base in mg/ml. If the nicotine base cannot produce your target mix, choose another one. If an older recipe lacks the density of a deleted ingredient, a dash replaces its weight and the total weight. You can still mix by volume in ml.
 
 **Make liquid & Mix from stock**
 

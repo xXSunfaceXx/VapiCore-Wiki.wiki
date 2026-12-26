@@ -2,7 +2,7 @@
 
 [Handbuch](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Handbuch) › Zutaten & Mischen
 
-Die Zutatenliste ist dein persönlicher Stash. Hier pflegst du die Produktdaten, auf denen Mengen, Gewichte, Kosten und Bestandsverbrauch beruhen.
+Die Zutatenliste ist dein persönlicher Stash. Hier pflegst du die Produktdaten, auf denen Mengen, Gewichte, Kosten und Bestandsverbrauch beruhen. In der Standardansicht sind nur PG/VG, Dichte und ATF-URL ausgeblendet. Im Spaltenmenü kannst du die Auswahl und Reihenfolge ändern. Deine bisherigen Einstellungen bleiben erhalten.
 
 <a name="add"></a>
 
@@ -68,7 +68,7 @@ Die Dichte gibt an, wie viel ein Milliliter der Zutat wiegt. Beim Anlegen trägt
 
 ## Eigene Angaben & ATF-Statistik
 
-Die Kurve fasst die Verwendung eines Aromas in ATF-Rezepten zusammen. Sie ist keine persönliche Bewertung und schreibt deine Rezeptur nicht vor. Ohne vorhandene Statistik kann keine Kurve gezeichnet werden.
+Die Kurven zeigen, wie häufig eine Zutat mit welchem Prozentanteil verwendet wird. Grundlage sind bei „Eigene Kurven“ deine gespeicherten Rezepte und bei „ATF-Kurven“ die Rezeptdaten von ATF. Deine persönlichen Dosierangaben bleiben davon unabhängig.
 
 **Single %**
 
@@ -82,9 +82,9 @@ Hier hältst du deine eigene Empfehlung und deinen eigenen Höchstwert fest. Rez
 
 Mit dem ersten Feld hältst du eine Reifezeit fest. Das zweite erlaubt einen oberen Wert für einen Bereich. Diese Zutatenangabe startet keinen Timer und ist von der Reifezeit eines hergestellten Liquids getrennt.
 
-<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **ATF-Werte & ATF Statistik**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **ATF-Werte & Zutatenstatistik**
 
-ATF-Spalten zeigen verfügbare Katalogstatistiken getrennt von deinen eigenen Prozentwerten. Bei einem eindeutigen Katalogtreffer können diese Angaben bereits vorhanden sein. ATF Statistik öffnet die Verteilung der verwendeten Aromaanteile. Mit Statistik auffrischen rufst du aktuelle Daten ab.
+Bei einem eindeutigen Katalogtreffer können die ATF-Spalten bereits Werte enthalten. Klicke mit der rechten Maustaste auf die Zutat und wähle „Zutatenstatistik“. Unter „Eigene Kurven“ siehst du deine Dosierungen auch offline. Bei einer ATF-Zuordnung kannst du unter „ATF-Kurven“ die Statistik auffrischen.
 
 <a name="stock"></a>
 

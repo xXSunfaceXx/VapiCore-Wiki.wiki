@@ -43,7 +43,7 @@ Un rangement est un emplacement de stockage, par exemple une boîte. Un flacon c
 
 Les paramètres permettent d’adapter le stock, les flacons, les statistiques et la carte des arômes à votre utilisation. Les fonctions désactivées masquent leurs commandes. Toutes les langues proposent les mêmes fonctions.
 
-Les deux calculateurs conservent les saisies lors d’un changement de page dans la même session. Une nouvelle session commence avec un nouveau brouillon et vos valeurs par défaut. Enregistrez les recettes et les ingrédients que vous souhaitez retrouver.
+Les deux calculateurs gardent vos brouillons en mémoire quand vous changez de page ou modifiez les réglages, même dans une fenêtre détachée. Enregistrez les recettes et les nouveaux ingrédients que vous souhaitez conserver. Le verrouillage, le redémarrage, le changement de profil ou la restauration d’une sauvegarde effacent les saisies non enregistrées de toutes les fenêtres. Le calculateur démarre avec vos valeurs par défaut.
 
 Vos ingrédients et recettes enregistrés restent utilisables sans Internet. Les nouvelles demandes ATF et les sites externes nécessitent l’autorisation Internet. Le catalogue ATF et votre liste personnelle d’ingrédients sont distincts.
 

@@ -80,6 +80,10 @@ Eine gewählte Sternezahl zeigt Einträge ab dieser Bewertung. Ohne Bewertungssc
 
 Beachte die Einheit an jedem Feld, beispielsweise ml, g/ml oder mg/ml. In Zahlenfeldern kannst du den Wert eingeben oder bei fokussiertem Feld mit dem Mausrad ändern. Ein leeres erforderliches Feld ist nicht automatisch ein gültiger Wert.
 
+**Hinweise in leeren Feldern**
+
+Eine blasse 0 oder ein Beispiel wie A1 für die Lagerposition zeigt dir, was du eintragen kannst. Der Hinweis verschwindet beim Eingeben und wird nicht gespeichert. Wenn du eine Null speichern möchtest, gib sie selbst ein.
+
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Kopieren & Einfügen**
 
 Textfelder unterstützen die üblichen Tastenkürzel und das Kontextmenü zum Kopieren und Einfügen. Ein Symbolbutton zeigt seine Bedeutung beim Darüberfahren und kann bei laufenden Vorgängen vorübergehend gesperrt sein.
@@ -94,7 +98,7 @@ Hier erscheinen Hinweise, Fehler, Fortschritt und Bestätigungsfragen. Mit den P
 
 **Internet & Sperren**
 
-Rechts in der Fußleiste schaltest du die Internetfreigabe um oder sperrst die App, sofern die Sperrfunktion verfügbar ist. Die Internetanzeige beschreibt die Freigabe in VapiCore, sie ersetzt keine Prüfung deiner Netzwerkverbindung.
+Rechts in der Fußleiste kannst du den Internetzugriff erlauben oder sperren. Das Symbol zeigt die Freigabe in VapiCore an, unabhängig von deiner Netzwerkverbindung. Bei einer verschlüsselten Datenbank sperrt das Schloss die App sofort. Ungespeicherte Eingaben gehen dabei in allen Fenstern verloren.
 
 ## Passende Kapitel
 

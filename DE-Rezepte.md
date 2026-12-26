@@ -58,7 +58,7 @@ Markiere Zeilen für gemeinsame Bewertungen, Kategorien oder Löschaktionen. Rec
 
 **Mischmenge und Zutaten**
 
-Trage die fertige Menge in ml ein und wähle bei Bedarf anderes PG, VG, VPG oder eine andere Nikotinbasis. Die Tabelle zeigt, wie viel du von jeder Zutat brauchst, sowie die Gesamtmenge und die Kosten. Du kannst sie auch verwenden, wenn Bestandsautomatik und Gebindeverwaltung ausgeschaltet sind. In der aufgeklappten Liste steht bei jeder Nikotinbasis ihre hinterlegte Stärke in mg/ml.
+Trage die fertige Menge in ml ein und wähle bei Bedarf anderes PG, VG, VPG oder eine andere Nikotinbasis. Die Tabelle zeigt, wie viel du von jeder Zutat brauchst, sowie die Gesamtmenge und die Kosten. Du kannst sie auch verwenden, wenn Bestandsautomatik und Gebindeverwaltung ausgeschaltet sind. In der aufgeklappten Liste steht bei jeder Nikotinbasis ihre hinterlegte Stärke in mg/ml. Passt die Nikotinbasis nicht zum Zielmix, wähle eine andere. Fehlt bei einem älteren Rezept die Dichte einer gelöschten Zutat, zeigt die Tabelle für ihr Gewicht und das Gesamtgewicht einen Strich. Du kannst weiterhin nach ml mischen.
 
 **Liquid herstellen & Mix von Bestand**
 

@@ -8,7 +8,7 @@ Choose your operating system to install the app, or go straight to a symptom if 
 | --- | --- |
 | **[Linux](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-Linux)** | [Flatpak](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-Linux#flatpak) · [AppImage](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-Linux#appimage) · [TAR.GZ](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-Linux#tar) · [Portable ZIP](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-Linux#portable) |
 | **[Windows](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-Windows)** | [EXE](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-Windows#installer) · [Portable ZIP](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-Windows#portable) |
-| **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-macOS)** | [DMG · Apple Silicon / Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-macOS#install) |
+| **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-macOS)** | [Universal DMG · Apple Silicon & Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Install-on-macOS#install) |
 | **[Troubleshoot a problem](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Troubleshooting)** | Missing data folder · Unable to save · Security key · Diagnostic report |
 
 Under **Releases → Assets**, choose the package for your operating system.

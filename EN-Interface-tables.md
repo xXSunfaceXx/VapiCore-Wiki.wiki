@@ -80,6 +80,10 @@ A selected star value shows items rated at least that high. Without a rating thr
 
 Check each field’s unit, such as ml, g/ml or mg/ml. Type a number or use the mouse wheel while a numeric field is focused. An empty required field is not automatically a valid value.
 
+**Hints in empty fields**
+
+A faint 0 or an example such as A1 for a storage position shows what you can enter. The hint disappears as you type and is never saved. To record a zero, enter it yourself.
+
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Copy & paste**
 
 Text fields support the usual keyboard shortcuts and context menu for copying and pasting. Hover over an icon button to see its meaning. A running operation may temporarily disable a control.
@@ -94,7 +98,7 @@ Information, errors, progress and confirmation requests appear here. Arrows let 
 
 **Internet & locking**
 
-Use the right side of the footer to toggle internet permission or lock the app when locking is available. The internet indicator describes VapiCore’s permission setting, not a test of your network connection.
+Use the right side of the footer to turn internet access on or off. The indicator shows whether VapiCore has permission to go online, regardless of your connection. With an encrypted database, the padlock immediately locks the app and discards unsaved changes in all windows.
 
 ## Related chapters
 

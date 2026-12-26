@@ -80,6 +80,10 @@ Un nombre d’étoiles sélectionné affiche les entrées ayant au moins cette n
 
 Vérifiez l’unité de chaque champ, par exemple ml, g/ml ou mg/ml. Saisissez un nombre ou utilisez la molette lorsque le champ numérique a le focus. Un champ obligatoire vide n’est pas automatiquement valide.
 
+**Indications dans les champs vides**
+
+Un 0 grisé ou un exemple comme A1 pour la position de rangement indique ce que vous pouvez saisir. Cette indication disparaît à la saisie et ne sera pas enregistrée. Pour enregistrer un zéro, saisissez-le.
+
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/vapicore/copy.png" width="20" height="20" alt=""> **Copier & coller**
 
 Les champs de texte proposent les raccourcis habituels et le menu contextuel pour copier et coller. Survolez un bouton à icône pour connaître sa fonction. Une opération en cours peut désactiver temporairement une commande.
@@ -94,7 +98,7 @@ Les informations, erreurs, progressions et confirmations apparaissent ici. Les f
 
 **Internet & verrouillage**
 
-À droite de la barre inférieure, autorisez Internet ou verrouillez l’application lorsque le verrouillage est disponible. L’indicateur Internet décrit l’autorisation dans VapiCore, pas un test de votre connexion réseau.
+À droite de la barre inférieure, vous pouvez autoriser ou bloquer l’accès à Internet. L’icône indique l’autorisation donnée à VapiCore, quel que soit l’état de votre connexion. Si la base est chiffrée, le cadenas verrouille immédiatement l’application et efface les saisies non enregistrées dans toutes les fenêtres.
 
 ## Chapitres associés
 

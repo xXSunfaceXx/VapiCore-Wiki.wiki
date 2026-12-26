@@ -67,7 +67,7 @@ El tipo depende del ingrediente elegido. Las filas fijas de bases requieren el t
 
 **% de un ingrediente añadido**
 
-Introduce la proporción de este ingrediente en la mezcla objetivo. En 100 ml, un 2 % equivale a 2 ml. Vaciar el porcentaje lo convierte en 0. Cambiar un porcentaje de receta no modifica los valores propios Single, recomendado o máximo del ingrediente.
+Introduce la proporción de este ingrediente en la mezcla objetivo. En 100 ml, un 2 % equivale a 2 ml. Vaciar el porcentaje lo convierte en 0. Cambiar un porcentaje de receta no modifica los valores propios Single, recomendado o máximo del ingrediente. La calculadora marca los ingredientes que faltan y los excluye de la vista previa. El volumen total, el peso y los porcentajes corresponden a los demás ingredientes. Si falta la base de nicotina, el total indica la concentración que se alcanza sin ella. Vuelve a comprobar los valores después de elegir el ingrediente.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/add.png" width="20" height="20" alt=""> **Más & X**
 
@@ -123,7 +123,7 @@ El modo premezcla calcula el concentrado para el volumen final de líquido indic
 
 **Permitir nicotina**
 
-Este interruptor permite base de nicotina en la premezcla. Sin él, contiene los ingredientes aromáticos. La composición de un lote preparado se guarda y se tiene en cuenta al mezclar después desde las existencias de premezcla.
+Una premezcla sin nicotina solo contiene aromas. El campo de nicotina de la mezcla objetivo aparece en gris. Activa esta opción para introducir la concentración deseada y elegir una base de nicotina. Al mezclar más adelante con las existencias de premezcla, la calculadora tendrá en cuenta la composición del lote preparado.
 
 <a name="production"></a>
 

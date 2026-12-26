@@ -8,7 +8,7 @@ Elige tu sistema para instalar la aplicación. Si ya tienes VapiCore configurado
 | --- | --- |
 | **[Linux](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-Linux)** | [Flatpak](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-Linux#flatpak) · [AppImage](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-Linux#appimage) · [TAR.GZ](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-Linux#tar) · [Portable ZIP](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-Linux#portable) |
 | **[Windows](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-Windows)** | [EXE](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-Windows#installer) · [Portable ZIP](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-Windows#portable) |
-| **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-macOS)** | [DMG · Apple Silicon / Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-macOS#install) |
+| **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-macOS)** | [DMG universal · Apple Silicon e Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Instalar-en-macOS#install) |
 | **[Resolver un problema](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Solucion-de-problemas)** | Carpeta de datos ausente · Error al guardar · Llave de seguridad · Informe de diagnóstico |
 
 En **Releases → Assets**, elige el paquete para tu sistema operativo.

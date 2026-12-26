@@ -22,7 +22,7 @@ Choisissez un mode d’affichage. Exact affiche les quantités précises habitue
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/default-base-ratio.png" width="20" height="20" alt=""> **Valeurs des recettes**
 
-La quantité fixe le volume cible en ml, la nicotine le dosage cible en mg/ml. PG et VG définissent le ratio cible et totalisent 100 %. La maturation est proposée pour les nouvelles recettes.
+La quantité fixe le volume cible en ml, la nicotine le dosage cible en mg/ml. PG et VG définissent le ratio cible et totalisent 100 %. Le calculateur applique la durée de maturation par défaut aux recettes nouvelles ou réinitialisées. Les recettes enregistrées et les brouillons déjà modifiés conservent leur durée de maturation.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/default-nicotine-ratio.png" width="20" height="20" alt=""> **Valeurs de la base nicotinée**
 

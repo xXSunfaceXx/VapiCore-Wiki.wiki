@@ -36,11 +36,11 @@ Los valores ATF guardados pueden aparecer inmediatamente en la tabla. Tus dosis 
 
 <a name="curve"></a>
 
-## Consultar las curvas propias y de ATF
+## Curvas ATF & Mis curvas
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Estadísticas del ingrediente**
 
-Abre las estadísticas desde el menú contextual del ingrediente. Activa tu curva para ver las proporciones que usas en tus recetas guardadas. Cada receta cuenta una vez. Para las bases se utiliza su proporción calculada en la mezcla final. Los puntos agrupan las dosis en intervalos de 0,1 puntos porcentuales. Si el aroma está vinculado a ATF, puedes alternar entre tu curva y la de ATF.
+Abre «Estadísticas del ingrediente» en el menú contextual del ingrediente. Si está vinculado a ATF, se abre primero la pestaña «Curvas ATF». Pasa a «Mis curvas» para ver los porcentajes de tus recetas guardadas. Esta pestaña también funciona sin conexión y es la única disponible si no hay vínculo con ATF. Cada receta cuenta una vez. Para las bases se utiliza su proporción calculada en la mezcla final. Los puntos agrupan las dosis en intervalos de 0,1 puntos porcentuales.
 
 **Recetas con aroma, dosis media & recomendada**
 

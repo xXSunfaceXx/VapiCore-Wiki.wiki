@@ -2,19 +2,19 @@
 
 [Manual](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/User-Manual) › Personalise
 
-Colours identify ingredient types, steeping, low stock and flavours already owned.
+Choose colours for ingredient types, steeping, stock alerts, the shopping list and statistics.
 
 <a name="meaning"></a>
 
 ## Adjust colours by purpose
 
-**Calculator colours & default colours**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Calculator colors**
 
-Choose a colour for flavour, nicotine, PG, VG and VPG. Default colours resets this section’s colours. Ingredient types and calculations stay the same.
+Choose a color for flavor, nicotine, PG, VG and VPG. Click the circular arrow labeled “Reset colors” to restore all five default colors.
 
-**Steeping style**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Steep style**
 
-Start, Halfway and Ready have separate colours and transparency values. Also choose after how many days the completed steeping highlight disappears. Default colours resets the three colour stages.
+Set the color and transparency for Start, Halfway and Ready. Choose how many days the Ready highlight stays visible. The circular arrow resets the colors and transparency and keeps the number of days you chose.
 
 **Low-stock alert**
 
@@ -23,6 +23,10 @@ Enable low-stock highlighting and choose its colour and transparency. Set the th
 **Owned-item highlighting**
 
 Highlights shopping-list flavours already present in your ingredient list. Turn it on or off and adjust its colour and transparency.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Statistics**
+
+Select a colour swatch to change the bars and lines for consumption, mixing costs or purchases. The total line has its own colour. Each premix recipe is automatically assigned one of the seven line colours below. Your choices carry over between light and dark themes. The circular arrow resets only the chart colours.
 
 ## Related chapters
 

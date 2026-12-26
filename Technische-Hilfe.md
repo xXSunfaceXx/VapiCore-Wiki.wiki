@@ -8,7 +8,7 @@ Wähle dein Betriebssystem für die Installation. Wenn VapiCore bereits eingeric
 | --- | --- |
 | **[Linux](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Linux-installieren)** | [Flatpak](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Linux-installieren#flatpak) · [AppImage](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Linux-installieren#appimage) · [TAR.GZ](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Linux-installieren#tar) · [Portable ZIP](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Linux-installieren#portable) |
 | **[Windows](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Windows-installieren)** | [EXE](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Windows-installieren#installer) · [Portable ZIP](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Windows-installieren#portable) |
-| **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/macOS-installieren)** | [DMG · Apple Silicon / Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/macOS-installieren#install) |
+| **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/macOS-installieren)** | [Universal-DMG · Apple Silicon & Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/macOS-installieren#install) |
 | **[Fehler eingrenzen](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Fehlerdiagnose)** | Datenordner fehlt · Speichern schlägt fehl · Sicherheitsschlüssel · Diagnosebericht |
 
 Wähle unter **Releases → Assets** das Paket für dein Betriebssystem.

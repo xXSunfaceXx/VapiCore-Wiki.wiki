@@ -8,7 +8,7 @@ Choisis ton système pour installer l’application. Si VapiCore est déjà conf
 | --- | --- |
 | **[Linux](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-Linux)** | [Flatpak](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-Linux#flatpak) · [AppImage](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-Linux#appimage) · [TAR.GZ](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-Linux#tar) · [Portable ZIP](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-Linux#portable) |
 | **[Windows](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-Windows)** | [EXE](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-Windows#installer) · [Portable ZIP](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-Windows#portable) |
-| **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-macOS)** | [DMG · Apple Silicon / Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-macOS#install) |
+| **[macOS](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-macOS)** | [DMG universel · Apple Silicon et Intel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Installer-sous-macOS#install) |
 | **[Résoudre un problème](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Depannage)** | Dossier de données introuvable · Enregistrement impossible · Clé de sécurité · Rapport de diagnostic |
 
 Sous **Releases → Assets**, choisis le paquet correspondant à ton système.

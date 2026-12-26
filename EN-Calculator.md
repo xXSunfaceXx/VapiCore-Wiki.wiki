@@ -67,7 +67,7 @@ The type follows the chosen ingredient. Fixed base rows require their matching t
 
 **% for an added ingredient**
 
-Enter this ingredient’s share of the target mix. At 100 ml, 2% equals 2 ml. Clearing a percentage sets it to 0. Changing a recipe percentage does not change the ingredient’s personal single, recommended or maximum values.
+Enter this ingredient’s share of the target mix. At 100 ml, 2% equals 2 ml. Clearing a percentage sets it to 0. Changing a recipe percentage does not change the ingredient’s personal single, recommended or maximum values. The calculator highlights missing ingredients and leaves them out of the preview. Total volume, weight and percentages reflect the remaining ingredients. If the nicotine base is missing, the total shows the strength achieved without it. Check the values again after selecting a replacement.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/add.png" width="20" height="20" alt=""> **Plus & X**
 
@@ -123,7 +123,7 @@ Premix mode calculates concentrate for the specified eventual liquid volume. It 
 
 **Allow nicotine**
 
-This additional switch allows nicotine base in the premix. Without it, the premix consists of flavor ingredients. A prepared batch’s composition is saved and taken into account when later mixing from premix stock.
+A premix without nicotine contains only flavours. The nicotine field in the target mix is greyed out. Enable “Allow nicotine” to enter the target strength and choose a nicotine base. When you mix from premix stock later, the calculator uses the composition of the batch you made.
 
 <a name="production"></a>
 

@@ -16,9 +16,9 @@ Der Schalter und das Internetsymbol rechts in der Fußleiste steuern dieselbe Fr
 
 ## ATF-Katalog aktualisieren
 
-Katalogeinträge und Datumsangaben zeigen deinen lokalen Stand. Katalog und Statistiken können zu unterschiedlichen Zeitpunkten aktualisiert worden sein. Ohne eigene Aktualisierung ist der mitgelieferte Stand verfügbar.
+Katalogeinträge und Datumsangaben zeigen deinen lokalen Stand. Katalog und Statistiken können zu unterschiedlichen Zeitpunkten aktualisiert worden sein. Ohne eigene Aktualisierung ist der mitgelieferte Stand verfügbar. Das Datum der Statistikaktualisierung ändert sich nur, wenn VapiCore mindestens eine Statistik übernimmt und den Statistiklauf vollständig abschließt.
 
-Fehlt bei einem einzelnen Aroma eine Statistik oder möchtest du sie neu laden, öffne ATF Statistik im Zutaten-Kontextmenü und nutze Statistik auffrischen. Das verlangt eine passende ATF-Zuordnung und Internetfreigabe. Nicht jeder ATF-Eintrag enthält auswertbare Statistikdaten.
+Um die ATF-Daten eines Aromas neu zu laden, öffne im Kontextmenü der Zutat die Zutatenstatistik. Klicke im Reiter „ATF-Kurven“ auf „Statistik auffrischen“. Dafür brauchst du eine ATF-Zuordnung und Internetfreigabe. Nicht jeder ATF-Eintrag enthält auswertbare Statistikdaten.
 
 **Aromen & Hersteller**
 
@@ -52,7 +52,7 @@ Wähle Aus, täglich, wöchentlich oder monatlich für die regelmäßige Prüfun
 
 **Updatehinweis, Herunterladen & Installieren**
 
-Bei einem passenden Update erscheint ein Hinweis in der Fußleiste. Öffne ihn und folge der angebotenen Aktion. Ein Download allein installiert noch nichts. Wenn Neustarten und installieren angeboten wird, speichere vorher offene Arbeit und warte den Abschluss ab.
+Öffne den Updatehinweis in der Fußleiste. Beim Herunterladen bleiben deine Eingaben erhalten. Wenn „Neustarten und installieren“ angeboten wird, speichere vorher, was du behalten möchtest. Beim Neustart gehen ungespeicherte Eingaben in allen Fenstern verloren.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Flatpak mit Aktualisierungsdienst**
 

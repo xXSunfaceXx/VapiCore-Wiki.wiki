@@ -38,7 +38,7 @@ Choisissez les ingrédients pour cette préparation. En mode « Base nicotinée 
 
 **Aperçu, stock restant & coût**
 
-Vérifiez quantités et composition. Le coût des bases choisies s’ajoute à celui du prémix. Un ≥ devant le montant indique des prix manquants. Seul le minimum connu est affiché, pas le coût complet de fabrication.
+Vérifiez quantités et composition. Le coût des bases choisies s’ajoute à celui du prémix. Un ≥ devant le montant indique des prix manquants. Seul le minimum connu est affiché, pas le coût complet de fabrication. Si la base nicotinée ne convient pas, les quantités réapparaissent dès que tu choisis une base adaptée ou modifies ton objectif pour le rendre réalisable. Si seul le stock est insuffisant, les quantités nécessaires restent visibles.
 
 **Nouveau flacon de liquide**
 

@@ -34,7 +34,7 @@ Affiche liquide fabriqué, concentré fabriqué et nombre de mélanges. Une fabr
 
 **Consommation dans le temps & choix des courbes**
 
-Montre les prélèvements par arôme, nicotine, PG, VG, VPG et prémix. Activez les courbes dans les filtres. Les arômes du concentré et le prémix prélevé ensuite sont des étapes distinctes, pas une quantité totale vapotée.
+Montre les prélèvements par arôme, nicotine, PG, VG, VPG et prémix. Activez les courbes dans les filtres. Les arômes du concentré et le prémix prélevé ensuite sont des étapes distinctes, pas une quantité totale vapotée. Choisissez les couleurs des barres et des courbes dans Paramètres → Couleurs → Statistiques.
 
 **Consommation & sélection des prémix**
 

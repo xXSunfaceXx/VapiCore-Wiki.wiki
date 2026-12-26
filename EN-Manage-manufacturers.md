@@ -21,7 +21,7 @@ Enable or disable a manufacturer individually or change all together. This contr
 ## Add custom manufacturers
 
 1. Click Plus. Enter at least a unique abbreviation and preferably the full name. The new manufacturer is enabled initially.
-2. Press Enter or leave the new table row to confirm. The X in the unfinished row discards the new entry.
+2. Press Enter or click the search field to save the manufacturer. Your entry stays as a draft while you enable, disable or delete other manufacturers. Click X in the new row to discard the draft.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-remove.png" width="20" height="20" alt=""> **Delete a custom manufacturer**
 

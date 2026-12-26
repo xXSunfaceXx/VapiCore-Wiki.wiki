@@ -2,7 +2,7 @@
 
 [Manual](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/User-Manual) › Data & help
 
-Password protection encrypts the database. TOTP protects access within the app. A key file or supported hardware key can add another requirement to the database password.
+Password protection encrypts the database. TOTP protects access within the app. A key file or supported hardware key can add another requirement to the database password. You can change protection settings and create backups with drafts open in either calculator. Your drafts stay open. Backups contain only saved data.
 
 <a name="password"></a>
 
@@ -72,7 +72,7 @@ Under Additional protection, choose the option to remove keys. If you have sever
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/footer-lock.png" width="20" height="20" alt=""> **Lock button & tray menu**
 
-Lock app under Database, the footer lock and the tray action use the same locking process. Save or discard any pending edits when prompted. Unlocking requires the password, additional key and TOTP where configured.
+Lock VapiCore from Database settings, the padlock in the footer or the tray menu. Locking discards unsaved changes in all windows without asking. Save anything you want to keep first. To unlock, enter your password and use any additional keys or codes you set up.
 
 ## Related chapters
 

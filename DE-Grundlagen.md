@@ -43,7 +43,7 @@ Ein Behälter im Lagermanager ist ein Lagerplatz, beispielsweise eine Box. Ein G
 
 Unter Einstellungen kannst du Bestand, Gebinde, Statistik und Aromakarte passend zu deiner Arbeitsweise einrichten. Ausgeschaltete Funktionen blenden ihre Bedienmöglichkeiten aus. Alle Sprachen verwenden dieselben Funktionen.
 
-Rechner und Basenrechner behalten ihre Eingaben beim Seitenwechsel in derselben Sitzung. Ein neuer Appstart beginnt mit einem neuen Entwurf und deinen Standardwerten. Speichere Rezepte und Zutaten ausdrücklich, wenn du sie später wiederverwenden möchtest.
+Rechner und Basenrechner behalten deine Entwürfe im Arbeitsspeicher, auch wenn du die Seite wechselst oder Einstellungen änderst. Das gilt auch für abgedockte Fenster. Speichere Rezepte und neue Zutaten, die du behalten möchtest. Beim Sperren, Neustarten, Profilwechsel oder Wiederherstellen einer Sicherung gehen ungespeicherte Eingaben in allen Fenstern verloren. Der Rechner startet mit deinen Standardwerten.
 
 Deine gespeicherten Zutaten und Rezepte lassen sich auch ohne Internet verwenden. Für neue ATF-Abrufe und externe Webseiten benötigst du die Internetfreigabe. Der ATF-Katalog und deine eigene Zutatenliste sind getrennte Listen.
 

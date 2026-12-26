@@ -34,7 +34,7 @@ Zeigt hergestellte Liquidmenge, hergestelltes Konzentrat und Mischvorgänge im Z
 
 **Verbrauch über Zeit & Linienauswahl**
 
-Zeigt gebuchte Entnahmen nach Aroma, Nikotin, PG, VG, VPG und Premix. Die Linien schaltest du im Filterdrawer ein oder aus. Aromen für Konzentrat und später entnommener Premix sind getrennte Schritte, keine summierte Menge fertig hergestellten oder gedampften Liquids.
+Zeigt gebuchte Entnahmen nach Aroma, Nikotin, PG, VG, VPG und Premix. Die Linien schaltest du im Filterdrawer ein oder aus. Aromen für Konzentrat und später entnommener Premix sind getrennte Schritte, keine summierte Menge fertig hergestellten oder gedampften Liquids. Die Farben der Balken und Linien wählst du unter Einstellungen → Farben → Statistik.
 
 **Premixverbrauch & Premixe auswählen**
 

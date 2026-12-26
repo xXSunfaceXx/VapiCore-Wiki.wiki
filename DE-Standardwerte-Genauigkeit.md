@@ -22,7 +22,7 @@ Wähle genau eine Anzeigeart. Exakt zeigt die üblichen präzisen Mengen. Aufrun
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/default-base-ratio.png" width="20" height="20" alt=""> **Rezept-Standardwerte**
 
-Menge legt das Zielvolumen in ml fest, Nikotin die Zielstärke in mg/ml. PG und VG bestimmen das Zielverhältnis und ergänzen sich zu 100 %. Reifetage werden bei neuen Rezepten vorgeschlagen.
+Menge legt das Zielvolumen in ml fest, Nikotin die Zielstärke in mg/ml. PG und VG bestimmen das Zielverhältnis und ergänzen sich zu 100 %. Der Rechner übernimmt die Reifetage für neue und zurückgesetzte Rezepturen. Gespeicherte Rezepte und bereits bearbeitete Entwürfe behalten ihre Reifezeit.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/default-nicotine-ratio.png" width="20" height="20" alt=""> **Nikotinbasis-Standardwerte**
 

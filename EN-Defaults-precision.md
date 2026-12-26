@@ -22,7 +22,7 @@ Choose one display mode. Exact shows the usual precise amounts. Round up and rou
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/default-base-ratio.png" width="20" height="20" alt=""> **Recipe defaults**
 
-Amount sets the target volume in ml, nicotine the target strength in mg/ml. PG and VG set the target ratio and add up to 100%. Steeping days are suggested for new recipes.
+Amount sets the target volume in ml, nicotine the target strength in mg/ml. PG and VG set the target ratio and add up to 100%. The calculator uses the default steeping time when you start or reset a recipe. Saved recipes and drafts you have already edited keep their steeping time.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/default-nicotine-ratio.png" width="20" height="20" alt=""> **Nicotine base defaults**
 

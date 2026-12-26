@@ -67,7 +67,7 @@ Le type dépend de l’ingrédient choisi. Les lignes fixes de bases attendent l
 
 **% d’un ingrédient ajouté**
 
-Saisissez la proportion de cet ingrédient dans le mélange cible. À 100 ml, 2 % correspondent à 2 ml. Effacer le pourcentage le remet à 0. Modifier une proportion de recette ne change pas les valeurs personnelles Single, recommandée ou maximale de l’ingrédient.
+Saisissez la proportion de cet ingrédient dans le mélange cible. À 100 ml, 2 % correspondent à 2 ml. Effacer le pourcentage le remet à 0. Modifier une proportion de recette ne change pas les valeurs personnelles Single, recommandée ou maximale de l’ingrédient. Le calculateur signale les ingrédients manquants et les exclut de l’aperçu. Le volume total, le poids et les pourcentages reflètent les ingrédients restants. Si la base nicotinée manque, le total indique le taux de nicotine obtenu sans elle. Vérifiez à nouveau les valeurs après votre sélection.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/add.png" width="20" height="20" alt=""> **Plus & croix**
 
@@ -123,7 +123,7 @@ Le mode prémix calcule le concentré pour le volume final de liquide indiqué. 
 
 **Autoriser la nicotine**
 
-Cet interrupteur autorise une base nicotinée dans le prémix. Sans lui, le prémix contient les ingrédients aromatiques. La composition d’un lot préparé est enregistrée et prise en compte lors d’un mélange ultérieur depuis le stock de prémix.
+Un prémix sans nicotine contient uniquement des arômes. Le champ de nicotine du mélange cible est alors grisé. Activez cette option pour saisir la concentration souhaitée et choisir une base nicotinée. Lors d’un mélange ultérieur à partir du stock de prémix, le calculateur tient compte de la composition du lot préparé.
 
 <a name="production"></a>
 

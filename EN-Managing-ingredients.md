@@ -2,7 +2,7 @@
 
 [Manual](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/User-Manual) › Ingredients & mixing
 
-The ingredient list is your personal stash. Maintain the product data used to calculate volumes, weights, costs and stock consumption here.
+The ingredient list is your personal stash. Maintain the product data used to calculate volumes, weights, costs and stock consumption here. By default, only PG/VG, density and ATF URL are hidden. Use the column menu to choose and reorder columns. Your existing settings are preserved.
 
 <a name="add"></a>
 
@@ -68,7 +68,7 @@ Density tells you how much one millilitre of the ingredient weighs. VapiCore fil
 
 ## Personal values & ATF statistics
 
-The chart summarizes how a flavor is used in ATF recipes. It is not a personal rating and does not prescribe your recipe. A chart cannot be drawn without available statistics.
+The curves show how often an ingredient is used at each percentage. “My curves” uses your saved recipes and “ATF curves” uses recipe data from ATF. Your personal dosage settings are separate.
 
 **Single %**
 
@@ -82,9 +82,9 @@ Record your own recommended percentage and maximum here. Recipe edits and ATF up
 
 The first field records a steep time. The second adds an upper value for a range. This ingredient reference does not start a timer and is separate from a prepared liquid’s steep time.
 
-<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **ATF values & ATF statistics**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **ATF values & Ingredient statistics**
 
-ATF columns show available catalog statistics separately from your own percentages. A unique catalog match may already provide these values. ATF statistics opens the distribution of flavor percentages used. Use Refresh statistics to request current data.
+A unique catalogue match may already provide values for the ATF columns. Right-click the ingredient and choose Ingredient statistics. “My curves” shows your dosages even offline. If the ingredient is linked to ATF, you can refresh the statistics under “ATF curves”.
 
 <a name="stock"></a>
 

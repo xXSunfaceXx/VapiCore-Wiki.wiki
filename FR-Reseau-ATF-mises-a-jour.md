@@ -16,9 +16,9 @@ L’interrupteur et l’icône Internet en bas à droite commandent la même aut
 
 ## Actualiser le catalogue ATF
 
-Le nombre d’entrées et les dates indiquent votre état local. Catalogue et statistiques peuvent avoir été actualisés à des moments différents. Les données incluses sont disponibles avant toute actualisation personnelle.
+Le nombre d’entrées et les dates indiquent votre état local. Catalogue et statistiques peuvent avoir été actualisés à des moments différents. Les données incluses sont disponibles avant toute actualisation personnelle. La date des statistiques change uniquement si VapiCore importe au moins une statistique et met à jour toutes les statistiques demandées.
 
-Si un arôme n’a pas de statistiques ou nécessite une actualisation, ouvrez Statistiques ATF dans son menu contextuel puis Actualiser les statistiques. Une référence ATF adaptée et Internet sont requis. Toutes les entrées ATF n’ont pas de données exploitables.
+Pour actualiser les données ATF d’un arôme, ouvrez « Statistiques de l’ingrédient » dans son menu contextuel. Dans l’onglet « Courbes ATF », cliquez sur « Actualiser les statistiques ». L’arôme doit être associé à ATF et l’accès à Internet autorisé. Certaines fiches ATF ne contiennent pas de statistiques exploitables.
 
 **Arômes & fabricants**
 
@@ -52,7 +52,7 @@ Le mode automatique consulte d’abord GitHub. Si GitHub est temporairement indi
 
 **Avis, téléchargement & installation**
 
-Une mise à jour adaptée produit un avis en bas. Ouvrez-le et suivez l’action proposée. Télécharger ne suffit pas à installer. Si Redémarrer et installer est proposé, enregistrez d’abord votre travail et attendez la fin.
+Ouvrez l’avis de mise à jour dans la barre du bas. Le téléchargement conserve vos saisies. Si l’option « Redémarrer et installer » est proposée, enregistrez ce que vous souhaitez conserver avant de la sélectionner. Au redémarrage, les saisies non enregistrées seront perdues dans toutes les fenêtres.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Flatpak avec service de mise à jour**
 

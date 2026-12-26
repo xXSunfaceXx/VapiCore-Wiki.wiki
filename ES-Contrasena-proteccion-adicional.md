@@ -2,7 +2,7 @@
 
 [Manual](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manual-de-usuario) › Datos & ayuda
 
-La contraseña cifra la base. TOTP protege el acceso dentro de la aplicación. Un archivo de clave o una llave física compatible puede complementar la contraseña de la base.
+La contraseña cifra la base. TOTP protege el acceso dentro de la aplicación. Un archivo de clave o una llave física compatible puede complementar la contraseña de la base. Puedes cambiar la protección y crear copias de seguridad sin cerrar los borradores de las calculadoras. Las copias solo incluyen los datos guardados.
 
 <a name="password"></a>
 
@@ -72,7 +72,7 @@ En Protección adicional, elige la opción para quitar llaves. Si tienes varias,
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/footer-lock.png" width="20" height="20" alt=""> **Botón de bloqueo & menú de bandeja**
 
-Bloquear en Base de datos, el candado inferior y la acción de bandeja usan el mismo proceso. Guarda o descarta los cambios pendientes indicados. Desbloquear requiere contraseña, clave adicional y TOTP si están configurados.
+Puedes bloquear VapiCore desde los ajustes de la base de datos, el candado de la barra inferior o el menú de la bandeja del sistema. El bloqueo descarta los cambios sin guardar de todas las ventanas sin pedir confirmación. Guarda antes lo que quieras conservar. Para desbloquear, usa tu contraseña y las claves o códigos adicionales que hayas configurado.
 
 ## Capítulos relacionados
 

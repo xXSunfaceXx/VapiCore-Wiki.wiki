@@ -58,7 +58,7 @@ Sélectionnez des lignes pour noter, classer ou supprimer ensemble. Le clic droi
 
 **Volume et ingrédients**
 
-Indiquez le volume final en ml. Au besoin, choisissez un autre PG, une autre VG, une base VPG ou une base nicotinée différente. Le tableau indique la quantité de chaque ingrédient, le volume total et le coût. Il est aussi disponible lorsque la gestion automatique des stocks et la gestion des flacons sont désactivées. Ouvrez la liste pour voir la concentration enregistrée de chaque base nicotinée en mg/ml.
+Indiquez le volume final en ml. Au besoin, choisissez un autre PG, une autre VG, une base VPG ou une base nicotinée différente. Le tableau indique la quantité de chaque ingrédient, le volume total et le coût. Il est aussi disponible lorsque la gestion automatique des stocks et la gestion des flacons sont désactivées. Ouvrez la liste pour voir la concentration enregistrée de chaque base nicotinée en mg/ml. Si la base nicotinée ne permet pas d’obtenir le mélange souhaité, choisis-en une autre. Si une ancienne recette ne contient pas la densité d’un ingrédient supprimé, un tiret remplace son poids et le poids total. Tu peux toujours doser en ml.
 
 **Fabriquer du liquide & Mélanger depuis le stock**
 

@@ -2,7 +2,7 @@
 
 [Manuel](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manuel) › Ingrédients & mélanges
 
-La liste des ingrédients est votre réserve personnelle. Elle contient les données des produits utilisées pour calculer volumes, poids, coûts et consommation du stock.
+La liste des ingrédients est votre réserve personnelle. Elle contient les données des produits utilisées pour calculer volumes, poids, coûts et consommation du stock. Par défaut, seules les colonnes PG/VG, densité et URL ATF sont masquées. Le menu des colonnes permet de choisir les colonnes visibles et leur ordre. Vos réglages sont conservés.
 
 <a name="add"></a>
 
@@ -68,7 +68,7 @@ La densité indique combien pèse un millilitre de cet ingrédient. VapiCore ren
 
 ## Valeurs personnelles & statistiques ATF
 
-La courbe résume l’utilisation d’un arôme dans les recettes ATF. Ce n’est pas une note personnelle et elle n’impose pas votre recette. Sans statistiques disponibles, aucune courbe ne peut être tracée.
+Les courbes indiquent la fréquence d’utilisation de chaque dosage. Les données proviennent de vos recettes enregistrées dans « Mes courbes » et des recettes d’ATF dans « Courbes ATF ». Vos dosages personnels restent indépendants de ces données.
 
 **Single %**
 
@@ -82,9 +82,9 @@ Indiquez ici votre recommandation et votre maximum personnels. Les modifications
 
 Le premier champ indique une durée de maturation. Le second ajoute une limite supérieure pour une plage. Cette donnée ne démarre aucun compte à rebours et reste distincte de la maturation d’un liquide préparé.
 
-<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Valeurs ATF & statistiques ATF**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Valeurs ATF & statistiques de l’ingrédient**
 
-Les colonnes ATF affichent les statistiques disponibles du catalogue séparément de vos pourcentages personnels. Une correspondance unique peut déjà fournir ces valeurs. Statistiques ATF ouvre la répartition des pourcentages utilisés. Utilisez Actualiser les statistiques pour obtenir les données actuelles.
+Une correspondance unique dans le catalogue peut déjà renseigner les colonnes ATF. Faites un clic droit sur l’ingrédient et choisissez « Statistiques de l’ingrédient ». Consultez vos dosages dans « Mes courbes », même hors ligne. Si l’ingrédient est associé à ATF, vous pouvez actualiser les statistiques dans « Courbes ATF ».
 
 <a name="stock"></a>
 

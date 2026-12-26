@@ -2,19 +2,19 @@
 
 [Manual](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manual-de-usuario) › Personalizar
 
-Los colores distinguen tipos de ingredientes, maceración, alertas de stock y aromas que ya tienes.
+Elige los colores de los tipos de ingredientes, la maceración, las alertas de stock, la lista de compra y las estadísticas.
 
 <a name="meaning"></a>
 
 ## Ajustar los colores según su función
 
-**Colores de calculadora & colores predeterminados**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Colores de la calculadora**
 
-Elige un color para aroma, nicotina, PG, VG y VPG. Colores predeterminados restablece esta sección. Los tipos y los cálculos no cambian.
+Elige un color para cada tipo de ingrediente (aroma, nicotina, PG, VG y VPG). Pulsa la flecha circular «Restablecer colores» para recuperar los cinco colores predeterminados.
 
-**Estilo de maceración**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Estilo de maceración**
 
-Inicio, Mitad y Listo tienen colores y transparencias propios. Elige también tras cuántos días desaparece la marca de maceración completada. Colores predeterminados restablece las tres etapas.
+Ajusta el color y la transparencia de Inicio, Mitad y Listo. Elige cuántos días permanece visible la marca «Listo». La flecha circular restablece los colores y la transparencia sin cambiar el número de días.
 
 **Alerta de stock**
 
@@ -23,6 +23,10 @@ Activa el resaltado de stock bajo y elige color y transparencia. El umbral se de
 **Resaltado de ingredientes disponibles**
 
 Resalta los aromas de la lista de compra que ya están en tus ingredientes. Actívalo o desactívalo y ajusta su color y transparencia.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Estadísticas**
+
+Pulsa una muestra de color para cambiar las barras y líneas de consumo, costes de mezcla o compras. La línea del total tiene su propio color. A cada receta de premezcla se le asigna automáticamente uno de los siete colores de abajo. Los colores elegidos se mantienen al cambiar entre el tema claro y el oscuro. La flecha circular restablece solo los colores de las estadísticas.
 
 ## Capítulos relacionados
 

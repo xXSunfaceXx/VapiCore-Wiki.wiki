@@ -2,19 +2,19 @@
 
 [Handbuch](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Handbuch) › Anpassen
 
-Farben kennzeichnen Zutatentypen, Reifezeit, Bestandsalarm und bereits vorhandene Aromen.
+Hier wählst du die Farben für Zutatentypen, Reifezeit, Bestandsalarm, Kaufliste und Statistik.
 
 <a name="meaning"></a>
 
 ## Farben gezielt anpassen
 
-**Rechner Farben & Standardfarben**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Rechner Farben**
 
-Wähle jeweils eine Farbe für Aroma, Nikotin, PG, VG und VPG. Standardfarben setzt die Farben dieses Abschnitts zurück. Die Zutatentypen und Berechnungen bleiben gleich.
+Wähle jeweils eine Farbe für Aroma, Nikotin, PG, VG und VPG. Mit dem Kreispfeil „Farben zurücksetzen“ stellst du die fünf Standardfarben wieder her.
 
-**Reifezeit-Stil**
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Reifezeit-Stil**
 
-Start, Halbzeit und Fertig besitzen eigene Farben und Transparenzwerte. Lege außerdem fest, nach wie vielen Tagen die fertige Reifemarkierung verschwindet. Standardfarben setzt die drei Farbstufen zurück.
+Wähle für Start, Halbzeit und Fertig jeweils Farbe und Transparenz. Lege fest, nach wie vielen Tagen die Markierung verschwindet. Der Kreispfeil setzt Farben und Transparenz zurück. Die Anzahl der Tage bleibt erhalten.
 
 **Bestandsalarm**
 
@@ -23,6 +23,10 @@ Schalte die farbliche Bestandswarnung ein und wähle Farbe und Transparenz. Die 
 **Kauflisten-Besitzmarkierung**
 
 Markiert Aromen der Kaufliste, die bereits in deiner Zutatenliste vorhanden sind. Schalte die Markierung ein oder aus und passe Farbe sowie Transparenz an.
+
+<img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Statistik**
+
+Klicke auf ein Farbfeld, um die Balken und Linien für Verbrauch, Mischkosten oder Einkäufe anzupassen. Die Gesamtlinie hat eine eigene Farbe. Aus den sieben Farben darunter erhält jedes Premixrezept automatisch eine Linienfarbe. Deine Auswahl bleibt beim Wechsel zwischen hell und dunkel erhalten. Der Kreispfeil setzt nur die Statistikfarben zurück.
 
 ## Passende Kapitel
 

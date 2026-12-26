@@ -16,9 +16,9 @@ El interruptor y el icono de Internet de la derecha inferior controlan el mismo 
 
 ## Actualizar catálogo ATF
 
-El número de entradas y las fechas indican el estado local. Catálogo y estadísticas pueden haberse actualizado en momentos distintos. Los datos incluidos están disponibles antes de actualizarlos por tu cuenta.
+El número de entradas y las fechas indican el estado local. Catálogo y estadísticas pueden haberse actualizado en momentos distintos. Los datos incluidos están disponibles antes de actualizarlos por tu cuenta. La fecha de las estadísticas solo cambia si VapiCore importa al menos una estadística y actualiza todas las estadísticas solicitadas.
 
-Si un aroma no tiene estadísticas o quieres renovarlas, abre Estadísticas ATF en su menú contextual y pulsa Actualizar estadísticas. Se necesita una referencia ATF adecuada y permiso de Internet. No todas las entradas ATF tienen datos utilizables.
+Para actualizar los datos de ATF de un aroma, abre «Estadísticas del ingrediente» en su menú contextual. En la pestaña «Curvas ATF», pulsa «Actualizar estadísticas». El aroma debe estar vinculado a ATF y el acceso a Internet debe estar activado. No todas las entradas de ATF contienen estadísticas útiles.
 
 **Aromas & fabricantes**
 
@@ -52,7 +52,7 @@ El modo automático consulta primero GitHub. Si GitHub no está disponible tempo
 
 **Aviso, descarga & instalación**
 
-Una actualización adecuada genera un aviso inferior. Ábrelo y sigue la acción ofrecida. Descargar no instala nada por sí solo. Si se ofrece Reiniciar e instalar, guarda primero el trabajo pendiente y espera a que termine.
+Abre el aviso de actualización en la barra inferior. La descarga conserva lo que hayas escrito. Si aparece «Reiniciar e instalar», guarda lo que quieras conservar antes de pulsar el botón. Al reiniciar perderás los cambios sin guardar de todas las ventanas.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/fluent/bell_high_contrast.png" width="20" height="20" alt=""> **Flatpak con servicio de actualizaciones**
 

@@ -16,11 +16,11 @@ La configuración inicial usa la paleta Medianoche. Elige el idioma y la paleta 
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/database-folder.png" width="20" height="20" alt=""> **Elegir carpeta de datos**
 
-Elige una carpeta vacía para crear una base de datos o la carpeta de una base existente. Confirma el cambio propuesto en la barra inferior.
+Elige una carpeta vacía para una base de datos nueva o la carpeta de datos de una base existente. Puedes cambiar de carpeta o importar una base de datos incluso después de introducir una contraseña. Si has empezado a configurar TOTP, desactiva primero esa opción. Confirma el cambio de carpeta en la barra inferior.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/user-database.png" width="20" height="20" alt=""> **Incorporar una base existente**
 
-Selecciona un archivo de base de datos existente para copiarlo a la nueva carpeta. Los archivos protegidos requieren sus credenciales de acceso.
+Elige una base de datos existente para copiarla en la carpeta nueva. Si está protegida, usa sus propias credenciales. La contraseña que introdujiste para una base de datos nueva no se aplicará a la copia.
 
 <a name="create"></a>
 

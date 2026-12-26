@@ -31,7 +31,7 @@ Back up now saves the current state even with automatic backups off. Refresh rel
 Open backups with a compatible VapiCore version. An older app may not read a newer database format. When changing passwords or keys, retain any credentials needed for older external backups. If recovery is still requested after restarting, close the app and copy the entire data folder. Work on copies only. For a SQLCipher or SQLite backup, copy one candidate to an empty folder as Recovery.db. Copy its matching factor companion alongside as Recovery.db.access.json. In setup for a new profile, select the single file and open it with the credentials for that snapshot. Check the contents before moving other files. Keep everything and contact support if the companion is uncertain or the backup uses the old encrypted container format.
 
 1. Choose the backup by its date. Back up your current state first if needed, because restoring replaces changes made since the backup.
-2. Click Restore, read the prompt and confirm in the footer. Finish pending edits first. A protected backup requires the appropriate unlocking credentials afterwards.
+2. Click Restore and confirm in the footer to load the backup. Restoring discards unsaved changes in all windows. Cancelling keeps them. If you restore a protected database, you’ll need to unlock it again. If you use extra protection and the .access.json file is missing or has changed, VapiCore stops before replacing the database. Keep the app open, put the .access.json file for your current database back next to it and try again.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-remove.png" width="20" height="20" alt=""> **Delete selected backup**
 

@@ -16,11 +16,11 @@ Die Einrichtung startet beim ersten Mal mit Mitternacht. Wähle oben deine Sprac
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/database-folder.png" width="20" height="20" alt=""> **Datenordner wählen**
 
-Wähle einen leeren Ordner für eine neue Datenbank oder den Datenordner einer vorhandenen. Bestätige einen angebotenen Wechsel in der Fußleiste.
+Wähle einen leeren Ordner für eine neue Datenbank oder den Datenordner einer vorhandenen. Auch nach der Passworteingabe kannst du den Ordner wechseln oder eine Datenbankdatei übernehmen. Hast du die TOTP-Einrichtung begonnen, schalte sie dafür zuerst wieder aus. Bestätige den Ordnerwechsel in der Fußleiste.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/user-database.png" width="20" height="20" alt=""> **Vorhandene Datenbank übernehmen**
 
-Wähle eine vorhandene Datenbankdatei, wenn du sie in den neuen Datenordner übernehmen möchtest. Die Übernahme erstellt eine Kopie und verlangt bei geschützten Dateien die zugehörigen Zugangsdaten.
+Wähle eine vorhandene Datenbankdatei, um eine Kopie im neuen Datenordner anzulegen. Ist die Datei geschützt, brauchst du ihre Zugangsdaten. Das für eine neue Datenbank eingegebene Passwort wird nicht übernommen.
 
 <a name="create"></a>
 

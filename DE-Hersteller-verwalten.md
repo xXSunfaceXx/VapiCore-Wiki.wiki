@@ -21,7 +21,7 @@ Schalte einen Hersteller einzeln ein oder aus oder ändere alle gemeinsam. Damit
 ## Eigene Hersteller ergänzen
 
 1. Klicke auf Plus. Trage mindestens ein eindeutiges Kürzel und nach Möglichkeit den ausgeschriebenen Namen ein. Der neue Hersteller ist zunächst aktiviert.
-2. Bestätige mit Enter oder verlasse die neue Tabellenzeile. Mit dem X in der noch offenen Zeile verwirfst du die Neuanlage.
+2. Mit Enter oder einem Klick ins Suchfeld speicherst du den Hersteller. Wenn du andere Hersteller ein- oder ausschaltest oder löschst, bleibt deine Eingabe als Entwurf erhalten. Das X in der neuen Zeile verwirft den Entwurf.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-remove.png" width="20" height="20" alt=""> **Eigenen Hersteller löschen**
 

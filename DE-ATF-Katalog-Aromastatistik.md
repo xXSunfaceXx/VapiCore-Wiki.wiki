@@ -36,11 +36,11 @@ Bekannte gespeicherte ATF-Werte können in der Zutatentabelle sofort angezeigt w
 
 <a name="curve"></a>
 
-## Eigene Kurve und ATF-Statistik lesen
+## ATF-Kurven & Eigene Kurven
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/context-atf.png" width="20" height="20" alt=""> **Zutatenstatistik**
 
-Öffne die Zutatenstatistik im Kontextmenü einer Zutat. Aktiviere „Eigene Kurve“, um die Dosierungen in deinen gespeicherten Rezepten zu sehen. Jedes Rezept zählt einmal. Für Basiszutaten zählt der berechnete Anteil am fertigen Mix. Die Punkte fassen Dosierungen in Schritten von 0,1 Prozentpunkten zusammen. Bei einer ATF-Zuordnung kannst du zwischen eigener Kurve und ATF-Kurve wechseln.
+Öffne im Kontextmenü einer Zutat die Zutatenstatistik. Mit ATF-Zuordnung siehst du zuerst „ATF-Kurven“. Im Reiter „Eigene Kurven“ findest du die Dosierungen aus deinen gespeicherten Rezepten auch offline. Ohne Zuordnung erscheint nur dieser Reiter. Jedes Rezept zählt einmal. Bei Basiszutaten zählt der berechnete Anteil am fertigen Mix. Die Punkte fassen Dosierungen in Schritten von 0,1 Prozentpunkten zusammen.
 
 **Rezepte mit Aroma, Durchschnitt & empfohlene Nutzung**
 

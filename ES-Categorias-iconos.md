@@ -10,7 +10,7 @@ Las categorías organizan aromas y recetas según tus criterios. Gestiona sus no
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/add.png" width="20" height="20" alt=""> **Buscar, Más & Nombre**
 
-Busca una categoría o añade una con Más. Edita su nombre en la fila. Intro o salir del campo guarda el cambio. Escape descarta el cambio de nombre pendiente.
+Busca una categoría o añade una con Más. Edita el nombre en la fila. Pulsa Intro o haz clic en otro campo de texto para guardar el nombre, o pulsa Escape para descartar el cambio. Si eliges un icono o añades otra categoría, el nombre se conserva como borrador.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Eliminar & restablecer categorías**
 

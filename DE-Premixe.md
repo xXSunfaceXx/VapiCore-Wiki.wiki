@@ -38,7 +38,7 @@ Wähle die Zutaten für diese Herstellung. Mit „Nur aus Nikotin“ ergänzt di
 
 **Vorschau, Restbestand & Kosten**
 
-Prüfe Mengen und Zusammensetzung. Zum Premixpreis kommen die Kosten der gewählten Basiszutaten. Steht ≥ vor dem Betrag, fehlen Preise. Dann wird nur der bekannte Mindestbetrag angezeigt, nicht der vollständige Herstellungspreis.
+Prüfe Mengen und Zusammensetzung. Zum Premixpreis kommen die Kosten der gewählten Basiszutaten. Steht ≥ vor dem Betrag, fehlen Preise. Dann wird nur der bekannte Mindestbetrag angezeigt, nicht der vollständige Herstellungspreis. Passt die Nikotinbasis nicht zum Zielmix, zeigt die Vorschau erst wieder Mengen an, wenn du eine passende Basis oder ein erreichbares Ziel wählst. Fehlt nur Bestand, siehst du weiterhin, wie viel du brauchst.
 
 **Neues Liquidgebinde**
 

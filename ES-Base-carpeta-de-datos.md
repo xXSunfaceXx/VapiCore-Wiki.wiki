@@ -2,7 +2,7 @@
 
 [Manual](https://github.com/xXSunfaceXx/VapiCore-Wiki/wiki/Manual-de-usuario) › Datos & ayuda
 
-Una base contiene tus ingredientes, recetas, existencias y ajustes. La carpeta de datos determina el perfil con el que trabajas.
+Tu base de datos contiene ingredientes, recetas, existencias y ajustes. La carpeta de datos determina qué perfil utilizas. Puedes elegir otra carpeta u otra base de datos con formularios abiertos. Si cancelas, conservarás lo que hayas escrito. Si confirmas el cambio, perderás los cambios sin guardar de todas las ventanas.
 
 <a name="location"></a>
 

@@ -43,7 +43,7 @@ Un contenedor es una ubicación de almacenamiento, por ejemplo una caja. Un enva
 
 En Ajustes puedes configurar existencias, envases, estadísticas y mapa de aromas según tu forma de trabajar. Las funciones desactivadas ocultan sus controles. Todas las lenguas utilizan las mismas funciones.
 
-Los calculadores conservan los datos al cambiar de página durante la misma sesión. Una sesión nueva comienza con un borrador nuevo y tus valores predeterminados. Guarda expresamente las recetas e ingredientes que quieras reutilizar.
+Las dos calculadoras conservan los borradores en memoria al cambiar de página o modificar los ajustes, incluso en ventanas separadas. Guarda las recetas y los ingredientes nuevos que quieras conservar. Al bloquear o reiniciar la aplicación, cambiar de perfil o restaurar una copia de seguridad, perderás los cambios sin guardar de todas las ventanas. La calculadora se abre con tus valores predeterminados.
 
 Puedes utilizar los ingredientes y recetas guardados sin Internet. Las nuevas consultas a ATF y las webs externas requieren permiso de Internet. El catálogo ATF y tu lista personal de ingredientes son listas distintas.
 

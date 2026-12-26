@@ -10,7 +10,7 @@ Kategorien ordnen Aromen und Rezepte nach deinen eigenen Begriffen. Namen und Sy
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/add.png" width="20" height="20" alt=""> **Suche, Plus & Name**
 
-Suche eine Kategorie oder lege mit Plus eine neue an. Ändere ihren Namen direkt in der Zeile. Enter oder das Verlassen des Feldes speichert, Escape verwirft die noch offene Namensänderung.
+Suche eine Kategorie oder lege mit Plus eine neue an. Ändere ihren Namen direkt in der Zeile. Mit Enter oder einem Klick in ein anderes Eingabefeld speicherst du den Namen, mit Escape verwirfst du die Änderung. Wenn du ein Symbol wählst oder eine weitere Kategorie anlegst, bleibt der Name als Entwurf erhalten.
 
 <img src="https://raw.githubusercontent.com/wiki/xXSunfaceXx/VapiCore-Wiki/media/actions/reset.png" width="20" height="20" alt=""> **Kategorie löschen & Kategorien zurücksetzen**
 
